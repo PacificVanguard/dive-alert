@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-28T19:00:00-08:00",
+ "updated": "2026-11-29T10:00:00-08:00",
  "zone": "A",
  "sst_f": 72,
  "windows": [
   {
-   "label": "Sun dawn",
-   "start": "2026-11-29T06:05:00-08:00",
-   "end": "2026-11-29T09:05:00-08:00",
-   "kind": "dawn",
-   "score": 6.3,
+   "label": "Sun dusk",
+   "start": "2026-11-29T14:43:00-08:00",
+   "end": "2026-11-29T16:43:00-08:00",
+   "kind": "dusk",
+   "score": 7.8,
    "conf": "medium",
    "limit": "stirred up",
    "entries": [
@@ -28,150 +28,49 @@
    "coves": [
     {
      "name": "Fisherman's Cove",
-     "score": 6.3,
+     "score": 7.8,
      "mapped": true,
      "ft": 1.2,
      "s": 15.4
     },
     {
      "name": "Shaw's Cove",
-     "score": 6.3,
+     "score": 7.8,
      "mapped": true,
      "ft": 1.2,
      "s": 15.4
     },
     {
      "name": "Divers Cove",
-     "score": 6.4,
-     "mapped": true,
-     "ft": 1.1,
-     "s": 15.4
-    },
-    {
-     "name": "Wood's Cove",
-     "score": 6.3,
-     "mapped": true,
-     "ft": 1.4,
-     "s": 15.4
-    },
-    {
-     "name": "Crescent Bay",
-     "score": 6.3,
-     "mapped": true,
-     "ft": 1.2,
-     "s": 15.4
-    },
-    {
-     "name": "Picnic Beach (Heisler)",
-     "score": 6.3,
-     "mapped": true,
-     "ft": 1.2,
-     "s": 15.4
-    },
-    {
-     "name": "Cleo Street barge",
-     "score": 6.3,
-     "mapped": false,
-     "ft": null,
-     "s": null
-    }
-   ],
-   "hazard": null,
-   "axes": {
-    "flat": true,
-    "glass": true,
-    "dry": true,
-    "sun": false,
-    "warm": true
-   },
-   "swell": {
-    "ft": 2.0,
-    "s": 9.5,
-    "dir": 276
-   },
-   "swell_near": {
-    "ft": 1.2,
-    "s": 15.4,
-    "dir": 212
-   },
-   "swell_src": "cdip",
-   "wind_kn": 2.4,
-   "cloud": 80,
-   "cloud_nbm": 55,
-   "dry_h": 72,
-   "tide": {
-    "ft": 2.8,
-    "trend": "falling"
-   }
-  },
-  {
-   "label": "Sun dusk",
-   "start": "2026-11-29T14:43:00-08:00",
-   "end": "2026-11-29T16:43:00-08:00",
-   "kind": "dusk",
-   "score": 7.0,
-   "conf": "medium",
-   "limit": "stirred up",
-   "entries": [
-    "Fisherman's Cove",
-    "Shaw's Cove"
-   ],
-   "gate": false,
-   "lining_up": false,
-   "veto": null,
-   "aligned": false,
-   "odds": {
-    "p_glass": 0.71,
-    "p_dry": 1.0,
-    "n": 51
-   },
-   "chance": 0.0,
-   "coves": [
-    {
-     "name": "Fisherman's Cove",
-     "score": 7.0,
-     "mapped": true,
-     "ft": 1.2,
-     "s": 15.4
-    },
-    {
-     "name": "Shaw's Cove",
-     "score": 7.0,
-     "mapped": true,
-     "ft": 1.2,
-     "s": 15.4
-    },
-    {
-     "name": "Divers Cove",
-     "score": 7.0,
+     "score": 7.8,
      "mapped": true,
      "ft": 1.1,
      "s": 15.4
     },
     {
      "name": "Crescent Bay",
-     "score": 7.0,
+     "score": 7.8,
      "mapped": true,
      "ft": 1.2,
      "s": 15.4
     },
     {
      "name": "Wood's Cove",
-     "score": 6.9,
+     "score": 7.7,
      "mapped": true,
      "ft": 1.3,
      "s": 15.4
     },
     {
      "name": "Picnic Beach (Heisler)",
-     "score": 7.0,
+     "score": 7.8,
      "mapped": true,
      "ft": 1.1,
      "s": 15.4
     },
     {
      "name": "Cleo Street barge",
-     "score": 7.0,
+     "score": 7.8,
      "mapped": false,
      "ft": null,
      "s": null
@@ -186,9 +85,9 @@
     "warm": true
    },
    "swell": {
-    "ft": 1.8,
-    "s": 8.9,
-    "dir": 275
+    "ft": 1.7,
+    "s": 10.2,
+    "dir": 234
    },
    "swell_near": {
     "ft": 1.2,
@@ -196,9 +95,9 @@
     "dir": 211
    },
    "swell_src": "cdip",
-   "wind_kn": 6.7,
-   "cloud": 37,
-   "cloud_nbm": 28,
+   "wind_kn": 4.8,
+   "cloud": 10,
+   "cloud_nbm": 29,
    "dry_h": 72,
    "tide": {
     "ft": 3.9,
@@ -210,69 +109,69 @@
    "start": "2026-11-30T06:06:00-08:00",
    "end": "2026-11-30T09:06:00-08:00",
    "kind": "dawn",
-   "score": 3.5,
+   "score": 5.9,
    "conf": "medium",
-   "limit": "rain",
+   "limit": "stirred up",
    "entries": [
     "Fisherman's Cove",
     "Shaw's Cove"
    ],
    "gate": false,
    "lining_up": false,
-   "veto": "models split: glassy in 0% of runs",
+   "veto": "models split: glassy in 27% of runs",
    "aligned": false,
    "odds": {
-    "p_glass": 0.0,
-    "p_dry": 0.94,
+    "p_glass": 0.27,
+    "p_dry": 0.98,
     "n": 51
    },
-   "chance": 0.001,
+   "chance": 0.0,
    "coves": [
     {
      "name": "Fisherman's Cove",
-     "score": 3.5,
+     "score": 6.1,
      "mapped": true,
-     "ft": 1.7,
+     "ft": 1.6,
      "s": 14.3
     },
     {
      "name": "Shaw's Cove",
-     "score": 3.5,
+     "score": 6.1,
      "mapped": true,
-     "ft": 1.7,
+     "ft": 1.6,
      "s": 14.3
     },
     {
      "name": "Divers Cove",
-     "score": 3.5,
+     "score": 6.2,
      "mapped": true,
-     "ft": 1.7,
+     "ft": 1.6,
      "s": 14.3
     },
     {
      "name": "Crescent Bay",
-     "score": 3.5,
+     "score": 6.0,
      "mapped": true,
-     "ft": 1.8,
+     "ft": 1.7,
      "s": 13.3
     },
     {
+     "name": "Picnic Beach (Heisler)",
+     "score": 6.1,
+     "mapped": true,
+     "ft": 1.7,
+     "s": 12.5
+    },
+    {
      "name": "Wood's Cove",
-     "score": 3.5,
+     "score": 5.6,
      "mapped": true,
      "ft": 2.1,
      "s": 13.3
     },
     {
-     "name": "Picnic Beach (Heisler)",
-     "score": 3.5,
-     "mapped": true,
-     "ft": 1.8,
-     "s": 13.3
-    },
-    {
      "name": "Cleo Street barge",
-     "score": 3.5,
+     "score": 5.9,
      "mapped": false,
      "ft": null,
      "s": null
@@ -282,25 +181,25 @@
    "axes": {
     "flat": false,
     "glass": false,
-    "dry": false,
+    "dry": true,
     "sun": false,
     "warm": true
    },
    "swell": {
-    "ft": 1.6,
-    "s": 10.3,
-    "dir": 272
+    "ft": 1.7,
+    "s": 12.5,
+    "dir": 198
    },
    "swell_near": {
     "ft": 1.9,
     "s": 13.3,
-    "dir": 229
+    "dir": 228
    },
    "swell_src": "cdip",
-   "wind_kn": 10.5,
-   "cloud": 100,
-   "cloud_nbm": 86,
-   "dry_h": 1,
+   "wind_kn": 8.2,
+   "cloud": 78,
+   "cloud_nbm": 83,
+   "dry_h": 72,
    "tide": {
     "ft": 3.1,
     "trend": "falling"
@@ -311,69 +210,69 @@
    "start": "2026-11-30T14:43:00-08:00",
    "end": "2026-11-30T16:43:00-08:00",
    "kind": "dusk",
-   "score": 3.5,
+   "score": 4.7,
    "conf": "medium",
-   "limit": "rain",
+   "limit": "grey",
    "entries": [
     "Fisherman's Cove",
     "Shaw's Cove"
    ],
    "gate": false,
    "lining_up": false,
-   "veto": "models split: glassy in 20% of runs",
+   "veto": "models split: glassy in 0% of runs",
    "aligned": false,
    "odds": {
-    "p_glass": 0.2,
-    "p_dry": 0.65,
+    "p_glass": 0.0,
+    "p_dry": 0.55,
     "n": 51
    },
-   "chance": 0.001,
+   "chance": 0.0,
    "coves": [
     {
      "name": "Fisherman's Cove",
-     "score": 3.5,
+     "score": 5.0,
      "mapped": true,
-     "ft": 1.7,
+     "ft": 1.6,
      "s": 14.3
     },
     {
      "name": "Shaw's Cove",
-     "score": 3.5,
+     "score": 5.0,
      "mapped": true,
      "ft": 1.6,
      "s": 14.3
     },
     {
      "name": "Divers Cove",
-     "score": 3.5,
+     "score": 5.1,
      "mapped": true,
-     "ft": 1.6,
+     "ft": 1.5,
      "s": 14.3
     },
     {
      "name": "Crescent Bay",
-     "score": 3.5,
+     "score": 4.9,
      "mapped": true,
-     "ft": 1.7,
-     "s": 12.5
-    },
-    {
-     "name": "Wood's Cove",
-     "score": 3.5,
-     "mapped": true,
-     "ft": 2.1,
-     "s": 12.5
+     "ft": 1.6,
+     "s": 11.8
     },
     {
      "name": "Picnic Beach (Heisler)",
-     "score": 3.5,
+     "score": 4.9,
      "mapped": true,
      "ft": 1.7,
      "s": 11.8
     },
     {
+     "name": "Wood's Cove",
+     "score": 4.4,
+     "mapped": true,
+     "ft": 2.0,
+     "s": 11.8
+    },
+    {
      "name": "Cleo Street barge",
-     "score": 3.5,
+     "score": 4.7,
      "mapped": false,
      "ft": null,
      "s": null
@@ -383,25 +282,25 @@
    "axes": {
     "flat": false,
     "glass": false,
-    "dry": false,
+    "dry": true,
     "sun": false,
     "warm": true
    },
    "swell": {
-    "ft": 2.0,
-    "s": 9.8,
+    "ft": 1.8,
+    "s": 9.9,
     "dir": 272
    },
    "swell_near": {
-    "ft": 1.9,
+    "ft": 1.8,
     "s": 11.8,
     "dir": 232
    },
    "swell_src": "cdip",
-   "wind_kn": 7.8,
+   "wind_kn": 9.9,
    "cloud": 100,
-   "cloud_nbm": 96,
-   "dry_h": 1,
+   "cloud_nbm": 92,
+   "dry_h": 72,
    "tide": {
     "ft": 4.3,
     "trend": "falling"
@@ -421,55 +320,55 @@
    ],
    "gate": false,
    "lining_up": false,
-   "veto": "models split: glassy in 35% of runs",
+   "veto": "models split: glassy in 0% of runs",
    "aligned": false,
    "odds": {
-    "p_glass": 0.35,
-    "p_dry": 0.06,
+    "p_glass": 0.0,
+    "p_dry": 0.0,
     "n": 51
    },
    "chance": 0.001,
    "coves": [
     {
      "name": "Shaw's Cove",
-     "score": 1.1,
+     "score": 1.0,
      "mapped": true,
-     "ft": 4.5,
+     "ft": 5.0,
      "s": 5.6
     },
     {
      "name": "Fisherman's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 4.5,
+     "ft": 5.0,
      "s": 5.6
     },
     {
      "name": "Divers Cove",
-     "score": 1.2,
+     "score": 1.0,
      "mapped": true,
-     "ft": 4.4,
+     "ft": 4.9,
      "s": 5.6
     },
     {
      "name": "Crescent Bay",
-     "score": 1.1,
+     "score": 1.0,
      "mapped": true,
-     "ft": 4.5,
-     "s": 5.6
-    },
-    {
-     "name": "Picnic Beach (Heisler)",
-     "score": 1.1,
-     "mapped": true,
-     "ft": 4.5,
+     "ft": 5.0,
      "s": 5.6
     },
     {
      "name": "Wood's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 4.7,
+     "ft": 5.2,
+     "s": 5.6
+    },
+    {
+     "name": "Picnic Beach (Heisler)",
+     "score": 1.0,
+     "mapped": true,
+     "ft": 5.0,
      "s": 5.6
     },
     {
@@ -489,19 +388,19 @@
     "warm": true
    },
    "swell": {
-    "ft": 3.1,
-    "s": 9.5,
-    "dir": 274
+    "ft": 2.9,
+    "s": 9.7,
+    "dir": 275
    },
    "swell_near": {
-    "ft": 4.5,
+    "ft": 5.0,
     "s": 5.6,
-    "dir": 201
+    "dir": 203
    },
    "swell_src": "cdip",
-   "wind_kn": 8.9,
+   "wind_kn": 18.6,
    "cloud": 100,
-   "cloud_nbm": 92,
+   "cloud_nbm": 85,
    "dry_h": 0,
    "tide": {
     "ft": 3.8,
@@ -535,42 +434,42 @@
      "name": "Shaw's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 6.2,
+     "ft": 6.1,
      "s": 7.7
     },
     {
      "name": "Fisherman's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 6.4,
+     "ft": 6.2,
      "s": 7.7
     },
     {
      "name": "Divers Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 6.1,
+     "ft": 5.9,
      "s": 7.7
     },
     {
      "name": "Crescent Bay",
      "score": 1.0,
      "mapped": true,
-     "ft": 6.4,
+     "ft": 6.2,
      "s": 7.7
     },
     {
      "name": "Wood's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 6.2,
+     "ft": 5.9,
      "s": 7.7
     },
     {
      "name": "Picnic Beach (Heisler)",
      "score": 1.0,
      "mapped": true,
-     "ft": 6.4,
+     "ft": 6.1,
      "s": 7.7
     },
     {
@@ -590,19 +489,19 @@
     "warm": true
    },
    "swell": {
-    "ft": 3.3,
-    "s": 5.2,
-    "dir": 213
+    "ft": 3.7,
+    "s": 5.4,
+    "dir": 210
    },
    "swell_near": {
-    "ft": 6.1,
+    "ft": 5.9,
     "s": 7.7,
-    "dir": 200
+    "dir": 202
    },
    "swell_src": "cdip",
-   "wind_kn": 14.1,
+   "wind_kn": 19.7,
    "cloud": 100,
-   "cloud_nbm": 88,
+   "cloud_nbm": 93,
    "dry_h": 0,
    "tide": {
     "ft": 4.1,
@@ -623,55 +522,55 @@
    ],
    "gate": false,
    "lining_up": false,
-   "veto": "nearshore 3.3 ft at Shaw's Cove (CDIP)",
+   "veto": "nearshore 3.6 ft at Shaw's Cove (CDIP)",
    "aligned": false,
    "odds": {
     "p_glass": 0.98,
     "p_dry": 0.0,
     "n": 51
    },
-   "chance": 0.0,
+   "chance": 0.001,
    "coves": [
     {
      "name": "Shaw's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 3.3,
+     "ft": 3.6,
      "s": 7.7
     },
     {
      "name": "Fisherman's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 3.4,
+     "ft": 3.7,
      "s": 7.7
     },
     {
      "name": "Divers Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 3.3,
+     "ft": 3.6,
      "s": 7.7
     },
     {
      "name": "Crescent Bay",
      "score": 1.0,
      "mapped": true,
-     "ft": 3.5,
+     "ft": 3.9,
      "s": 7.7
     },
     {
      "name": "Wood's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 3.8,
-     "s": 7.7
+     "ft": 4.4,
+     "s": 11.8
     },
     {
      "name": "Picnic Beach (Heisler)",
      "score": 1.0,
      "mapped": true,
-     "ft": 3.6,
+     "ft": 4.0,
      "s": 7.7
     },
     {
@@ -691,18 +590,18 @@
     "warm": true
    },
    "swell": {
-    "ft": 4.3,
-    "s": 5.8,
-    "dir": 190
+    "ft": 4.1,
+    "s": 5.9,
+    "dir": 191
    },
    "swell_near": {
-    "ft": 3.6,
-    "s": 7.7,
-    "dir": 221
+    "ft": 4.1,
+    "s": 9.1,
+    "dir": 232
    },
    "swell_src": "cdip",
-   "wind_kn": 1.2,
-   "cloud": 58,
+   "wind_kn": 2.7,
+   "cloud": 42,
    "cloud_nbm": 40,
    "dry_h": 1,
    "tide": {
@@ -724,10 +623,10 @@
    ],
    "gate": false,
    "lining_up": false,
-   "veto": "nearshore 3.1 ft at Shaw's Cove (CDIP)",
+   "veto": "nearshore 3.2 ft at Shaw's Cove (CDIP)",
    "aligned": false,
    "odds": {
-    "p_glass": 0.98,
+    "p_glass": 1.0,
     "p_dry": 0.0,
     "n": 51
    },
@@ -735,35 +634,28 @@
    "coves": [
     {
      "name": "Shaw's Cove",
-     "score": 2.0,
+     "score": 1.7,
      "mapped": true,
-     "ft": 3.1,
-     "s": 12.5
+     "ft": 3.2,
+     "s": 13.3
     },
     {
      "name": "Fisherman's Cove",
-     "score": 1.9,
-     "mapped": true,
-     "ft": 3.2,
-     "s": 12.5
-    },
-    {
-     "name": "Divers Cove",
-     "score": 2.0,
-     "mapped": true,
-     "ft": 3.1,
-     "s": 12.5
-    },
-    {
-     "name": "Crescent Bay",
      "score": 1.5,
      "mapped": true,
      "ft": 3.4,
-     "s": 12.5
+     "s": 13.3
     },
     {
-     "name": "Picnic Beach (Heisler)",
-     "score": 1.3,
+     "name": "Divers Cove",
+     "score": 1.6,
+     "mapped": true,
+     "ft": 3.3,
+     "s": 13.3
+    },
+    {
+     "name": "Crescent Bay",
+     "score": 1.1,
      "mapped": true,
      "ft": 3.6,
      "s": 12.5
@@ -772,7 +664,14 @@
      "name": "Wood's Cove",
      "score": 1.0,
      "mapped": true,
-     "ft": 4.1,
+     "ft": 4.2,
+     "s": 12.5
+    },
+    {
+     "name": "Picnic Beach (Heisler)",
+     "score": 1.0,
+     "mapped": true,
+     "ft": 3.7,
      "s": 12.5
     },
     {
@@ -793,18 +692,18 @@
    },
    "swell": {
     "ft": 3.4,
-    "s": 7.8,
+    "s": 8.1,
     "dir": 248
    },
    "swell_near": {
-    "ft": 3.8,
-    "s": 12.5,
-    "dir": 234
+    "ft": 3.9,
+    "s": 13.3,
+    "dir": 232
    },
    "swell_src": "cdip",
-   "wind_kn": 4.9,
+   "wind_kn": 1.9,
    "cloud": 0,
-   "cloud_nbm": 6,
+   "cloud_nbm": 7,
    "dry_h": 1,
    "tide": {
     "ft": 3.2,
@@ -829,7 +728,7 @@
    "aligned": false,
    "odds": {
     "p_glass": 1.0,
-    "p_dry": 0.96,
+    "p_dry": 1.0,
     "n": 51
    },
    "chance": 0.0,
@@ -838,21 +737,21 @@
      "name": "Fisherman's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 2.0,
+     "ft": 2.1,
      "s": 14.3
     },
     {
      "name": "Shaw's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.9,
+     "ft": 2.0,
      "s": 14.3
     },
     {
      "name": "Divers Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.9,
+     "ft": 2.0,
      "s": 14.3
     },
     {
@@ -866,15 +765,15 @@
      "name": "Wood's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 2.3,
+     "ft": 2.4,
      "s": 11.8
     },
     {
      "name": "Picnic Beach (Heisler)",
      "score": 3.5,
      "mapped": true,
-     "ft": 2.1,
-     "s": 11.8
+     "ft": 2.2,
+     "s": 13.3
     },
     {
      "name": "Cleo Street barge",
@@ -894,8 +793,8 @@
    },
    "swell": {
     "ft": 2.9,
-    "s": 8.0,
-    "dir": 274
+    "s": 7.9,
+    "dir": 269
    },
    "swell_near": {
     "ft": 2.2,
@@ -904,9 +803,9 @@
    },
    "swell_src": "cdip",
    "wind_kn": 1.6,
-   "cloud": 0,
-   "cloud_nbm": 30,
-   "dry_h": 11,
+   "cloud": 19,
+   "cloud_nbm": 29,
+   "dry_h": 8,
    "tide": {
     "ft": 5.2,
     "trend": "falling"
@@ -929,8 +828,8 @@
    "veto": null,
    "aligned": false,
    "odds": {
-    "p_glass": 0.78,
-    "p_dry": 0.94,
+    "p_glass": 0.76,
+    "p_dry": 0.96,
     "n": 51
    },
    "chance": 0.0,
@@ -939,7 +838,7 @@
      "name": "Fisherman's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.6,
+     "ft": 1.7,
      "s": 13.3
     },
     {
@@ -967,14 +866,14 @@
      "name": "Wood's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.8,
+     "ft": 1.9,
      "s": 13.3
     },
     {
      "name": "Picnic Beach (Heisler)",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.6,
+     "ft": 1.7,
      "s": 13.3
     },
     {
@@ -994,9 +893,9 @@
     "warm": true
    },
    "swell": {
-    "ft": 2.2,
-    "s": 8.2,
-    "dir": 278
+    "ft": 2.3,
+    "s": 8.1,
+    "dir": 270
    },
    "swell_near": {
     "ft": 1.7,
@@ -1004,10 +903,10 @@
     "dir": 212
    },
    "swell_src": "cdip",
-   "wind_kn": 5.9,
-   "cloud": 40,
-   "cloud_nbm": 56,
-   "dry_h": 19,
+   "wind_kn": 6.3,
+   "cloud": 98,
+   "cloud_nbm": 62,
+   "dry_h": 16,
    "tide": {
     "ft": 2.0,
     "trend": "rising"
@@ -1030,11 +929,11 @@
    "veto": null,
    "aligned": false,
    "odds": {
-    "p_glass": 0.98,
-    "p_dry": 0.49,
+    "p_glass": 1.0,
+    "p_dry": 0.31,
     "n": 51
    },
-   "chance": 0.007,
+   "chance": 0.0,
    "coves": [
     {
      "name": "Fisherman's Cove",
@@ -1047,7 +946,7 @@
      "name": "Shaw's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.4,
+     "ft": 1.5,
      "s": 18.2
     },
     {
@@ -1088,16 +987,16 @@
    ],
    "hazard": null,
    "axes": {
-    "flat": true,
+    "flat": false,
     "glass": true,
     "dry": false,
     "sun": false,
     "warm": true
    },
    "swell": {
-    "ft": 1.4,
-    "s": 8.5,
-    "dir": 279
+    "ft": 1.5,
+    "s": 7.8,
+    "dir": 276
    },
    "swell_near": {
     "ft": 1.4,
@@ -1105,10 +1004,10 @@
     "dir": 211
    },
    "swell_src": "cdip",
-   "wind_kn": 1.8,
+   "wind_kn": 2.7,
    "cloud": 100,
-   "cloud_nbm": 62,
-   "dry_h": 35,
+   "cloud_nbm": 80,
+   "dry_h": 32,
    "tide": {
     "ft": 5.6,
     "trend": "falling"
@@ -1131,8 +1030,8 @@
    "veto": null,
    "aligned": false,
    "odds": {
-    "p_glass": 0.76,
-    "p_dry": 0.22,
+    "p_glass": 0.86,
+    "p_dry": 0.14,
     "n": 51
    },
    "chance": 0.007,
@@ -1141,28 +1040,28 @@
      "name": "Shaw's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.4,
+     "ft": 1.6,
      "s": 18.2
     },
     {
      "name": "Divers Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.3,
+     "ft": 1.5,
      "s": 18.2
     },
     {
      "name": "Crescent Bay",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.4,
-     "s": 18.2
+     "ft": 1.5,
+     "s": 12.5
     },
     {
      "name": "Fisherman's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.4,
+     "ft": 1.6,
      "s": 18.2
     },
     {
@@ -1176,14 +1075,14 @@
      "name": "Picnic Beach (Heisler)",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.2,
+     "ft": 1.4,
      "s": 18.2
     },
     {
      "name": "Wood's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.5,
+     "ft": 1.7,
      "s": 18.2
     }
    ],
@@ -1196,20 +1095,20 @@
     "warm": true
    },
    "swell": {
-    "ft": 1.4,
-    "s": 7.7,
-    "dir": 274
+    "ft": 1.5,
+    "s": 6.9,
+    "dir": 275
    },
    "swell_near": {
-    "ft": 1.3,
-    "s": 18.2,
-    "dir": 211
+    "ft": 1.5,
+    "s": 12.5,
+    "dir": 209
    },
    "swell_src": "cdip",
-   "wind_kn": 6.1,
-   "cloud": 98,
-   "cloud_nbm": 46,
-   "dry_h": 43,
+   "wind_kn": 5.2,
+   "cloud": 100,
+   "cloud_nbm": 61,
+   "dry_h": 40,
    "tide": {
     "ft": 0.9,
     "trend": "rising"
@@ -1232,8 +1131,8 @@
    "veto": null,
    "aligned": false,
    "odds": {
-    "p_glass": 0.94,
-    "p_dry": 0.12,
+    "p_glass": 0.98,
+    "p_dry": 0.1,
     "n": 51
    },
    "chance": 0.007,
@@ -1242,42 +1141,42 @@
      "name": "Fisherman's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.7,
+     "ft": 2.1,
      "s": 16.7
     },
     {
      "name": "Shaw's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.7,
-     "s": 16.7
-    },
-    {
-     "name": "Picnic Beach (Heisler)",
-     "score": 3.5,
-     "mapped": true,
-     "ft": 1.5,
+     "ft": 2.1,
      "s": 16.7
     },
     {
      "name": "Divers Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.6,
+     "ft": 1.9,
+     "s": 16.7
+    },
+    {
+     "name": "Picnic Beach (Heisler)",
+     "score": 3.5,
+     "mapped": true,
+     "ft": 1.9,
      "s": 16.7
     },
     {
      "name": "Crescent Bay",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.6,
+     "ft": 2.0,
      "s": 16.7
     },
     {
      "name": "Wood's Cove",
      "score": 3.5,
      "mapped": true,
-     "ft": 1.8,
+     "ft": 2.1,
      "s": 16.7
     },
     {
@@ -1290,26 +1189,26 @@
    ],
    "hazard": null,
    "axes": {
-    "flat": true,
+    "flat": false,
     "glass": true,
     "dry": false,
     "sun": false,
     "warm": true
    },
    "swell": {
-    "ft": 1.2,
-    "s": 13.0,
-    "dir": 215
+    "ft": 1.6,
+    "s": 11.0,
+    "dir": 276
    },
    "swell_near": {
-    "ft": 1.5,
+    "ft": 1.9,
     "s": 15.4,
     "dir": 210
    },
    "swell_src": "cdip",
-   "wind_kn": 4.5,
-   "cloud": 100,
-   "cloud_nbm": 44,
+   "wind_kn": 2.5,
+   "cloud": 94,
+   "cloud_nbm": 38,
    "dry_h": 1,
    "tide": {
     "ft": 5.9,
@@ -1330,36 +1229,83 @@
    ],
    "gate": false,
    "lining_up": false,
-   "veto": "models split: glassy in 47% of runs",
+   "veto": null,
    "aligned": false,
    "odds": {
-    "p_glass": 0.47,
-    "p_dry": 0.18,
+    "p_glass": 0.96,
+    "p_dry": 0.27,
     "n": 51
    },
    "chance": 0.007,
    "coves": [],
    "hazard": null,
    "axes": {
-    "flat": true,
+    "flat": false,
+    "glass": true,
+    "dry": false,
+    "sun": true,
+    "warm": true
+   },
+   "swell": {
+    "ft": 2.0,
+    "s": 10.0,
+    "dir": 283
+   },
+   "swell_near": null,
+   "swell_src": "model",
+   "wind_kn": 5.6,
+   "cloud": 19,
+   "cloud_nbm": 20,
+   "dry_h": 1,
+   "tide": {
+    "ft": 0.1,
+    "trend": "rising"
+   }
+  },
+  {
+   "label": "Sun dawn",
+   "start": "2026-12-06T06:11:00-08:00",
+   "end": "2026-12-06T09:11:00-08:00",
+   "kind": "dawn",
+   "score": 3.5,
+   "conf": "medium",
+   "limit": "rain",
+   "entries": [
+    "Fisherman's Cove",
+    "Shaw's Cove"
+   ],
+   "gate": false,
+   "lining_up": false,
+   "veto": null,
+   "aligned": false,
+   "odds": {
+    "p_glass": 1.0,
+    "p_dry": 0.76,
+    "n": 51
+   },
+   "chance": 0.007,
+   "coves": [],
+   "hazard": null,
+   "axes": {
+    "flat": false,
     "glass": true,
     "dry": false,
     "sun": false,
     "warm": true
    },
    "swell": {
-    "ft": 1.4,
-    "s": 11.3,
-    "dir": 213
+    "ft": 2.2,
+    "s": 7.7,
+    "dir": 278
    },
    "swell_near": null,
    "swell_src": "model",
-   "wind_kn": 7.0,
-   "cloud": 40,
-   "cloud_nbm": 26,
-   "dry_h": 1,
+   "wind_kn": 1.5,
+   "cloud": 90,
+   "cloud_nbm": 42,
+   "dry_h": 9,
    "tide": {
-    "ft": 0.1,
+    "ft": 5.9,
     "trend": "rising"
    }
   }
