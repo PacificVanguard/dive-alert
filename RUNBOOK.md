@@ -344,10 +344,56 @@ switches itself. Monterey, Point Lobos and Santa Barbara have no witness
 outside CDIP's inputs: CDIP's number is logged beside the old one there
 (`damage_mop`) and the page says "watching". If CDIP does not answer, the
 old number scores and every window carries `swell:model (CDIP unread)`.
-Log: `damage_engine`, `damage_mop`, `damage_src`. The words ("barely a
-ripple") and the page's "swell at the shore" describe the swell the score
-read. Refit the knots yearly; the fit and the buoy test live in the
+Log: `damage_engine`, `damage_mop`, `damage_src`, `mop_anchor`. The words
+("barely a ripple") and the page's "swell at the shore" describe the swell
+the score read.
+
+**The anchor (2026-11-30).** CDIP's FORECAST (wave-model boundary) ran calm
+against CDIP's own NOWCAST (measured buoy spectra) along the whole Southern
+California coast: 0.6x in height, a third in damage, and 67 of 69 forecast
+flat calls in the first 19 days were not flat by the nowcast (no SoCal bell
+rang - cold water held the warm light off). The nowcast itself matched the
+Scripps buoy 0.92-0.97, so the year map (fit on the nowcast) was right and
+the forecast's level was wrong. Every run now measures the bias: the
+forecast file reaches three days back, the nowcast covers the same hours,
+and their median F ratio (`mop_anchor`, clamped 0.5-4, left at 1 inside
+0.8-1.25) scales every point of the bell (energy x, height sqrt x - the
+rough veto and the promised cove height too). Backtest: false flat calls
+31-48 per bell -> 0-1; La Jolla kept all 5 true ones. Live 2026-11-30: x3.1
+Laguna, x3.6 Dana Point, x1.3 La Jolla, x3.0 Palos Verdes, x2.8 Malibu, x2.7
+Ventura, x1.6 Monterey, 1.0 Point Lobos. No nowcast, no drive: the bell
+falls back to the offshore model and flags `swell:model (CDIP's nowcast
+unread)`. `swellcheck` grades anchored forecasts only. Refit the knots yearly; the fit and the buoy test live in the
 2026-11-12 session's scratch (`specfit2/fit2.py`, `truth.py`, `buoyF.py`).
+
+## A buoy in other water never judges the flat light (2026-11-30)
+
+`own_buoy(zc)`: a bell whose buoy is its offshore buoy (Kona's 51003, 497 km
+out in open ocean; Santa Barbara's 46054) has no buoy of its own. That buoy
+may neither anchor the model (as before) nor judge the record's flat light,
+nor set a promise's `buoy_expect_ft`. Kona's three "broke" verdicts (Nov 16,
+20, 25) failed only that light - 8-11 ft of open ocean against a sheltered
+coast forecast at 2-3 ft - while wind, rain and sun held. `rejudge_far_buoy`
+judged them again once, in the open: each says "re-judged (was broke)" and
+why, and the feed carried one correction. Fleet record 13 held / 7 broke ->
+16 / 4. No wave buoy stands on the Kona coast (Hilo is the wrong side), so
+Kona's flat light is simply not read; Santa Barbara's flat comes from CDIP's
+nowcast at the cove when the ring carries one.
+
+## The night watch: the pre-dawn read on time (2026-11-30)
+
+GitHub fired this repo's crons 1-10 h late; all November no run landed
+between 10:30pm and 8:30am Pacific, so the dawn board was 8-11 h old. A
+DISPATCHED run starts within a minute. `nightwatch.yml` (started by a
+7:37pm cron, whenever it lands) asks `python dive_alert.py nightwatch` for
+a plan, waits on the runner, and dispatches `dive.yml` at 4:35am Pacific
+(`NIGHT_READ`). A job lives 6 h: a longer wait hands the watch on after
+5h45m (`leg` input; six legs is an error). `concurrency: nightwatch` keeps
+only the newest watch. Landing after 4:35 it reads at once if the morning
+is still owed (`morning_owed`), else does nothing. Uses only the workflow's
+own token (`actions: write`). SMS keeps TCPA quiet hours in each bell's own
+time (8am-9pm), so the 4:35 read texts no Pacific or Hawaii subscriber -
+a ring it finds is a debt the first quiet-legal run pays.
 
 ## The odds, the earned wind correction, the clearing outlook (2026-11-12)
 

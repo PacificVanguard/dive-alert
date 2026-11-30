@@ -1538,7 +1538,7 @@ def parse_mop_ascii(text):
     return out
 
 
-def fetch_mop(src, labels, spectra=()):
+def fetch_mop(src, labels, spectra=(), t_now=None):
     """Each MOP point's forecast: 3-hourly Hs (m), Tp (s), Dp (deg), ~10 days.
     One small request per point; a point that fails is simply absent. Points
     in `spectra` (the bell's read point) also bring their spectra, as F per
@@ -1559,7 +1559,22 @@ def fetch_mop(src, labels, spectra=()):
             errs.append("%s: %s" % (label, str(e)[:60]))
     if not data:
         return Fetch("mop", False, error="; ".join(errs) or "no points")
-    return Fetch("mop", True, {"points": data, "errors": errs})
+    # the forecast held to CDIP's own nowcast (see MOP_ANCHOR_CLAMP): measured
+    # at the read point, applied to every point of the bell
+    anchor = None
+    for label in spectra:
+        if (data.get(label) or {}).get("F"):
+            try:
+                anchor = mop_anchor(data[label], mop_nowcast_F(src, label), t_now or datetime.now(timezone.utc))
+            except Exception as e:
+                errs.append("%s nowcast: %s" % (label, str(e)[:60]))
+    if anchor and anchor["x"] != 1.0:
+        k = math.sqrt(anchor["x"])
+        for pt in data.values():
+            pt["hs_raw"], pt["hs"] = pt["hs"], [h * k if h is not None else None for h in pt["hs"]]
+            if pt.get("F"):
+                pt["F_raw"], pt["F"] = pt["F"], [f * anchor["x"] if f is not None else None for f in pt["F"]]
+    return Fetch("mop", True, {"points": data, "errors": errs, "anchor": anchor})
 
 
 def mop_window(pt, w):
@@ -1598,6 +1613,17 @@ def mop_window(pt, w):
 # Elsewhere CDIP's number is logged beside the old one (damage_mop) until a
 # witness can judge it. Fit: scratch specfit2, 645-658 windows per bell.
 MOP_F_LIM_HZ = 0.22
+# CDIP's FORECAST (driven by the wave model at its boundary) ran calm against
+# CDIP's own NOWCAST (driven by measured buoy spectra) all along the Southern
+# California coast: 0.6x in height, a third in damage, and 67 of 69 forecast
+# flat calls in 19 days were not flat by the nowcast (2026-11-30). The year map
+# was fit on the nowcast, so every run holds the forecast to it: the forecast
+# file reaches three days back, the nowcast covers the same hours, and their
+# median ratio scales the bell's forecast (energy x, height sqrt x). Backtest:
+# false flat calls 31-48 per bell -> 0-1; La Jolla kept its 5 true ones.
+MOP_ANCHOR_CLAMP = (0.5, 4.0)
+MOP_ANCHOR_DEAD = (0.8, 1.25)   # inside this the forecast is left alone: no noise for no bias
+MOP_ANCHOR_MIN_N = 8
 MOP_DAMAGE = {
     'A': {"knots": ((1.574, 0.72), (2.185, 1.18), (2.512, 1.46), (2.936, 1.7), (3.273, 1.98), (3.687, 2.24), (4.156, 2.55), (4.515, 2.77), (4.781, 3.07), (5.21, 3.28), (6.078, 3.99), (7.282, 4.63), (8.773, 5.48), (10.855, 6.76), (15.731, 10.46), (20.356, 14.39), (30.609, 21.58)),
           "witness": {"buoy": '284', "name": 'Capistrano Beach Nearshore', "km": 14.5, "rank": (0.75, 0.85), "flat_right": (0.5, 0.66), "n": 645}},
@@ -1620,6 +1646,41 @@ MOP_DAMAGE = {
 }
 
 
+def mop_nowcast_F(src, label, hours=80):
+    """The point's last `hours` of CDIP's nowcast, as F per UTC hour."""
+    dds = src.get("mopnow_dds_%s" % label, "%s/%s_nowcast.nc.dds" % (MOP_BASE, label), timeout=30)
+    n = int(re.search(r"waveTime\[waveTime = (\d+)\]", dds).group(1))
+    nf = int(re.search(r"waveEnergyDensity\[waveTime = \d+\]\[waveFrequency = (\d+)\]", dds).group(1))
+    lo = max(0, n - hours)
+    txt = src.get("mopnow_%s" % label, "%s/%s_nowcast.nc.ascii?waveTime[%d:1:%d],waveFrequency,waveBandwidth,"
+                  "waveEnergyDensity[%d:1:%d][0:1:%d]" % (MOP_BASE, label, lo, n - 1, lo, n - 1, nf - 1), timeout=40)
+    a = parse_mop_ascii(txt)
+    fr, bw = a.get("waveFrequency") or [], a.get("waveBandwidth") or []
+    out = {}
+    for t, r in zip(a.get("waveTime") or [], parse_mop_grid(txt) or []):
+        F = spectrum_F(r, fr, bw)
+        if F is not None:
+            out[int(t) // 3600] = F
+    return out
+
+
+def mop_anchor(pt, now_F, t_now):
+    """This run's bias at the read point: the median of nowcast F over the
+    forecast file's own F, across the past hours both cover. None when fewer
+    than 8 hours match."""
+    rs = []
+    for t, f in zip(pt.get("t") or [], pt.get("F") or []):
+        h = int(t.timestamp() // 3600)
+        if t < t_now and f is not None and f > 0.05 and h in now_F:
+            rs.append(now_F[h] / f)
+    if len(rs) < MOP_ANCHOR_MIN_N:
+        return None
+    rs.sort()
+    raw = rs[len(rs) // 2]
+    x = 1.0 if MOP_ANCHOR_DEAD[0] <= raw <= MOP_ANCHOR_DEAD[1] else max(MOP_ANCHOR_CLAMP[0], min(MOP_ANCHOR_CLAMP[1], raw))
+    return {"x": round(x, 3), "raw": round(raw, 3), "n": len(rs)}
+
+
 def mop_drives(zk):
     """True where CDIP's swell has earned the bell's score."""
     return bool((MOP_DAMAGE.get(zk) or {}).get("witness"))
@@ -1632,10 +1693,11 @@ def swell_cdip_card(zk, scored):
     m = MOP_DAMAGE.get(zk)
     if not m:
         return None
-    read = any((s.get("feats") or {}).get("damage_mop") is not None for s in scored or [])
+    fs = [s.get("feats") or {} for s in scored or []]
+    anchor = next((f["mop_anchor"] for f in fs if f.get("mop_anchor") is not None), None)
     if m.get("witness"):
-        return dict(m["witness"], drives=True, read=read)
-    return {"drives": False, "read": read, "why": m.get("watching")}
+        return dict(m["witness"], drives=True, read=any(f.get("damage_src") == "cdip" for f in fs), anchor=anchor)
+    return {"drives": False, "read": any(f.get("damage_mop") is not None for f in fs), "why": m.get("watching"), "anchor": anchor}
 
 
 def parse_mop_grid(text, name="waveEnergyDensity"):
@@ -1735,9 +1797,11 @@ def swell_from_cdip(feats, zk, zc, mop, w):
     logged beside the old one wherever it exists. The words then describe
     the swell the score read. Mutates feats; returns the damage source."""
     md = mop_damage(zk, zc, mop, w)
+    anch = (mop.data.get("anchor") if mop is not None and mop.ok else None) or None
     feats["damage_engine"], feats["damage_mop"] = feats.get("damage"), md
+    feats["mop_anchor"] = anch["x"] if (anch and md is not None) else None
     feats["damage_src"] = "model" if feats.get("damage") is not None else None
-    if md is not None and mop_drives(zk):
+    if md is not None and mop_drives(zk) and anch:   # an unanchored forecast runs calm: it never drives
         feats["damage"], feats["damage_src"] = md, "cdip"
         near = mop_window(mop.data["points"][zc["mop"]["_bell"]], w)
         if near:
@@ -1837,6 +1901,8 @@ def cmd_swellcheck(args):
         picks = {}
         for r in rows:
             if r.get("zone") != zk or r.get("damage_engine") in (None, "") or r.get("damage_mop") in (None, ""):
+                continue
+            if r.get("mop_anchor") in (None, ""):   # before 2026-11-30 the forecast ran calm, unanchored: not graded
                 continue
             try:
                 lead, ws = float(r["lead_h"]), datetime.fromisoformat(r["window_start"])
@@ -2672,7 +2738,8 @@ def fetch_all(zone_cfg, offline=False, fixture_set="normal"):
     if nws_covered(zone_cfg) and lon > -130:   # the Blend covers the contiguous US only
         f["nbm"] = fetch_nbm(src, lat, lon, tzname)
     if zone_cfg.get("mop"):
-        f["mop"] = fetch_mop(src, sorted(set(zone_cfg["mop"].values())), spectra=(zone_cfg["mop"].get("_bell"),))
+        f["mop"] = fetch_mop(src, sorted(set(zone_cfg["mop"].values())), spectra=(zone_cfg["mop"].get("_bell"),),
+                             t_now=src.fixture_now() if getattr(src, "offline", False) else None)
     if not f["marine"].ok and f["marine_alt"].ok:
         # the first voice is down; the second carries the read, marked so
         # confidence caps agreement and the message admits the substitution
@@ -2871,6 +2938,16 @@ def tide_range_ft(tides, w):
     return (max(fts) - min(fts)) if len(fts) >= 2 else None
 
 
+def own_buoy(zc):
+    """True when the bell's buoy stands in the bell's own water. A bell whose
+    only buoy is its offshore buoy (Kona's 51003, 497 km out in open ocean;
+    Santa Barbara's 46054, west of Conception) has none: that buoy sees other
+    water, so it may neither anchor the model nor judge the flat light
+    (2026-11-30, after it called three of Kona's mornings broken)."""
+    b = (zc or {}).get("buoy")
+    return bool(b) and b != "none" and b != zc.get("buoy_offshore")
+
+
 def buoy_anchor(fetches, t_now, zone_cfg=None):
     """Rolling correction of the model against the zone's own buoy: median of
     obs/model height over the last 48h of matched hours. The casting scale
@@ -2887,7 +2964,7 @@ def buoy_anchor(fetches, t_now, zone_cfg=None):
     # error. Kona's anchor read 1.39-1.60 every run 2026-10-09..14 and the
     # bell scored 1.0 in 103 of 108 windows against a 23% casting band — the
     # hindcast it was certified on never had an anchor at all.
-    if zone_cfg and zone_cfg.get("buoy") and zone_cfg.get("buoy") == zone_cfg.get("buoy_offshore"):
+    if zone_cfg and not own_buoy(zone_cfg):
         return None
     mp, ma = fetches.get("ndbc_primary"), fetches.get("marine")
     if not (mp and mp.ok and ma and ma.ok):
@@ -4672,6 +4749,8 @@ LOG_COLS = ["run_ts", "zone", "window_key", "window_start", "window_kind", "lead
             # the swell, both ways (2026-11-12): the offshore model's damage,
             # CDIP's from its spectra, and which one the score read
             "damage_engine", "damage_mop", "damage_src",
+            # the forecast's hold to CDIP's own nowcast that run (2026-11-30)
+            "mop_anchor",
             # perfect_gate stays the PHYSICAL answer (so gate_hold_rates keeps
             # grading the same quantity across the change); rang records what
             # the bell was actually willing to promise
@@ -4838,7 +4917,8 @@ def score_zone(zone_key, zone_cfg, fetches, t_now, horizon_h=72, skill_corr=None
         if wcorr and wcorr.get("on"):
             flags = list(flags) + ["wind%+.1f" % wcorr["kn"]]
         if mop_drives(zone_key) and feats.get("damage_src") != "cdip":
-            flags = list(flags) + ["swell:model (CDIP unread)"]
+            flags = list(flags) + ["swell:model (CDIP unread)" if feats.get("damage_mop") is None
+                                   else "swell:model (CDIP's nowcast unread)"]
         raw_score = score
         if skill_corr:
             bucket = skill_bucket((w["start"] - t_now).total_seconds() / 3600.0)
@@ -4898,6 +4978,27 @@ def score_zone(zone_key, zone_cfg, fetches, t_now, horizon_h=72, skill_corr=None
                        "feats_model": feats_model, "wind_corr_kn": (wcorr or {}).get("kn") if feats_model else None,
                        "score_model": score_window(feats_model)[0] if feats_model else None})
     return scored
+
+
+NIGHT_READ = (4, 35)        # Pacific: the pre-dawn read, ~1.5 h before the earliest dawn window
+NIGHT_MAX_WAIT_S = 21000    # 5 h 50 m: a GitHub job may live 6 h
+NIGHT_HOP_S = 20700         # 5 h 45 m, then the watch hands itself on
+
+
+def nightwatch_plan(t_now, state):
+    """GitHub fires this repo's crons 1-10 h late (the 2am read never landed
+    before 8:30am in November 2026), but a dispatched run starts within a
+    minute - so the night watch waits on the runner and dispatches the
+    pre-dawn read itself. ("read", s): dispatch it after s seconds;
+    ("hop", s): hand the watch on after s; ("none", 0): nothing owed."""
+    pt = t_now.astimezone(ZoneInfo("America/Los_Angeles"))
+    target = pt.replace(hour=NIGHT_READ[0], minute=NIGHT_READ[1], second=0, microsecond=0)
+    if target <= pt:
+        if pt.hour < 9:   # the watch itself landed late: read now only if the morning is still owed
+            return ("read", 0) if morning_owed(state, t_now) else ("none", 0)
+        target += timedelta(days=1)
+    wait = int((target.astimezone(timezone.utc) - t_now.astimezone(timezone.utc)).total_seconds())
+    return ("read", wait) if wait <= NIGHT_MAX_WAIT_S else ("hop", NIGHT_HOP_S)
 
 
 def morning_owed(state, t_now):
@@ -5434,7 +5535,7 @@ def ledger_promise(state, zk, zc, payload, sst_c, t_now, texted=0, fetches=None)
               "forecast": {"swell_ft": _r1(p.get("hgt_ft")), "per_s": _r1(p.get("per_s")),
                            "wind_kn": _r1(f.get("wind_window_eff_kn", f.get("wind_window_max_kn"))),
                            "cloud_pct": _r0(f.get("cloud_pct")),
-                           "buoy_expect_ft": buoy_expectation_ft(zc, fetches, w),
+                           "buoy_expect_ft": buoy_expectation_ft(zc, fetches, w) if own_buoy(zc) else None,
                            "odds": payload.get("odds"),
                            "mop_ft": next((c["ft"] for c in (payload.get("coves") or [])
                                            if c["name"] == (payload.get("entries") or [None])[0]), None),
@@ -5537,7 +5638,7 @@ def observe_window(zc, fetches, start, end):
     reaches back. None when nothing can be read yet."""
     obs = {}
     mp = fetches.get("ndbc_primary")
-    if mp is not None and mp.ok:
+    if mp is not None and mp.ok and own_buoy(zc):   # a buoy in other water never testifies
         rows = [r for r in (mp.data or {}).get("rows", [])
                 if r.get("wvht_m") is not None and start <= r["t"] <= end]
         if rows:
@@ -5693,8 +5794,63 @@ def verdict_words(e):
     elif v == "broke":
         s = "broke - %s" % ", ".join(m.get("failed") or [])
     else:
-        return v
-    return s + (" (%s not read)" % ", ".join(unread) if unread else "")
+        s, unread = v, []
+    s += (" (%s not read)" % ", ".join(unread) if unread else "")
+    rj = m.get("rejudged")
+    if rj and rj.get("was") != v:   # a verdict judged again says so, what it was, and why
+        s += " - re-judged %s (was %s): %s" % (rj["at"], rj["was"], rj["why"])
+    return s
+
+
+def rejudge_far_buoy(state, zk, zc, t_now):
+    """Mornings judged before 2026-11-30 by a buoy that is not the bell's own
+    water are judged again without it, in the open: each says what it was and
+    why it changed. Idempotent. Returns the entries judged again."""
+    if own_buoy(zc):
+        return []
+    b = zc.get("buoy")
+    pos = BUOY_POSITIONS.get(b)
+    far = ("%d km away" % round(km_between(zc["lat"], zc["lon"], pos[0], pos[1]))) if pos else "away"
+    changed = []
+    for e in (state.get("ring_ledger") or {}).get(zk) or []:
+        m = e.get("morning") or {}
+        lights = m.get("lights") or {}
+        if "flat" not in lights or m.get("buoy_ft") is None or m.get("mop_ft") is not None or m.get("rejudged"):
+            continue
+        was = m.get("verdict")
+        lights.pop("flat")
+        for k in ("buoy_ft", "buoy_s", "buoy_n"):
+            m.pop(k, None)
+        m["failed"] = [k for k, v in lights.items() if v is False]
+        if was in ("held", "broke"):
+            m["verdict"] = "unverified" if len(lights) < 2 else ("broke" if m["failed"] else "held")
+        m["rejudged"] = {"at": t_now.date().isoformat(), "was": was,
+                         "why": "the flat light had been read from buoy %s, %s in other water; nothing stands "
+                                "close enough to judge this coast's swell, so that light is not read here" % (b, far)}
+        changed.append(e)
+    return changed
+
+
+def social_enqueue_correction(state, zk, zc, changed, rec):
+    """The record corrected in public, once: mornings whose verdict changed."""
+    moved = [e for e in changed if (e.get("morning") or {}).get("verdict") != (e["morning"].get("rejudged") or {}).get("was")]
+    if not moved:
+        return False
+    name = zc["bell"]["name"]
+    dl = [datetime.fromisoformat(e["start"]).strftime("%b %-d") for e in moved]
+    days = dl[0] if len(dl) == 1 else ", ".join(dl[:-1]) + " and " + dl[-1]
+    one, verdicts = len(moved) == 1, {e["morning"]["verdict"] for e in moved}
+    tally = "%d rings, %d held" % (rec["rings"], rec["held"]) + (", %d broke" % rec["broke"] if rec["broke"] else "")
+    text = ("The record, corrected: %s's %s of %s %s judged again%s. %s flat light had been judged by buoy %s, far out "
+            "in other water; nothing stands close enough to judge that coast's swell, so the light is no longer read "
+            "there. The record: %s. %s/record/"
+            % (name, "morning" if one else "mornings", days, "is" if one else "are",
+               (" and " + next(iter(verdicts))) if len(verdicts) == 1 else "", "Its" if one else "Their",
+               zc.get("buoy"), tally, SITE_HOST))
+    card = {"kind": "record", "head": "THE RECORD, CORRECTED", "eyebrow": "THE DIVE BELL · THE RECORD",
+            "lines": ["%s · %s" % (name, days), "judged again without a buoy in other water", "The record: " + tally],
+            "foot": SITE_HOST + "/record/"}
+    return social_enqueue(state, "record-corrected:%s:%s" % (zk, days), "record", text, card)
 
 
 def promise_words(e):
@@ -5978,7 +6134,10 @@ def bell_page(zk, bz, zc, state, t_now):
                       "each source called flat, the buoy measured %d%% among the calmest with CDIP, %d%% with the old "
                       "offshore model%s" % (sc_["n"], sc_["name"], sc_["km"], round(100 * sc_["flat_right"][1]),
                                             round(100 * sc_["flat_right"][0]),
-                                            "" if sc_.get("read") else " · CDIP did not answer this run, so the offshore model stood in")))
+                                            ("" if sc_.get("read") else " · CDIP did not answer this run, so the offshore model stood in")
+                                            + ((" · CDIP's forecast runs calm against its own buoy-driven nowcast here, so each run "
+                                                "holds it to the last three days (x%.1f in swell energy this run)" % sc_["anchor"])
+                                               if sc_.get("read") and sc_.get("anchor") not in (None, 1.0) else ""))))
     elif sc_ and sc_.get("read"):
         cards.append(("Swell, two readings", "watching",
                       "CDIP's nearshore model is logged beside the offshore model on every window here, not yet in "
@@ -6649,6 +6808,7 @@ def cmd_run(args):
                     "damage_engine": round(s["feats"]["damage_engine"], 2) if s["feats"].get("damage_engine") is not None else "",
                     "damage_mop": round(s["feats"]["damage_mop"], 2) if s["feats"].get("damage_mop") is not None else "",
                     "damage_src": s["feats"].get("damage_src") or "",
+                    "mop_anchor": s["feats"].get("mop_anchor") if s["feats"].get("mop_anchor") is not None else "",
                     "p_dry": (s.get("odds") or {}).get("p_dry", "") if (s.get("odds") or {}).get("p_dry") is not None else "",
                     "kd490_m1": s["feats"].get("kd490") if s["feats"].get("kd490") is not None else "",
                     "perfect_gate": "PASS" if perfect_gate(fm, s["score_model"] if s.get("score_model") is not None else s["score"], sst, zc)[0] else "",
@@ -6739,6 +6899,9 @@ def cmd_run(args):
                 for judged in ledger_verify(state, zk, zc, fetches, t_now):
                     social_enqueue_record(state, zk, zc, judged,
                                           ledger_record(state["ring_ledger"].get(zk, []), t_now))
+            rj = rejudge_far_buoy(state, zk, zc, t_now)   # once: mornings a buoy in other water judged
+            if rj:
+                social_enqueue_correction(state, zk, zc, rj, ledger_record(state["ring_ledger"].get(zk, []), t_now))
             lr = ledger_record(state.get("ring_ledger", {}).get(zk, []), t_now)
             rec.update(rings=lr["rings"], held=lr["held"], broke=lr["broke"],
                        taken_back=lr["taken_back"], unverified=lr["unverified"])
@@ -9259,6 +9422,70 @@ def _cmd_test(args):
           "flat" not in ledger_verify({"ring_ledger": {"A": [dict(e_r, morning=None, forecast=dict(e_r["forecast"], buoy_expect_ft=None))]}}
                                       if False else {"ring_ledger": {"A": [{k: v for k, v in dict(e_r, forecast=dict(e_r["forecast"], buoy_expect_ft=None)).items() if k != "morning"}]}},
                                       "A", zc, {"weather": mkwx(3.0, 0.0, 10), "ndbc_primary": buoy}, we + timedelta(hours=3))[0]["morning"]["lights"])
+    # (kb) a buoy in other water never judges a bell's flat light, and the
+    # mornings it judged are judged again in the open (2026-11-30: three Kona
+    # mornings were called broken by buoy 51003, 497 km out in open ocean)
+    zk_k = CONFIG["zones"]["K"]
+    check("(kb) only a bell's own water has a buoy: Kona and Santa Barbara read theirs as other water",
+          not own_buoy(zk_k) and not own_buoy(CONFIG["zones"]["I"]) and not own_buoy(CONFIG["zones"]["L"])
+          and own_buoy(zc) and own_buoy(CONFIG["zones"]["J"]) and own_buoy(CONFIG["zones"]["D"]))
+    big_k = Fetch("ndbc_primary", True, {"rows": [dict(r_, wvht_m=3.0) for r_ in buoy.data["rows"]]})
+    e_k = {k: v for k, v in dict(e_r, cove_mop=None, forecast=dict(e_r["forecast"], buoy_expect_ft=2.4, mop_ft=None)).items()
+           if k != "morning"}
+    st_k = {"ring_ledger": {"K": [dict(e_k)]}}
+    ledger_verify(st_k, "K", zk_k, {"weather": mkwx(3.0, 0.0, 10), "ndbc_primary": big_k}, we + timedelta(hours=3))
+    m_k = st_k["ring_ledger"]["K"][0]["morning"]
+    check("(kb) Kona's far buoy reads 9.8 ft and is not asked: held on glass, dry and sun, flat not read",
+          m_k["verdict"] == "held" and "flat" not in m_k["lights"] and "buoy_ft" not in m_k
+          and verdict_words(st_k["ring_ledger"]["K"][0]) == "held on glass, dry, sun (flat not read)", str(m_k))
+    m_old = {"verdict": "broke", "lights": {"flat": False, "glass": True, "dry": True, "sun": True}, "failed": ["flat"],
+             "buoy_ft": 9.8, "buoy_s": 16.0, "buoy_n": 6, "wind_kn": 1.9, "cloud_pct": 8, "rain_in": 0.0}
+    st_j = {"ring_ledger": {"K": [dict(e_k, status="rung", morning=dict(m_old, lights=dict(m_old["lights"])))],
+                            "A": [dict(e_k, status="rung", morning=dict(m_old, lights=dict(m_old["lights"])))]}}
+    ch_k = rejudge_far_buoy(st_j, "K", zk_k, we + timedelta(days=2))
+    ch_a = rejudge_far_buoy(st_j, "A", zc, we + timedelta(days=2))
+    mj = st_j["ring_ledger"]["K"][0]["morning"]
+    vw_k = verdict_words(st_j["ring_ledger"]["K"][0])
+    check("(kb) a morning the far buoy called broken is judged again in the open: held, saying what it was and why",
+          len(ch_k) == 1 and mj["verdict"] == "held" and mj["failed"] == [] and "flat" not in mj["lights"] and "buoy_ft" not in mj
+          and mj["rejudged"]["was"] == "broke" and vw_k.startswith("held on glass, dry, sun (flat not read) - re-judged ")
+          and "(was broke)" in vw_k and "buoy 51003, 497 km away" in vw_k, "%s | %s" % (mj, vw_k))
+    check("(kb) judged again only once; a bell's own buoy keeps its verdict",
+          rejudge_far_buoy(st_j, "K", zk_k, we + timedelta(days=3)) == [] and ch_a == []
+          and st_j["ring_ledger"]["A"][0]["morning"]["verdict"] == "broke")
+    st_jf = {"ring_ledger": st_j["ring_ledger"], "feed": [], "social_queue": [], "social_posted": {}}
+    ok_c = social_enqueue_correction(st_jf, "K", zk_k, ch_k, ledger_record(st_j["ring_ledger"]["K"], we + timedelta(days=2)))
+    check("(kb) the correction is said in public once, in the feed, with the new record",
+          ok_c and st_jf["feed"][-1]["title"] == "The record" and "The record, corrected: Kona's morning of" in st_jf["feed"][-1]["text"]
+          and "morning of Aug 11 is judged again and held. Its flat light" in st_jf["feed"][-1]["text"]
+          and "1 rings, 1 held" in st_jf["feed"][-1]["text"]
+          and not social_enqueue_correction(st_jf, "K", zk_k, ch_k, {"rings": 1, "held": 1, "broke": 0}), st_jf["feed"][-1]["text"])
+    saved_be = g7["buoy_expectation_ft"]
+    g7["buoy_expectation_ft"] = lambda *a_: 9.9
+    try:
+        st_pk = {}
+        ledger_promise(st_pk, "K", zk_k, pr, 20.0, t_r, fetches={})
+        ledger_promise(st_pk, "A", zc, pr, 20.0, t_r, fetches={})
+    finally:
+        g7["buoy_expectation_ft"] = saved_be
+    check("(kb) a far buoy sets no expectation for a new promise; a bell's own buoy does",
+          st_pk["ring_ledger"]["K"][0]["forecast"]["buoy_expect_ft"] is None
+          and st_pk["ring_ledger"]["A"][0]["forecast"]["buoy_expect_ft"] == 9.9)
+
+    # (nw) the night watch: GitHub's crons land hours late, a dispatched run
+    # does not - wait on the runner for 4:35am Pacific, hand on past six hours
+    PTz = ZoneInfo("America/Los_Angeles")
+    st_nw = {"last_scored": datetime(2026, 12, 1, 19, 40, tzinfo=PTz).isoformat()}
+    nw = [nightwatch_plan(datetime(2026, 12, 1, 19, 40, tzinfo=PTz), st_nw),
+          nightwatch_plan(datetime(2026, 12, 1, 23, 10, tzinfo=PTz), st_nw),
+          nightwatch_plan(datetime(2026, 12, 2, 3, 0, tzinfo=PTz), st_nw),
+          nightwatch_plan(datetime(2026, 12, 2, 5, 0, tzinfo=PTz), st_nw),
+          nightwatch_plan(datetime(2026, 12, 2, 5, 0, tzinfo=PTz), {"last_scored": datetime(2026, 12, 2, 4, 36, tzinfo=PTz).isoformat()}),
+          nightwatch_plan(datetime(2026, 12, 2, 12, 0, tzinfo=PTz), st_nw),
+          nightwatch_plan(datetime(2027, 3, 13, 23, 0, tzinfo=PTz), st_nw)]
+    check("(nw) waits for 4:35am Pacific, hands on past a job's six hours, reads a morning still owed, keeps real hours across DST",
+          nw == [("hop", 20700), ("read", 19500), ("read", 5700), ("read", 0), ("none", 0), ("hop", 20700), ("read", 16500)], str(nw))
+
     check("(rc) the buoy expectation is the model's height over the window, in this bell's scale",
           buoy_expectation_ft(zc, {"marine": Fetch("marine", True, {"wave_height": {ws: 0.5, ws + timedelta(hours=1): 0.5}})}, pr["w"])
           == round(0.5 * model_height_scale(zc) * 3.281, 1) and buoy_expectation_ft(zc, {}, pr["w"]) is None)
@@ -9688,6 +9915,7 @@ def _cmd_test(args):
           fm_ms2.ok and fm_ms2.data["points"]["D0482"].get("F") is None and fm_ms2.data["points"]["D0482"]["hs"][0] == 0.3)
     zd_ms = CONFIG["zones"]["D"]
     fe_ms = {"damage": 5.0, "dmg_parts": {"hgt_ft": 4.0, "per_s": 9.0, "dir": 270}}
+    fm_ms.data["anchor"] = {"x": 1.0, "raw": 1.0, "n": 24}   # held to the nowcast (see (ma))
     src_ms = swell_from_cdip(fe_ms, "D", zd_ms, fm_ms, w_ms)
     want_ms = round(qmap_damage(kn_ms, 2.4544), 3)
     check("(ms) a proven bell scores CDIP's swell, keeps the old number beside it, and its words describe the shore (1 ft @ 14 s, not the model's 4 ft chop)",
@@ -9724,13 +9952,57 @@ def _cmd_test(args):
           sorted(wf) == [int(t_wf.timestamp()) // 3600, int(t_wf.timestamp()) // 3600 + 1]
           and abs(wf[int(t_wf.timestamp()) // 3600] - 2.4544) < 1e-3          # the flagged half-hour (50 m2/Hz) left out
           and abs(wf[int(t_wf.timestamp()) // 3600 + 1] - 3 * 2.4544) < 2e-3, str(wf))
+    # (ma) CDIP's forecast held to CDIP's own nowcast: it ran calm all along
+    # the Southern California coast (2026-11-30), so every run measures the
+    # bias over the past hours both cover and scales the bell's forecast
+    t0_ma = datetime(2026, 11, 28, 0, 0, tzinfo=timezone.utc)
+    pt_ma = {"t": [t0_ma + timedelta(hours=3 * i) for i in range(16)], "F": [1.0] * 16}
+    now_ma = {int((t0_ma + timedelta(hours=h)).timestamp()) // 3600: 3.0 for h in range(0, 48)}
+    tn_ma = t0_ma + timedelta(hours=30)   # 10 past samples, 6 still ahead
+    a_ma = mop_anchor(pt_ma, now_ma, tn_ma)
+    check("(ma) the bias is the nowcast over the forecast across past hours only",
+          a_ma == {"x": 3.0, "raw": 3.0, "n": 10}, str(a_ma))
+    check("(ma) a small bias is left alone; a wild one is held to 4x; too few hours, no anchor",
+          mop_anchor(pt_ma, {h: 1.1 for h in now_ma}, tn_ma)["x"] == 1.0
+          and mop_anchor(pt_ma, {h: 30.0 for h in now_ma}, tn_ma)["x"] == 4.0
+          and mop_anchor(pt_ma, now_ma, t0_ma + timedelta(hours=12)) is None)
+    hrs_ma = [int((t0_ma + timedelta(hours=h)).timestamp()) for h in range(0, 48)]
+    dds_ma = "Dataset {\n    Int32 waveTime[waveTime = 48];\n    Float32 waveEnergyDensity[waveTime = 48][waveFrequency = 3];\n} x;\n"
+    now_txt = ("waveTime[48]\n%s\n\nwaveFrequency[3]\n0.0625, 0.1, 0.25\n\nwaveBandwidth[3]\n0.01, 0.01, 0.01\n\n"
+               "waveEnergyDensity.waveEnergyDensity[48][3]\n%s\n\n"
+               % (", ".join(str(h) for h in hrs_ma), "\n".join("[%d], 3.0, 1.5, 9.0" % i for i in range(48))))
+    fc_txt = ("waveTime[16]\n%s\n\nwaveHs[16]\n%s\n\nwaveTp[16]\n%s\n\nwaveDp[16]\n%s\n\n"
+              "waveFrequency[3]\n0.0625, 0.1, 0.25\n\nwaveBandwidth[3]\n0.01, 0.01, 0.01\n\n"
+              "waveEnergyDensity.waveEnergyDensity[16][3]\n%s\n\n"
+              % (", ".join(str(int(t.timestamp())) for t in pt_ma["t"]), ", ".join(["0.4"] * 16), ", ".join(["14.0"] * 16),
+                 ", ".join(["210.0"] * 16), "\n".join("[%d], 1.0, 0.5, 9.0" % i for i in range(16))))
+    fm_ma = fetch_mop(_MSrc({"mop_D0482": fc_txt, "mop_OC281": asc, "mopnow_dds_D0482": dds_ma, "mopnow_D0482": now_txt}),
+                      ["D0482", "OC281"], spectra=("D0482",), t_now=tn_ma)
+    pm = fm_ma.data["points"]
+    check("(ma) the read point's bias scales every point of the bell: energy x3, height sqrt(3), the raw kept",
+          fm_ma.data["anchor"]["x"] == 3.0 and abs(pm["D0482"]["F"][0] - 3 * pm["D0482"]["F_raw"][0]) < 1e-9
+          and abs(pm["OC281"]["hs"][0] - math.sqrt(3) * pm["OC281"]["hs_raw"][0]) < 1e-9
+          and abs(pm["D0482"]["hs"][0] - 0.4 * math.sqrt(3)) < 1e-9, str(fm_ma.data["anchor"]))
+    fm_na = fetch_mop(_MSrc({"mop_D0482": fc_txt}), ["D0482"], spectra=("D0482",), t_now=tn_ma)
+    fe_na = {"damage": 5.0, "dmg_parts": {}}
+    w_ma = {"start": t0_ma + timedelta(hours=34), "end": t0_ma + timedelta(hours=37), "kind": "dawn"}
+    check("(ma) without the nowcast the forecast is logged but never drives - it ran calm",
+          fm_na.data["anchor"] is None and "hs_raw" not in fm_na.data["points"]["D0482"]
+          and swell_from_cdip(fe_na, "D", zd_ms, fm_na, w_ma) == "model" and fe_na["damage"] == 5.0
+          and fe_na["damage_mop"] is not None and fe_na["mop_anchor"] is None)
+    fe_an = {"damage": 5.0, "dmg_parts": {}}
+    check("(ma) with it, the bell scores the held forecast and logs the hold",
+          swell_from_cdip(fe_an, "D", zd_ms, fm_ma, w_ma) == "cdip" and fe_an["mop_anchor"] == 3.0
+          and abs(fe_an["damage"] - round(qmap_damage(MOP_DAMAGE["D"]["knots"], 3 * 2.4544), 3)) < 2e-3
+          and "mop_anchor" in LOG_COLS, str(fe_an.get("damage")))
     check("(ms) the log carries both swells and which one scored",
           all(c in LOG_COLS for c in ("damage_engine", "damage_mop", "damage_src")))
-    card_ms = swell_cdip_card("D", [{"feats": {"damage_mop": 1.0}}])
+    card_ms = swell_cdip_card("D", [{"feats": {"damage_mop": 1.0, "damage_src": "cdip", "mop_anchor": 2.9}}])
     bz_ms = dict(bz_y, swell_cdip=card_ms)
     pg_ms = bell_page("A", bz_ms, zc, st_y, t_y)
     check("(ms) the page names the swell source and the buoy that put it in charge",
           card_ms["drives"] and card_ms["read"] and "Swell, read at the shore" in pg_ms and "Scripps Nearshore buoy" in pg_ms
+          and "holds it to the last three days (x2.9 in swell energy this run)" in pg_ms
           and "84% among the calmest with CDIP, 64% with the old offshore model" in pg_ms)
     check("(ms) a watching bell says so; a bell CDIP does not reach says nothing",
           swell_cdip_card("E", [{"feats": {"damage_mop": 1.0}}])["drives"] is False and swell_cdip_card("J", []) is None)
@@ -9952,6 +10224,7 @@ def main():
     sub.add_parser("owed", help="exit 0 when today's morning read never landed (the guard scores instead of ingesting)")
     p_post = sub.add_parser("post", help="pay the public-voice queue to every wired account")
     p_post.add_argument("--dry-run", action="store_true")
+    sub.add_parser("nightwatch", help="print the night watch's plan: read|hop|none and seconds to wait")
     p_swc = sub.add_parser("swellcheck", help="grade the logged swell forecasts, CDIP's and the old model's, against buoys CDIP never uses")
     p_swc.add_argument("--days", type=int, default=35)
     p_swc.add_argument("--notify", action="store_true")
@@ -9998,6 +10271,8 @@ def main():
         cmd_post(args)
     elif args.cmd == "swellcheck":
         cmd_swellcheck(args)
+    elif args.cmd == "nightwatch":
+        print("%s %d" % nightwatch_plan(now_pt(), load_state()))
     elif args.cmd == "owed":
         owed = morning_owed(load_state(), now_pt())
         print("morning read: %s" % ("OWED - no scoring run since 2am Pacific today" if owed else "landed"))

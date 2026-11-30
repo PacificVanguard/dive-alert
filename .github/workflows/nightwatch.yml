@@ -1,0 +1,64 @@
+name: nightwatch
+
+# The pre-dawn read, on time. GitHub fires this repo's crons 1-10 hours late:
+# all November 2026 no run landed between 10:30pm and 8:30am Pacific, so the
+# board a diver opened at dawn was 8-11 hours old. A DISPATCHED run starts
+# within a minute, so the night watch waits on the runner itself and
+# dispatches the read at 4:35am Pacific (dive_alert.py nightwatch_plan).
+# A job may live six hours: a watch that would wait longer hands itself on
+# after 5h45m. Only the newest watch keeps waiting (concurrency), so a late
+# cron landing mid-watch simply takes over. Dispatches made with the
+# workflow's own token do start runs (workflow_dispatch is the exception to
+# GitHub's no-recursion rule); nothing here needs a secret.
+
+on:
+  schedule:
+    - cron: "37 3 * * *"   # ~7:37pm PST / 8:37pm PDT; it starts the watch whenever it lands
+  workflow_dispatch:
+    inputs:
+      leg:
+        description: "leg of the watch (set by the watch itself)"
+        default: "0"
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: nightwatch
+  cancel-in-progress: true
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Wait for the pre-dawn read
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LEG: ${{ inputs.leg || '0' }}
+        run: |
+          if [ "$LEG" -ge 6 ]; then
+            echo "six legs without a read - the planner is wrong; stopping"
+            exit 1
+          fi
+          plan=$(python dive_alert.py nightwatch)
+          action=$(echo "$plan" | awk '{print $1}')
+          secs=$(echo "$plan" | awk '{print $2}')
+          echo "leg $LEG: $action after ${secs}s (now $(TZ=America/Los_Angeles date '+%a %-I:%M%p %Z'))"
+          sleep "$secs"
+          if [ "$action" = "read" ]; then
+            gh workflow run dive.yml --repo "${{ github.repository }}" -f mode=run
+            echo "the pre-dawn read is dispatched"
+          elif [ "$action" = "hop" ]; then
+            gh workflow run nightwatch.yml --repo "${{ github.repository }}" -f leg=$((LEG + 1))
+            echo "the watch is handed on"
+          else
+            echo "nothing owed this morning"
+          fi
