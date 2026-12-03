@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:00:00-08:00",
+ "updated": "2026-12-03T05:00:00-08:00",
  "sms_live": true,
  "zones": {
   "A": {
@@ -41,8 +41,8 @@
     "number": "833-858-2355",
     "text": "Text LAGUNA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - LAGUNA BEACH, the week ahead as of Thu 4am.\nBest: Mon dusk, 7.0 of 10 - workable, held back by stirred-up water. In by 2:42pm at Divers Cove.\nThu 1.0 / Fri 1.1 / Sat 3.5 / Sun 3.5 / Mon 7.0 / Tue 5.9 / Wed 7.0\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - LAGUNA BEACH, the week ahead as of Thu 5am.\nBest: Mon dusk, 7.0 of 10 - workable, held back by stirred-up water. In by 2:42pm at Divers Cove.\nThu 1.0 / Fri 1.0 / Sat 3.5 / Sun 3.5 / Mon 7.0 / Tue 5.9 / Wed 7.0\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": null,
    "sst_f": 71,
    "windows": [
@@ -60,10 +60,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 10% of runs",
+     "veto": "models split: glassy in 0% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.1,
+      "p_glass": 0.0,
       "p_dry": 0.94,
       "n": 51
      },
@@ -138,8 +138,8 @@
       "dir": 213
      },
      "swell_src": "cdip",
-     "wind_kn": 7.8,
-     "cloud": 84,
+     "wind_kn": 11.6,
+     "cloud": 99,
      "cloud_nbm": 72,
      "dry_h": 12,
      "tide": {
@@ -239,10 +239,10 @@
       "dir": 211
      },
      "swell_src": "cdip",
-     "wind_kn": 11.3,
+     "wind_kn": 12.2,
      "cloud": 100,
-     "cloud_nbm": 64,
-     "dry_h": 20,
+     "cloud_nbm": 65,
+     "dry_h": 1,
      "tide": {
       "ft": 2.0,
       "trend": "rising"
@@ -273,7 +273,7 @@
      "coves": [
       {
        "name": "Shaw's Cove",
-       "score": 1.5,
+       "score": 1.4,
        "mapped": true,
        "ft": 3.2,
        "s": 18.2
@@ -343,7 +343,7 @@
      "wind_kn": 5.6,
      "cloud": 2,
      "cloud_nbm": 8,
-     "dry_h": 3,
+     "dry_h": 1,
      "tide": {
       "ft": 5.6,
       "trend": "falling"
@@ -354,7 +354,7 @@
      "start": "2026-12-04T14:42:00-08:00",
      "end": "2026-12-04T16:42:00-08:00",
      "kind": "dusk",
-     "score": 1.1,
+     "score": 1.0,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -374,28 +374,28 @@
      "coves": [
       {
        "name": "Shaw's Cove",
-       "score": 1.6,
+       "score": 1.5,
        "mapped": true,
        "ft": 3.0,
        "s": 18.2
       },
       {
        "name": "Divers Cove",
-       "score": 1.4,
+       "score": 1.3,
        "mapped": true,
        "ft": 3.1,
        "s": 18.2
       },
       {
        "name": "Fisherman's Cove",
-       "score": 1.3,
+       "score": 1.2,
        "mapped": true,
        "ft": 3.2,
        "s": 18.2
       },
       {
        "name": "Crescent Bay",
-       "score": 1.1,
+       "score": 1.0,
        "mapped": true,
        "ft": 3.3,
        "s": 18.2
@@ -416,7 +416,7 @@
       },
       {
        "name": "Cleo Street barge",
-       "score": 1.1,
+       "score": 1.0,
        "mapped": false,
        "ft": null,
        "s": null
@@ -444,7 +444,7 @@
      "wind_kn": 6.9,
      "cloud": 0,
      "cloud_nbm": 4,
-     "dry_h": 11,
+     "dry_h": 8,
      "tide": {
       "ft": 0.9,
       "trend": "rising"
@@ -509,18 +509,18 @@
        "s": 16.7
       },
       {
-       "name": "Wood's Cove",
-       "score": 3.2,
-       "mapped": true,
-       "ft": 2.9,
-       "s": 16.7
-      },
-      {
        "name": "Cleo Street barge",
        "score": 3.5,
        "mapped": false,
        "ft": null,
        "s": null
+      },
+      {
+       "name": "Wood's Cove",
+       "score": 3.1,
+       "mapped": true,
+       "ft": 2.9,
+       "s": 16.7
       }
      ],
      "hazard": null,
@@ -545,7 +545,7 @@
      "wind_kn": 1.4,
      "cloud": 0,
      "cloud_nbm": 4,
-     "dry_h": 27,
+     "dry_h": 24,
      "tide": {
       "ft": 5.9,
       "trend": "rising"
@@ -646,7 +646,7 @@
      "wind_kn": 5.8,
      "cloud": 0,
      "cloud_nbm": 3,
-     "dry_h": 35,
+     "dry_h": 32,
      "tide": {
       "ft": 0.1,
       "trend": "rising"
@@ -747,7 +747,7 @@
      "wind_kn": 1.5,
      "cloud": 9,
      "cloud_nbm": 10,
-     "dry_h": 51,
+     "dry_h": 48,
      "tide": {
       "ft": 5.9,
       "trend": "rising"
@@ -847,8 +847,8 @@
      "swell_src": "cdip",
      "wind_kn": 4.2,
      "cloud": 92,
-     "cloud_nbm": 14,
-     "dry_h": 59,
+     "cloud_nbm": 13,
+     "dry_h": 56,
      "tide": {
       "ft": -0.5,
       "trend": "rising"
@@ -948,7 +948,7 @@
      "swell_src": "cdip",
      "wind_kn": 2.6,
      "cloud": 0,
-     "cloud_nbm": 6,
+     "cloud_nbm": 7,
      "dry_h": 72,
      "tide": {
       "ft": 5.8,
@@ -1150,7 +1150,7 @@
      "swell_src": "cdip",
      "wind_kn": 4.8,
      "cloud": 0,
-     "cloud_nbm": 4,
+     "cloud_nbm": 6,
      "dry_h": 72,
      "tide": {
       "ft": 5.5,
@@ -1352,7 +1352,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.6,
      "cloud": 6,
-     "cloud_nbm": 4,
+     "cloud_nbm": 6,
      "dry_h": 72,
      "tide": {
       "ft": 5.1,
@@ -1585,15 +1585,15 @@
     }
    ],
    "buoy_now": {
-    "ft": 6.6,
+    "ft": 5.6,
     "s": 12.0,
     "dir": 261,
-    "age_h": 0.7
+    "age_h": 0.5
    },
    "lat": 33.542,
    "lon": -117.785,
    "water": {
-    "f": 72.9,
+    "f": 72.7,
     "station": "Buoy 46253",
     "km": 36.9,
     "age_h": 0.1,
@@ -1602,10 +1602,10 @@
    "shore": {
     "station": "Newport Pier",
     "km": 15.2,
-    "ntu": 0.88,
-    "chl": 0.37,
+    "ntu": 1.03,
+    "chl": 0.29,
     "age_h": 0.0,
-    "ntu_med_24h": 1.15
+    "ntu_med_24h": 1.12
    },
    "wind_now": null,
    "wind_vs_model": null,
@@ -1712,8 +1712,8 @@
     "number": "833-858-2355",
     "text": "Text DANA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - DANA POINT, the week ahead as of Thu 4am.\nBest: Wed dawn, 7.4 of 10 - workable, held back by stirred-up water. In by 6:13am at Dana Point Harbor breakwall (outside).\nThu 1.0 / Fri 1.0 / Sat 3.7 / Sun 3.7 / Mon 3.7 / Tue 5.1 / Wed 7.4\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - DANA POINT, the week ahead as of Thu 5am.\nBest: Wed dawn, 7.4 of 10 - workable, held back by stirred-up water. In by 6:13am at Dana Point Harbor breakwall (outside).\nThu 1.0 / Fri 1.0 / Sat 3.7 / Sun 3.7 / Mon 3.7 / Tue 5.1 / Wed 7.4\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": null,
    "sst_f": 71,
    "windows": [
@@ -1775,8 +1775,8 @@
      },
      "swell_src": "cdip",
      "wind_kn": 7.1,
-     "cloud": 79,
-     "cloud_nbm": 70,
+     "cloud": 87,
+     "cloud_nbm": 69,
      "dry_h": 14,
      "tide": {
       "ft": 5.2,
@@ -1840,9 +1840,9 @@
       "dir": 196
      },
      "swell_src": "cdip",
-     "wind_kn": 11.0,
+     "wind_kn": 12.1,
      "cloud": 100,
-     "cloud_nbm": 63,
+     "cloud_nbm": 64,
      "dry_h": 22,
      "tide": {
       "ft": 2.0,
@@ -2304,7 +2304,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.9,
      "cloud": 1,
-     "cloud_nbm": 5,
+     "cloud_nbm": 6,
      "dry_h": 56,
      "tide": {
       "ft": 5.8,
@@ -2502,7 +2502,7 @@
      "swell_src": "cdip",
      "wind_kn": 3.7,
      "cloud": 1,
-     "cloud_nbm": 1,
+     "cloud_nbm": 0,
      "dry_h": 72,
      "tide": {
       "ft": -0.6,
@@ -2568,7 +2568,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.7,
      "cloud": 4,
-     "cloud_nbm": 2,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 5.1,
@@ -2801,10 +2801,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 6.6,
+    "ft": 5.6,
     "s": 12.0,
     "dir": 261,
-    "age_h": 0.7
+    "age_h": 0.5
    },
    "lat": 33.46,
    "lon": -117.714,
@@ -2812,10 +2812,10 @@
    "shore": {
     "station": "Newport Pier",
     "km": 25.8,
-    "ntu": 0.88,
-    "chl": 0.37,
+    "ntu": 1.03,
+    "chl": 0.29,
     "age_h": 0.0,
-    "ntu_med_24h": 1.15
+    "ntu_med_24h": 1.12
    },
    "wind_now": null,
    "wind_vs_model": null,
@@ -2922,8 +2922,8 @@
     "number": "833-858-2355",
     "text": "Text JOLLA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - LA JOLLA, the week ahead as of Thu 4am.\nBest: Wed dawn, 8.1 of 10 - good, held back by stirred-up water. In by 6:09am at La Jolla Cove.\nThu 3.1 / Fri 1.0 / Sat 3.8 / Sun 3.8 / Mon 3.8 / Tue 7.1 / Wed 8.1\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - LA JOLLA, the week ahead as of Thu 5am.\nBest: Wed dawn, 8.1 of 10 - good, held back by stirred-up water. In by 6:09am at La Jolla Cove.\nThu 2.7 / Fri 1.0 / Sat 3.8 / Sun 3.8 / Mon 3.8 / Tue 7.1 / Wed 8.1\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-10-26",
    "sst_f": 72,
    "windows": [
@@ -2932,7 +2932,7 @@
      "start": "2026-12-03T06:05:00-08:00",
      "end": "2026-12-03T09:05:00-08:00",
      "kind": "dawn",
-     "score": 2.3,
+     "score": 2.2,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -2952,14 +2952,14 @@
      "coves": [
       {
        "name": "La Jolla Cove",
-       "score": 2.3,
+       "score": 2.2,
        "mapped": true,
        "ft": 4.5,
        "s": 12.5
       },
       {
        "name": "La Jolla Shores (Canyon)",
-       "score": 2.3,
+       "score": 2.2,
        "mapped": false,
        "ft": null,
        "s": null
@@ -2984,9 +2984,9 @@
       "dir": 330
      },
      "swell_src": "cdip",
-     "wind_kn": 4.4,
-     "cloud": 27,
-     "cloud_nbm": 46,
+     "wind_kn": 3.7,
+     "cloud": 43,
+     "cloud_nbm": 43,
      "dry_h": 1,
      "tide": {
       "ft": 5.0,
@@ -2998,7 +2998,7 @@
      "start": "2026-12-03T14:42:00-08:00",
      "end": "2026-12-03T16:42:00-08:00",
      "kind": "dusk",
-     "score": 3.1,
+     "score": 2.7,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -3007,10 +3007,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 4% of runs",
+     "veto": "models split: glassy in 0% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.04,
+      "p_glass": 0.0,
       "p_dry": 0.53,
       "n": 51
      },
@@ -3018,14 +3018,14 @@
      "coves": [
       {
        "name": "La Jolla Cove",
-       "score": 3.1,
+       "score": 2.7,
        "mapped": true,
        "ft": 2.9,
        "s": 11.8
       },
       {
        "name": "La Jolla Shores (Canyon)",
-       "score": 3.1,
+       "score": 2.7,
        "mapped": false,
        "ft": null,
        "s": null
@@ -3050,9 +3050,9 @@
       "dir": 328
      },
      "swell_src": "cdip",
-     "wind_kn": 9.2,
-     "cloud": 96,
-     "cloud_nbm": 64,
+     "wind_kn": 10.4,
+     "cloud": 97,
+     "cloud_nbm": 65,
      "dry_h": 1,
      "tide": {
       "ft": 2.1,
@@ -3106,7 +3106,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 3.2,
+      "ft": 3.3,
       "s": 5.9,
       "dir": 288
      },
@@ -3118,7 +3118,7 @@
      "swell_src": "cdip",
      "wind_kn": 7.0,
      "cloud": 36,
-     "cloud_nbm": 7,
+     "cloud_nbm": 6,
      "dry_h": 1,
      "tide": {
       "ft": 5.5,
@@ -3382,7 +3382,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.2,
      "cloud": 25,
-     "cloud_nbm": 6,
+     "cloud_nbm": 7,
      "dry_h": 30,
      "tide": {
       "ft": 5.8,
@@ -3514,7 +3514,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.2,
      "cloud": 0,
-     "cloud_nbm": 4,
+     "cloud_nbm": 8,
      "dry_h": 54,
      "tide": {
       "ft": 5.7,
@@ -3646,7 +3646,7 @@
      "swell_src": "cdip",
      "wind_kn": 0.9,
      "cloud": 0,
-     "cloud_nbm": 4,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 5.4,
@@ -3712,7 +3712,7 @@
      "swell_src": "cdip",
      "wind_kn": 4.0,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
       "ft": -0.7,
@@ -3778,7 +3778,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.2,
      "cloud": 2,
-     "cloud_nbm": 2,
+     "cloud_nbm": 4,
      "dry_h": 72,
      "tide": {
       "ft": 5.0,
@@ -3790,7 +3790,7 @@
      "start": "2026-12-09T14:42:00-08:00",
      "end": "2026-12-09T16:42:00-08:00",
      "kind": "dusk",
-     "score": 7.3,
+     "score": 7.2,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -3806,7 +3806,7 @@
       "p_dry": 1.0,
       "n": 51
      },
-     "chance": 0.09,
+     "chance": 0.001,
      "coves": [],
      "hazard": null,
      "axes": {
@@ -4011,10 +4011,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 5.2,
-    "s": 12.0,
-    "dir": 284,
-    "age_h": 0.7
+    "ft": 4.9,
+    "s": 11.0,
+    "dir": 282,
+    "age_h": 0.5
    },
    "lat": 32.85,
    "lon": -117.272,
@@ -4031,16 +4031,16 @@
     "ntu": null,
     "chl": null,
     "age_h": 0.0,
-    "ntu_med_24h": 1.34
+    "ntu_med_24h": 1.42
    },
    "wind_now": {
-    "kn": 8.55,
+    "kn": 9.91,
     "station": "Scripps Pier (NOAA)",
     "km": 2.3,
     "age_h": 0.0
    },
    "wind_vs_model": {
-    "bias_kn": 1.7,
+    "bias_kn": 1.9,
     "dawn_bias_kn": 1.9,
     "n": 73,
     "station": "Scripps Pier (NOAA)",
@@ -4048,12 +4048,12 @@
    },
    "sst_src": "measured",
    "wind_corr": {
-    "days": 27,
+    "days": 28,
     "need": 21,
     "on": false,
     "kn": null,
-    "median": 0.6,
-    "agree": 0.7,
+    "median": 0.8,
+    "agree": 0.71,
     "helps": 3,
     "weeks": 4
    },
@@ -4075,7 +4075,7 @@
     "anchor": 1.678
    },
    "clearing": null,
-   "anchor": 0.91,
+   "anchor": 0.913,
    "sst_trend": [
     {
      "d": "2026-11-29",
@@ -4158,8 +4158,8 @@
     "number": "833-858-2355",
     "text": "Text MONTEREY to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - MONTEREY, the week ahead as of Thu 4am.\nBest: Wed dawn, 5.1 of 10 - marginal, held back by stirred-up water.\nThu 1.3 / Fri 1.0 / Sat 2.6 / Sun 3.4 / Mon 2.4 / Tue 4.0 / Wed 5.1\nA quiet week.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - MONTEREY, the week ahead as of Thu 5am.\nBest: Wed dawn, 5.1 of 10 - marginal, held back by stirred-up water.\nThu 1.0 / Fri 1.0 / Sat 2.5 / Sun 3.4 / Mon 2.3 / Tue 4.0 / Wed 5.1\nA quiet week.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-10-16",
    "sst_f": 66,
    "windows": [
@@ -4168,7 +4168,7 @@
      "start": "2026-12-03T06:33:00-08:00",
      "end": "2026-12-03T09:33:00-08:00",
      "kind": "dawn",
-     "score": 1.3,
+     "score": 1.0,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -4188,16 +4188,16 @@
      "coves": [
       {
        "name": "Breakwater (San Carlos)",
-       "score": 1.8,
+       "score": 1.0,
        "mapped": true,
-       "ft": 1.3,
+       "ft": 1.2,
        "s": 7.7
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 2.3,
+       "ft": 2.1,
        "s": 12.5
       }
      ],
@@ -4216,9 +4216,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 10.1,
+     "wind_kn": 13.0,
      "cloud": 100,
-     "cloud_nbm": 85,
+     "cloud_nbm": 86,
      "dry_h": 30,
      "tide": {
       "ft": 5.4,
@@ -4252,14 +4252,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 1.0,
        "mapped": true,
-       "ft": 1.6,
+       "ft": 1.5,
        "s": 4.8
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 2.9,
+       "ft": 2.6,
        "s": 4.8
       }
      ],
@@ -4278,9 +4278,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 17.4,
-     "cloud": 92,
-     "cloud_nbm": 53,
+     "wind_kn": 16.3,
+     "cloud": 100,
+     "cloud_nbm": 52,
      "dry_h": 1,
      "tide": {
       "ft": 1.4,
@@ -4314,14 +4314,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 1.0,
        "mapped": true,
-       "ft": 2.1,
+       "ft": 1.9,
        "s": 4.8
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.2,
+       "ft": 3.8,
        "s": 14.3
       }
      ],
@@ -4334,7 +4334,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 5.8,
+      "ft": 5.9,
       "s": 9.5,
       "dir": 295
      },
@@ -4342,7 +4342,7 @@
      "swell_src": "model",
      "wind_kn": 6.6,
      "cloud": 86,
-     "cloud_nbm": 28,
+     "cloud_nbm": 25,
      "dry_h": 0,
      "tide": {
       "ft": 5.7,
@@ -4376,14 +4376,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 1.0,
        "mapped": true,
-       "ft": 1.7,
+       "ft": 1.6,
        "s": 7.7
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.1,
+       "ft": 3.8,
        "s": 13.3
       }
      ],
@@ -4436,16 +4436,16 @@
      "coves": [
       {
        "name": "Breakwater (San Carlos)",
-       "score": 1.9,
+       "score": 1.8,
        "mapped": true,
-       "ft": 1.2,
+       "ft": 1.1,
        "s": 9.9
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.1,
+       "ft": 2.9,
        "s": 16.7
       }
      ],
@@ -4466,7 +4466,7 @@
      "swell_src": "model",
      "wind_kn": 3.2,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 3,
      "dry_h": 1,
      "tide": {
       "ft": 5.7,
@@ -4478,7 +4478,7 @@
      "start": "2026-12-05T14:51:00-08:00",
      "end": "2026-12-05T16:51:00-08:00",
      "kind": "dusk",
-     "score": 2.6,
+     "score": 2.5,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -4500,14 +4500,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 3.1,
        "mapped": true,
-       "ft": 1.1,
+       "ft": 1.0,
        "s": 9.1
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.2,
+       "ft": 3.0,
        "s": 16.7
       }
      ],
@@ -4528,7 +4528,7 @@
      "swell_src": "model",
      "wind_kn": 5.1,
      "cloud": 6,
-     "cloud_nbm": 23,
+     "cloud_nbm": 20,
      "dry_h": 7,
      "tide": {
       "ft": -0.1,
@@ -4560,16 +4560,16 @@
      "coves": [
       {
        "name": "Breakwater (San Carlos)",
-       "score": 3.0,
+       "score": 2.9,
        "mapped": true,
-       "ft": 1.1,
+       "ft": 1.0,
        "s": 7.1
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 2.9,
+       "ft": 2.7,
        "s": 15.4
       }
      ],
@@ -4590,7 +4590,7 @@
      "swell_src": "model",
      "wind_kn": 2.1,
      "cloud": 100,
-     "cloud_nbm": 58,
+     "cloud_nbm": 57,
      "dry_h": 23,
      "tide": {
       "ft": 5.6,
@@ -4631,7 +4631,7 @@
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 2.4,
+       "ft": 2.2,
        "s": 15.4
       }
      ],
@@ -4652,7 +4652,7 @@
      "swell_src": "model",
      "wind_kn": 4.3,
      "cloud": 74,
-     "cloud_nbm": 26,
+     "cloud_nbm": 29,
      "dry_h": 31,
      "tide": {
       "ft": -0.4,
@@ -4664,7 +4664,7 @@
      "start": "2026-12-07T06:36:00-08:00",
      "end": "2026-12-07T09:36:00-08:00",
      "kind": "dawn",
-     "score": 2.4,
+     "score": 2.3,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -4686,14 +4686,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 2.9,
        "mapped": true,
-       "ft": 1.1,
+       "ft": 1.0,
        "s": 15.4
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.5,
+       "ft": 3.2,
        "s": 15.4
       }
      ],
@@ -4714,7 +4714,7 @@
      "swell_src": "model",
      "wind_kn": 3.3,
      "cloud": 0,
-     "cloud_nbm": 4,
+     "cloud_nbm": 6,
      "dry_h": 47,
      "tide": {
       "ft": 5.4,
@@ -4748,14 +4748,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 1.5,
        "mapped": true,
-       "ft": 1.2,
+       "ft": 1.1,
        "s": 14.3
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.3,
+       "ft": 3.1,
        "s": 15.4
       }
      ],
@@ -4810,14 +4810,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 3.6,
        "mapped": true,
-       "ft": 1.3,
+       "ft": 1.1,
        "s": 7.7
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.3,
+       "ft": 3.0,
        "s": 22.2
       }
      ],
@@ -4838,7 +4838,7 @@
      "swell_src": "model",
      "wind_kn": 3.3,
      "cloud": 0,
-     "cloud_nbm": 3,
+     "cloud_nbm": 6,
      "dry_h": 71,
      "tide": {
       "ft": 5.1,
@@ -4872,14 +4872,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 4.4,
        "mapped": true,
-       "ft": 1.1,
+       "ft": 1.0,
        "s": 20.0
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.6,
+       "ft": 3.3,
        "s": 20.0
       }
      ],
@@ -4900,7 +4900,7 @@
      "swell_src": "model",
      "wind_kn": 4.1,
      "cloud": 11,
-     "cloud_nbm": 7,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 0.2,
@@ -4934,14 +4934,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 5.4,
        "mapped": true,
-       "ft": 1.1,
+       "ft": 1.0,
        "s": 18.2
       },
       {
        "name": "McAbee Beach",
        "score": 1.6,
        "mapped": true,
-       "ft": 3.9,
+       "ft": 3.5,
        "s": 18.2
       }
      ],
@@ -4962,7 +4962,7 @@
      "swell_src": "model",
      "wind_kn": 3.2,
      "cloud": 6,
-     "cloud_nbm": 5,
+     "cloud_nbm": 9,
      "dry_h": 72,
      "tide": {
       "ft": 4.7,
@@ -5009,7 +5009,7 @@
      "swell_src": "model",
      "wind_kn": 3.3,
      "cloud": 70,
-     "cloud_nbm": 7,
+     "cloud_nbm": 10,
      "dry_h": 72,
      "tide": {
       "ft": 0.7,
@@ -5190,10 +5190,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 8.2,
+    "ft": 7.9,
     "s": 11.0,
     "dir": 290,
-    "age_h": 0.7
+    "age_h": 0.4
    },
    "lat": 36.611,
    "lon": -121.898,
@@ -5206,13 +5206,13 @@
    },
    "shore": null,
    "wind_now": {
-    "kn": 5.0,
+    "kn": 7.0,
     "station": "Monterey Airport",
     "km": 5.5,
-    "age_h": 0.0
+    "age_h": 0.4
    },
    "wind_vs_model": {
-    "bias_kn": -1.8,
+    "bias_kn": -1.7,
     "dawn_bias_kn": null,
     "n": 18,
     "station": "Monterey Airport",
@@ -5220,23 +5220,23 @@
    },
    "sst_src": "measured",
    "wind_corr": {
-    "days": 27,
+    "days": 28,
     "need": 21,
     "on": false,
     "kn": null,
     "median": 0.6,
-    "agree": 0.63,
-    "helps": 2,
+    "agree": 0.61,
+    "helps": 3,
     "weeks": 4
    },
    "swell_cdip": {
     "drives": false,
     "read": true,
     "why": "Monterey Bay: no nearshore buoy outside CDIP's own inputs stands close enough to judge it yet",
-    "anchor": 1.606
+    "anchor": 1.349
    },
    "clearing": null,
-   "anchor": 0.794,
+   "anchor": 0.796,
    "sst_trend": [
     {
      "d": "2026-11-29",
@@ -5319,8 +5319,8 @@
     "number": "833-858-2355",
     "text": "Text CATALINA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - CATALINA, the week ahead as of Thu 4am.\nBest: Mon dusk, 6.2 of 10 - marginal, held back by stirred-up water.\nThu 1.8 / Fri 1.0 / Sat 2.8 / Sun 5.1 / Mon 6.2 / Tue 3.4 / Wed 5.8\nA quiet week.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - CATALINA, the week ahead as of Thu 5am.\nBest: Mon dusk, 6.2 of 10 - marginal, held back by stirred-up water.\nThu 1.9 / Fri 1.0 / Sat 2.8 / Sun 5.1 / Mon 6.2 / Tue 3.4 / Wed 5.8\nA quiet week.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-09-04",
    "sst_f": 72,
    "windows": [
@@ -5329,7 +5329,7 @@
      "start": "2026-12-03T06:10:00-08:00",
      "end": "2026-12-03T09:10:00-08:00",
      "kind": "dawn",
-     "score": 1.7,
+     "score": 1.5,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -5341,7 +5341,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.92,
+      "p_glass": 0.84,
       "p_dry": 1.0,
       "n": 51
      },
@@ -5362,9 +5362,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 5.5,
-     "cloud": 72,
-     "cloud_nbm": 50,
+     "wind_kn": 5.8,
+     "cloud": 76,
+     "cloud_nbm": 52,
      "dry_h": 8,
      "tide": {
       "ft": 5.1,
@@ -5376,7 +5376,7 @@
      "start": "2026-12-03T14:45:00-08:00",
      "end": "2026-12-03T16:45:00-08:00",
      "kind": "dusk",
-     "score": 1.8,
+     "score": 1.9,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -5388,7 +5388,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.61,
+      "p_glass": 0.75,
       "p_dry": 0.96,
       "n": 51
      },
@@ -5409,9 +5409,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 6.6,
+     "wind_kn": 5.7,
      "cloud": 100,
-     "cloud_nbm": 77,
+     "cloud_nbm": 78,
      "dry_h": 16,
      "tide": {
       "ft": 2.0,
@@ -5552,7 +5552,7 @@
      "swell_src": "model",
      "wind_kn": 5.6,
      "cloud": 0,
-     "cloud_nbm": 4,
+     "cloud_nbm": 5,
      "dry_h": 56,
      "tide": {
       "ft": 6.0,
@@ -5693,7 +5693,7 @@
      "swell_src": "model",
      "wind_kn": 2.6,
      "cloud": 100,
-     "cloud_nbm": 19,
+     "cloud_nbm": 18,
      "dry_h": 72,
      "tide": {
       "ft": -0.5,
@@ -5740,7 +5740,7 @@
      "swell_src": "model",
      "wind_kn": 10.6,
      "cloud": 0,
-     "cloud_nbm": 5,
+     "cloud_nbm": 7,
      "dry_h": 72,
      "tide": {
       "ft": 5.9,
@@ -5834,7 +5834,7 @@
      "swell_src": "model",
      "wind_kn": 6.2,
      "cloud": 0,
-     "cloud_nbm": 3,
+     "cloud_nbm": 4,
      "dry_h": 72,
      "tide": {
       "ft": 5.6,
@@ -5881,7 +5881,7 @@
      "swell_src": "model",
      "wind_kn": 14.0,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 1,
      "dry_h": 72,
      "tide": {
       "ft": -0.6,
@@ -5928,7 +5928,7 @@
      "swell_src": "model",
      "wind_kn": 6.0,
      "cloud": 5,
-     "cloud_nbm": 2,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 5.2,
@@ -5975,7 +5975,7 @@
      "swell_src": "model",
      "wind_kn": 2.8,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 1,
      "dry_h": 72,
      "tide": {
       "ft": -0.3,
@@ -6156,10 +6156,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 6.6,
+    "ft": 5.6,
     "s": 13.0,
-    "dir": 251,
-    "age_h": 0.7
+    "dir": 260,
+    "age_h": 0.5
    },
    "lat": 33.345,
    "lon": -118.325,
@@ -6254,8 +6254,8 @@
     "number": "833-858-2355",
     "text": "Text PALOS to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - PALOS VERDES, the week ahead as of Thu 4am.\nBest: Mon dusk, 8.1 of 10 - good, held back by stirred-up water. In by 2:44pm at Christmas Tree Cove.\nThu 1.0 / Fri 1.0 / Sat 4.0 / Sun 4.0 / Mon 8.1 / Tue 6.3 / Wed 7.5\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - PALOS VERDES, the week ahead as of Thu 5am.\nBest: Mon dawn, 8.1 of 10 - good, held back by stirred-up water. In by 6:15am at Terranea (Old Marineland).\nThu 1.0 / Fri 1.0 / Sat 4.0 / Sun 7.5 / Mon 8.1 / Tue 6.3 / Wed 7.5\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-10-18",
    "sst_f": 71,
    "windows": [
@@ -6316,10 +6316,10 @@
       "dir": 229
      },
      "swell_src": "cdip",
-     "wind_kn": 11.7,
-     "cloud": 91,
-     "cloud_nbm": 68,
-     "dry_h": 0,
+     "wind_kn": 14.0,
+     "cloud": 88,
+     "cloud_nbm": 64,
+     "dry_h": 14,
      "tide": {
       "ft": 5.3,
       "trend": "falling"
@@ -6382,10 +6382,10 @@
       "dir": 231
      },
      "swell_src": "cdip",
-     "wind_kn": 13.4,
+     "wind_kn": 10.7,
      "cloud": 100,
-     "cloud_nbm": 76,
-     "dry_h": 1,
+     "cloud_nbm": 78,
+     "dry_h": 22,
      "tide": {
       "ft": 2.2,
       "trend": "rising"
@@ -6451,7 +6451,7 @@
      "wind_kn": 6.8,
      "cloud": 3,
      "cloud_nbm": 4,
-     "dry_h": 1,
+     "dry_h": 38,
      "tide": {
       "ft": 5.8,
       "trend": "falling"
@@ -6517,7 +6517,7 @@
      "wind_kn": 8.6,
      "cloud": 0,
      "cloud_nbm": 4,
-     "dry_h": 7,
+     "dry_h": 46,
      "tide": {
       "ft": 1.1,
       "trend": "rising"
@@ -6528,7 +6528,7 @@
      "start": "2026-12-05T06:13:00-08:00",
      "end": "2026-12-05T09:13:00-08:00",
      "kind": "dawn",
-     "score": 3.0,
+     "score": 3.1,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -6548,14 +6548,14 @@
      "coves": [
       {
        "name": "Terranea (Old Marineland)",
-       "score": 3.0,
+       "score": 3.1,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Christmas Tree Cove",
-       "score": 2.9,
+       "score": 3.0,
        "mapped": true,
        "ft": 2.5,
        "s": 11.8
@@ -6583,7 +6583,7 @@
      "wind_kn": 2.8,
      "cloud": 0,
      "cloud_nbm": 3,
-     "dry_h": 23,
+     "dry_h": 62,
      "tide": {
       "ft": 6.0,
       "trend": "rising"
@@ -6649,7 +6649,7 @@
      "wind_kn": 5.6,
      "cloud": 0,
      "cloud_nbm": 3,
-     "dry_h": 31,
+     "dry_h": 70,
      "tide": {
       "ft": 0.2,
       "trend": "rising"
@@ -6660,9 +6660,9 @@
      "start": "2026-12-06T06:14:00-08:00",
      "end": "2026-12-06T09:14:00-08:00",
      "kind": "dawn",
-     "score": 4.0,
+     "score": 7.0,
      "conf": "medium",
-     "limit": "rain",
+     "limit": "stirred up",
      "entries": [
       "Terranea (Old Marineland)",
       "Christmas Tree Cove"
@@ -6680,14 +6680,14 @@
      "coves": [
       {
        "name": "Terranea (Old Marineland)",
-       "score": 4.0,
+       "score": 7.0,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Christmas Tree Cove",
-       "score": 4.0,
+       "score": 7.0,
        "mapped": true,
        "ft": 1.7,
        "s": 15.4
@@ -6697,7 +6697,7 @@
      "axes": {
       "flat": false,
       "glass": true,
-      "dry": false,
+      "dry": true,
       "sun": true,
       "warm": true
      },
@@ -6715,7 +6715,7 @@
      "wind_kn": 1.4,
      "cloud": 2,
      "cloud_nbm": 8,
-     "dry_h": 47,
+     "dry_h": 72,
      "tide": {
       "ft": 6.0,
       "trend": "rising"
@@ -6726,9 +6726,9 @@
      "start": "2026-12-06T14:44:00-08:00",
      "end": "2026-12-06T16:44:00-08:00",
      "kind": "dusk",
-     "score": 4.0,
+     "score": 7.5,
      "conf": "medium",
-     "limit": "rain",
+     "limit": "stirred up",
      "entries": [
       "Christmas Tree Cove",
       "Terranea (Old Marineland)"
@@ -6746,14 +6746,14 @@
      "coves": [
       {
        "name": "Christmas Tree Cove",
-       "score": 4.0,
+       "score": 7.5,
        "mapped": true,
        "ft": 1.6,
        "s": 18.2
       },
       {
        "name": "Terranea (Old Marineland)",
-       "score": 4.0,
+       "score": 7.5,
        "mapped": false,
        "ft": null,
        "s": null
@@ -6763,7 +6763,7 @@
      "axes": {
       "flat": false,
       "glass": true,
-      "dry": false,
+      "dry": true,
       "sun": false,
       "warm": true
      },
@@ -6781,7 +6781,7 @@
      "wind_kn": 3.0,
      "cloud": 37,
      "cloud_nbm": 12,
-     "dry_h": 55,
+     "dry_h": 72,
      "tide": {
       "ft": -0.4,
       "trend": "rising"
@@ -6792,9 +6792,9 @@
      "start": "2026-12-07T06:15:00-08:00",
      "end": "2026-12-07T09:15:00-08:00",
      "kind": "dawn",
-     "score": 4.0,
+     "score": 8.1,
      "conf": "medium",
-     "limit": "rain",
+     "limit": "stirred up",
      "entries": [
       "Terranea (Old Marineland)",
       "Christmas Tree Cove"
@@ -6808,18 +6808,18 @@
       "p_dry": 0.96,
       "n": 51
      },
-     "chance": 0.0,
+     "chance": 0.077,
      "coves": [
       {
        "name": "Terranea (Old Marineland)",
-       "score": 4.0,
+       "score": 8.1,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Christmas Tree Cove",
-       "score": 4.0,
+       "score": 8.1,
        "mapped": true,
        "ft": 1.7,
        "s": 18.2
@@ -6829,7 +6829,7 @@
      "axes": {
       "flat": true,
       "glass": true,
-      "dry": false,
+      "dry": true,
       "sun": true,
       "warm": true
      },
@@ -6846,8 +6846,8 @@
      "swell_src": "cdip",
      "wind_kn": 2.1,
      "cloud": 0,
-     "cloud_nbm": 4,
-     "dry_h": 71,
+     "cloud_nbm": 7,
+     "dry_h": 72,
      "tide": {
       "ft": 5.9,
       "trend": "rising"
@@ -6912,7 +6912,7 @@
      "swell_src": "cdip",
      "wind_kn": 4.5,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
       "ft": -0.6,
@@ -6978,7 +6978,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.8,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 5.6,
@@ -7110,7 +7110,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.3,
      "cloud": 7,
-     "cloud_nbm": 2,
+     "cloud_nbm": 4,
      "dry_h": 72,
      "tide": {
       "ft": 5.2,
@@ -7343,10 +7343,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 6.6,
+    "ft": 5.6,
     "s": 13.0,
-    "dir": 251,
-    "age_h": 0.7
+    "dir": 260,
+    "age_h": 0.5
    },
    "lat": 33.738,
    "lon": -118.396,
@@ -7360,10 +7360,10 @@
    "shore": {
     "station": "Santa Monica Pier",
     "km": 31.5,
-    "ntu": 33.52,
-    "chl": 1.01,
+    "ntu": 33.55,
+    "chl": 1.34,
     "age_h": 0.0,
-    "ntu_med_24h": 33.98
+    "ntu_med_24h": 33.9
    },
    "wind_now": null,
    "wind_vs_model": null,
@@ -7389,15 +7389,13 @@
    "clearing": {
     "station": "Santa Monica Pier",
     "km": 31.5,
-    "ntu": 33.62,
+    "ntu": 33.58,
     "clear": 2.0,
     "state": "settling",
     "hours": 61,
     "n": 34,
-    "eta": "2026-12-05T17:00:00-08:00",
-    "stir": [
-     "rain due Thu"
-    ]
+    "eta": "2026-12-05T18:00:00-08:00",
+    "stir": []
    },
    "anchor": 0.901,
    "sst_trend": [
@@ -7482,8 +7480,8 @@
     "number": "833-858-2355",
     "text": "Text LOBOS to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - POINT LOBOS, the week ahead as of Thu 4am.\nBest: Wed dawn, 4.4 of 10 - rough, held back by stirred-up water.\nThu 1.0 / Fri 1.0 / Sat 1.1 / Sun 1.9 / Mon 1.0 / Tue 3.0 / Wed 4.4\nA quiet week.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - POINT LOBOS, the week ahead as of Thu 5am.\nBest: Wed dawn, 4.4 of 10 - rough, held back by stirred-up water.\nThu 1.5 / Fri 1.0 / Sat 1.2 / Sun 1.9 / Mon 1.0 / Tue 3.0 / Wed 4.4\nA quiet week.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-10-17",
    "sst_f": 66,
    "windows": [
@@ -7501,10 +7499,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 8% of runs",
+     "veto": "models split: glassy in 4% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.08,
+      "p_glass": 0.04,
       "p_dry": 0.49,
       "n": 51
      },
@@ -7540,7 +7538,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 8.9,
+     "wind_kn": 9.1,
      "cloud": 100,
      "cloud_nbm": 86,
      "dry_h": 72,
@@ -7554,9 +7552,9 @@
      "start": "2026-12-03T14:51:00-08:00",
      "end": "2026-12-03T16:51:00-08:00",
      "kind": "dusk",
-     "score": 1.0,
+     "score": 1.5,
      "conf": "medium",
-     "limit": "rain",
+     "limit": "swell",
      "entries": [
       "Whalers Cove",
       "Bluefish Cove"
@@ -7574,14 +7572,14 @@
      "coves": [
       {
        "name": "Whalers Cove",
-       "score": 1.0,
+       "score": 1.5,
        "mapped": true,
        "ft": 3.8,
        "s": 11.8
       },
       {
        "name": "Bluefish Cove",
-       "score": 1.0,
+       "score": 1.5,
        "mapped": true,
        "ft": 4.7,
        "s": 13.3
@@ -7591,7 +7589,7 @@
      "axes": {
       "flat": false,
       "glass": false,
-      "dry": false,
+      "dry": true,
       "sun": false,
       "warm": true
      },
@@ -7602,10 +7600,10 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 12.6,
-     "cloud": 100,
+     "wind_kn": 11.1,
+     "cloud": 87,
      "cloud_nbm": 59,
-     "dry_h": 1,
+     "dry_h": 72,
      "tide": {
       "ft": 1.4,
       "trend": "rising"
@@ -7666,7 +7664,7 @@
      "swell_src": "model",
      "wind_kn": 4.9,
      "cloud": 63,
-     "cloud_nbm": 28,
+     "cloud_nbm": 25,
      "dry_h": 0,
      "tide": {
       "ft": 5.7,
@@ -7728,7 +7726,7 @@
      "swell_src": "model",
      "wind_kn": 11.0,
      "cloud": 13,
-     "cloud_nbm": 29,
+     "cloud_nbm": 28,
      "dry_h": 1,
      "tide": {
       "ft": 0.5,
@@ -7802,7 +7800,7 @@
      "start": "2026-12-05T14:51:00-08:00",
      "end": "2026-12-05T16:51:00-08:00",
      "kind": "dusk",
-     "score": 1.1,
+     "score": 1.2,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -7822,7 +7820,7 @@
      "coves": [
       {
        "name": "Whalers Cove",
-       "score": 1.1,
+       "score": 1.2,
        "mapped": true,
        "ft": 3.7,
        "s": 14.3
@@ -7852,7 +7850,7 @@
      "swell_src": "model",
      "wind_kn": 6.4,
      "cloud": 19,
-     "cloud_nbm": 21,
+     "cloud_nbm": 18,
      "dry_h": 11,
      "tide": {
       "ft": -0.1,
@@ -7914,7 +7912,7 @@
      "swell_src": "model",
      "wind_kn": 1.5,
      "cloud": 89,
-     "cloud_nbm": 53,
+     "cloud_nbm": 52,
      "dry_h": 27,
      "tide": {
       "ft": 5.6,
@@ -7976,7 +7974,7 @@
      "swell_src": "model",
      "wind_kn": 6.3,
      "cloud": 90,
-     "cloud_nbm": 24,
+     "cloud_nbm": 27,
      "dry_h": 35,
      "tide": {
       "ft": -0.4,
@@ -8038,7 +8036,7 @@
      "swell_src": "model",
      "wind_kn": 5.0,
      "cloud": 1,
-     "cloud_nbm": 3,
+     "cloud_nbm": 5,
      "dry_h": 51,
      "tide": {
       "ft": 5.4,
@@ -8100,7 +8098,7 @@
      "swell_src": "model",
      "wind_kn": 7.2,
      "cloud": 0,
-     "cloud_nbm": 1,
+     "cloud_nbm": 2,
      "dry_h": 59,
      "tide": {
       "ft": -0.2,
@@ -8162,7 +8160,7 @@
      "swell_src": "model",
      "wind_kn": 4.2,
      "cloud": 1,
-     "cloud_nbm": 2,
+     "cloud_nbm": 4,
      "dry_h": 72,
      "tide": {
       "ft": 5.1,
@@ -8224,7 +8222,7 @@
      "swell_src": "model",
      "wind_kn": 5.5,
      "cloud": 36,
-     "cloud_nbm": 7,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 0.2,
@@ -8286,7 +8284,7 @@
      "swell_src": "model",
      "wind_kn": 3.7,
      "cloud": 8,
-     "cloud_nbm": 4,
+     "cloud_nbm": 8,
      "dry_h": 72,
      "tide": {
       "ft": 4.7,
@@ -8333,7 +8331,7 @@
      "swell_src": "model",
      "wind_kn": 5.4,
      "cloud": 84,
-     "cloud_nbm": 8,
+     "cloud_nbm": 10,
      "dry_h": 72,
      "tide": {
       "ft": 0.7,
@@ -8517,7 +8515,7 @@
     "ft": 6.6,
     "s": 10.0,
     "dir": 315,
-    "age_h": 945.7
+    "age_h": 946.5
    },
    "lat": 36.522,
    "lon": -121.94,
@@ -8530,10 +8528,10 @@
    },
    "shore": null,
    "wind_now": {
-    "kn": 5.0,
+    "kn": 7.0,
     "station": "Monterey Airport",
     "km": 10.3,
-    "age_h": 0.0
+    "age_h": 0.4
    },
    "wind_vs_model": {
     "bias_kn": -0.6,
@@ -8544,12 +8542,12 @@
    },
    "sst_src": "measured",
    "wind_corr": {
-    "days": 27,
+    "days": 28,
     "need": 21,
     "on": false,
     "kn": null,
     "median": -0.5,
-    "agree": 0.63,
+    "agree": 0.64,
     "helps": 3,
     "weeks": 4
    },
@@ -8643,8 +8641,8 @@
     "number": "833-858-2355",
     "text": "Text BARBARA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - SANTA BARBARA, the week ahead as of Thu 4am.\nBest: Mon dawn, 5.9 of 10 - marginal, held back by stirred-up water.\nThu 1.0 / Fri 2.5 / Sat 3.6 / Sun 5.7 / Mon 5.9 / Tue 4.3 / Wed 5.4\nA quiet week.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - SANTA BARBARA, the week ahead as of Thu 5am.\nBest: Mon dawn, 5.9 of 10 - marginal, held back by stirred-up water.\nThu 1.0 / Fri 2.5 / Sat 3.6 / Sun 5.7 / Mon 5.9 / Tue 4.3 / Wed 5.4\nA quiet week.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-09-07",
    "sst_f": 70,
    "windows": [
@@ -8701,7 +8699,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 4.8,
+     "wind_kn": 5.2,
      "cloud": 100,
      "cloud_nbm": 87,
      "dry_h": 28,
@@ -8727,7 +8725,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.96,
+      "p_glass": 0.86,
       "p_dry": 1.0,
       "n": 51
      },
@@ -8763,7 +8761,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 4.8,
+     "wind_kn": 5.3,
      "cloud": 100,
      "cloud_nbm": 90,
      "dry_h": 36,
@@ -8777,7 +8775,7 @@
      "start": "2026-12-04T06:21:00-08:00",
      "end": "2026-12-04T09:21:00-08:00",
      "kind": "dawn",
-     "score": 1.9,
+     "score": 2.0,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -8797,14 +8795,14 @@
      "coves": [
       {
        "name": "Tajiguas Reef",
-       "score": 1.9,
+       "score": 2.0,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Refugio State Beach",
-       "score": 1.9,
+       "score": 2.0,
        "mapped": false,
        "ft": null,
        "s": null
@@ -8951,7 +8949,7 @@
      "swell_src": "model",
      "wind_kn": 3.4,
      "cloud": 0,
-     "cloud_nbm": 6,
+     "cloud_nbm": 4,
      "dry_h": 72,
      "tide": {
       "ft": 5.9,
@@ -9075,7 +9073,7 @@
      "swell_src": "model",
      "wind_kn": 2.5,
      "cloud": 0,
-     "cloud_nbm": 22,
+     "cloud_nbm": 20,
      "dry_h": 72,
      "tide": {
       "ft": 5.9,
@@ -9137,7 +9135,7 @@
      "swell_src": "model",
      "wind_kn": 3.8,
      "cloud": 0,
-     "cloud_nbm": 8,
+     "cloud_nbm": 7,
      "dry_h": 72,
      "tide": {
       "ft": -0.5,
@@ -9199,7 +9197,7 @@
      "swell_src": "model",
      "wind_kn": 3.0,
      "cloud": 0,
-     "cloud_nbm": 6,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 5.7,
@@ -9323,7 +9321,7 @@
      "swell_src": "model",
      "wind_kn": 2.6,
      "cloud": 0,
-     "cloud_nbm": 3,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 5.4,
@@ -9447,7 +9445,7 @@
      "swell_src": "model",
      "wind_kn": 2.3,
      "cloud": 13,
-     "cloud_nbm": 4,
+     "cloud_nbm": 6,
      "dry_h": 72,
      "tide": {
       "ft": 5.1,
@@ -9494,7 +9492,7 @@
      "swell_src": "model",
      "wind_kn": 4.3,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
       "ft": -0.0,
@@ -9675,15 +9673,15 @@
     }
    ],
    "buoy_now": {
-    "ft": 11.2,
-    "s": null,
-    "dir": 300,
-    "age_h": 0.8
+    "ft": 10.5,
+    "s": 12.0,
+    "dir": 301,
+    "age_h": 0.6
    },
    "lat": 34.462,
    "lon": -120.07,
    "water": {
-    "f": 69.6,
+    "f": 69.5,
     "station": "Stearns Wharf",
     "km": 35.5,
     "age_h": 0.0,
@@ -9692,7 +9690,7 @@
    "shore": {
     "station": "Stearns Wharf",
     "km": 35.5,
-    "ntu": 2.59,
+    "ntu": 2.81,
     "chl": 0.43,
     "age_h": 0.0,
     "ntu_med_24h": 3.61
@@ -9791,8 +9789,8 @@
     "number": "833-858-2355",
     "text": "Text OAHU to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - OAHU NORTH SHORE, the week ahead as of Thu 2am.\nBest: Thu dawn, 4.0 of 10 - rough, held back by rain.\nThu 4.0 / Fri 3.8 / Sat 2.8 / Sun 2.6 / Mon 3.6 / Tue 1.0 / Wed 1.0\nA quiet week.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - OAHU NORTH SHORE, the week ahead as of Thu 3am.\nBest: Thu dawn, 4.0 of 10 - rough, held back by rain.\nThu 4.0 / Fri 3.8 / Sat 2.8 / Sun 2.6 / Mon 3.6 / Tue 1.0 / Wed 1.0\nA quiet week.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-10-22",
    "sst_f": 78,
    "windows": [
@@ -10036,7 +10034,7 @@
      "start": "2026-12-05T15:49:00-10:00",
      "end": "2026-12-05T17:49:00-10:00",
      "kind": "dusk",
-     "score": 2.2,
+     "score": 2.3,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -10130,7 +10128,7 @@
      "start": "2026-12-06T15:49:00-10:00",
      "end": "2026-12-06T17:49:00-10:00",
      "kind": "dusk",
-     "score": 1.9,
+     "score": 2.0,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -10224,7 +10222,7 @@
      "start": "2026-12-07T15:49:00-10:00",
      "end": "2026-12-07T17:49:00-10:00",
      "kind": "dusk",
-     "score": 1.9,
+     "score": 2.0,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -10392,7 +10390,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 3.6,
+      "ft": 3.5,
       "s": 12.7,
       "dir": 325
      },
@@ -10638,10 +10636,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 5.6,
-    "s": 12.0,
-    "dir": 347,
-    "age_h": 0.7
+    "ft": 5.9,
+    "s": 11.0,
+    "dir": 8,
+    "age_h": 0.5
    },
    "lat": 21.655,
    "lon": -158.063,
@@ -10659,7 +10657,7 @@
    "wind_corr": null,
    "swell_cdip": null,
    "clearing": null,
-   "anchor": 1.133,
+   "anchor": 1.129,
    "sst_trend": [
     {
      "d": "2026-11-29",
@@ -10742,8 +10740,8 @@
     "number": "833-858-2355",
     "text": "Text KONA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - KONA, the week ahead as of Thu 2am.\nBest: Fri dawn, 8.9 of 10 - excellent. In by 6:13am at Two Step (Honaunau).\nThu 8.8 / Fri 8.9 / Sat 8.1 / Sun 7.6 / Mon 8.5 / Tue 7.2 / Wed 7.4\nThu dawn is perfect - the bell is ringing.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - KONA, the week ahead as of Thu 3am.\nBest: Fri dawn, 8.9 of 10 - excellent. In by 6:13am at Two Step (Honaunau).\nThu 8.8 / Fri 8.9 / Sat 8.1 / Sun 7.6 / Mon 8.5 / Tue 7.2 / Wed 7.4\nThu dawn is perfect - the bell is ringing.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-11-25",
    "sst_f": 79,
    "windows": [
@@ -11183,7 +11181,7 @@
       "Kahalu'u"
      ],
      "gate": false,
-     "lining_up": false,
+     "lining_up": true,
      "veto": null,
      "aligned": true,
      "odds": {
@@ -11589,10 +11587,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 6.6,
+    "ft": 6.2,
     "s": 8.0,
-    "dir": 64,
-    "age_h": 0.8
+    "dir": 65,
+    "age_h": 0.6
    },
    "lat": 19.421,
    "lon": -155.913,
@@ -11687,8 +11685,8 @@
     "topic": "bonaire-dive-c06b33ce",
     "text": "Subscribe to bonaire-dive-c06b33ce in the ntfy app"
    },
-   "forecast_sms": "THE DIVE BELL - BONAIRE, the week ahead as of Thu 8am.\nBest: Sun dawn, 6.9 of 10 - workable, held back by swell.\nThu 6.7 / Fri 6.5 / Sat 6.8 / Sun 6.9 / Mon 6.8 / Tue 6.4 / Wed 4.7\nA quiet week.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - BONAIRE, the week ahead as of Thu 9am.\nBest: Sun dawn, 6.9 of 10 - workable, held back by swell.\nThu 6.7 / Fri 6.5 / Sat 6.8 / Sun 6.9 / Mon 6.8 / Tue 6.4 / Wed 4.7\nA quiet week.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-09-04",
    "sst_f": 84,
    "windows": [
@@ -11830,7 +11828,7 @@
      "end": "2026-12-05T09:10:00-04:00",
      "kind": "dawn",
      "score": 5.8,
-     "conf": "low",
+     "conf": "medium",
      "limit": "swell",
      "entries": [
       "Bari Reef",
@@ -12404,8 +12402,8 @@
     "number": "833-858-2355",
     "text": "Text MALIBU to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - MALIBU, the week ahead as of Thu 4am.\nBest: Wed dusk, 8.1 of 10 - good, held back by stirred-up water. In by 2:46pm at Leo Carrillo (Sequit Point).\nThu 1.0 / Fri 1.6 / Sat 3.9 / Sun 6.0 / Mon 6.2 / Tue 4.7 / Wed 8.1\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - MALIBU, the week ahead as of Thu 5am.\nBest: Wed dusk, 8.1 of 10 - good, held back by stirred-up water. In by 2:46pm at Leo Carrillo (Sequit Point).\nThu 1.0 / Fri 1.5 / Sat 3.8 / Sun 6.0 / Mon 6.2 / Tue 4.7 / Wed 8.1\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": null,
    "sst_f": 72,
    "windows": [
@@ -12423,10 +12421,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 16% of runs",
+     "veto": "models split: glassy in 10% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.16,
+      "p_glass": 0.1,
       "p_dry": 1.0,
       "n": 51
      },
@@ -12466,9 +12464,9 @@
       "dir": 212
      },
      "swell_src": "cdip",
-     "wind_kn": 8.0,
+     "wind_kn": 8.2,
      "cloud": 100,
-     "cloud_nbm": 78,
+     "cloud_nbm": 74,
      "dry_h": 18,
      "tide": {
       "ft": 5.1,
@@ -12532,8 +12530,8 @@
       "dir": 204
      },
      "swell_src": "cdip",
-     "wind_kn": 10.5,
-     "cloud": 100,
+     "wind_kn": 9.6,
+     "cloud": 93,
      "cloud_nbm": 87,
      "dry_h": 26,
      "tide": {
@@ -12566,14 +12564,14 @@
      "coves": [
       {
        "name": "Point Dume Cove",
-       "score": 2.9,
+       "score": 2.7,
        "mapped": true,
        "ft": 2.1,
        "s": 13.3
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 1.3,
+       "score": 1.1,
        "mapped": true,
        "ft": 2.8,
        "s": 18.2
@@ -12612,7 +12610,7 @@
      "start": "2026-12-04T14:45:00-08:00",
      "end": "2026-12-04T16:45:00-08:00",
      "kind": "dusk",
-     "score": 1.6,
+     "score": 1.5,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -12632,14 +12630,14 @@
      "coves": [
       {
        "name": "Point Dume Cove",
-       "score": 3.3,
+       "score": 3.2,
        "mapped": true,
        "ft": 2.2,
        "s": 11.8
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 2.4,
+       "score": 2.3,
        "mapped": true,
        "ft": 2.7,
        "s": 12.5
@@ -12678,7 +12676,7 @@
      "start": "2026-12-05T06:15:00-08:00",
      "end": "2026-12-05T09:15:00-08:00",
      "kind": "dawn",
-     "score": 3.2,
+     "score": 3.1,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -12705,7 +12703,7 @@
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 3.8,
+       "score": 3.7,
        "mapped": true,
        "ft": 2.5,
        "s": 16.7
@@ -12744,7 +12742,7 @@
      "start": "2026-12-05T14:45:00-08:00",
      "end": "2026-12-05T16:45:00-08:00",
      "kind": "dusk",
-     "score": 3.9,
+     "score": 3.8,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -12837,7 +12835,7 @@
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 6.0,
+       "score": 6.1,
        "mapped": true,
        "ft": 2.3,
        "s": 14.3
@@ -12864,7 +12862,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.3,
      "cloud": 2,
-     "cloud_nbm": 12,
+     "cloud_nbm": 11,
      "dry_h": 72,
      "tide": {
       "ft": 5.9,
@@ -12896,7 +12894,7 @@
      "coves": [
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 6.4,
+       "score": 6.5,
        "mapped": true,
        "ft": 2.2,
        "s": 14.3
@@ -12996,7 +12994,7 @@
      "swell_src": "cdip",
      "wind_kn": 3.4,
      "cloud": 2,
-     "cloud_nbm": 4,
+     "cloud_nbm": 6,
      "dry_h": 72,
      "tide": {
       "ft": 5.8,
@@ -13128,7 +13126,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.4,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 5.5,
@@ -13260,7 +13258,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.5,
      "cloud": 26,
-     "cloud_nbm": 6,
+     "cloud_nbm": 7,
      "dry_h": 72,
      "tide": {
       "ft": 5.2,
@@ -13488,10 +13486,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 6.6,
+    "ft": 5.6,
     "s": 13.0,
-    "dir": 251,
-    "age_h": 0.7
+    "dir": 260,
+    "age_h": 0.6
    },
    "lat": 33.99,
    "lon": -118.805,
@@ -13505,10 +13503,10 @@
    "shore": {
     "station": "Santa Monica Pier",
     "km": 28.3,
-    "ntu": 33.52,
-    "chl": 1.01,
+    "ntu": 33.55,
+    "chl": 1.34,
     "age_h": 0.0,
-    "ntu_med_24h": 33.98
+    "ntu_med_24h": 33.9
    },
    "wind_now": null,
    "wind_vs_model": null,
@@ -13534,17 +13532,15 @@
    "clearing": {
     "station": "Santa Monica Pier",
     "km": 28.3,
-    "ntu": 33.62,
+    "ntu": 33.58,
     "clear": 2.0,
     "state": "settling",
     "hours": 61,
     "n": 34,
-    "eta": "2026-12-05T17:00:00-08:00",
-    "stir": [
-     "rain due Thu"
-    ]
+    "eta": "2026-12-05T18:00:00-08:00",
+    "stir": []
    },
-   "anchor": 0.964,
+   "anchor": 0.962,
    "sst_trend": [
     {
      "d": "2026-11-29",
@@ -13627,8 +13623,8 @@
     "number": "833-858-2355",
     "text": "Text VENTURA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - VENTURA COUNTY, the week ahead as of Thu 4am.\nBest: Wed dusk, 8.8 of 10 - excellent. In by 2:46pm at La Jenelle (Port Hueneme).\nThu 1.8 / Fri 2.7 / Sat 4.0 / Sun 7.2 / Mon 7.5 / Tue 6.2 / Wed 8.8\nWed dusk looks perfect - if it holds, the bell will ring.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - VENTURA COUNTY, the week ahead as of Thu 5am.\nBest: Wed dusk, 8.9 of 10 - excellent. In by 2:46pm at La Jenelle (Port Hueneme).\nThu 1.6 / Fri 2.7 / Sat 4.0 / Sun 7.2 / Mon 7.5 / Tue 6.3 / Wed 8.9\nWed dusk looks perfect - if it holds, the bell will ring.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": null,
    "sst_f": 72,
    "windows": [
@@ -13689,9 +13685,9 @@
       "dir": 223
      },
      "swell_src": "cdip",
-     "wind_kn": 3.1,
-     "cloud": 100,
-     "cloud_nbm": 75,
+     "wind_kn": 1.9,
+     "cloud": 99,
+     "cloud_nbm": 74,
      "dry_h": 15,
      "tide": {
       "ft": 5.2,
@@ -13703,43 +13699,43 @@
      "start": "2026-12-03T14:46:00-08:00",
      "end": "2026-12-03T16:46:00-08:00",
      "kind": "dusk",
-     "score": 1.8,
+     "score": 1.6,
      "conf": "medium",
      "limit": "rain",
      "entries": [
-      "County Line Reef (Yerba Buena)",
-      "La Jenelle (Port Hueneme)"
+      "La Jenelle (Port Hueneme)",
+      "County Line Reef (Yerba Buena)"
      ],
      "gate": false,
      "lining_up": false,
-     "veto": null,
+     "veto": "models split: glassy in 10% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.59,
+      "p_glass": 0.1,
       "p_dry": 0.98,
       "n": 51
      },
      "chance": null,
      "coves": [
       {
-       "name": "County Line Reef (Yerba Buena)",
-       "score": 1.8,
-       "mapped": true,
-       "ft": 2.8,
-       "s": 13.3
-      },
-      {
        "name": "La Jenelle (Port Hueneme)",
-       "score": 1.8,
+       "score": 1.6,
        "mapped": false,
        "ft": null,
        "s": null
+      },
+      {
+       "name": "County Line Reef (Yerba Buena)",
+       "score": 1.5,
+       "mapped": true,
+       "ft": 2.8,
+       "s": 13.3
       }
      ],
      "hazard": null,
      "axes": {
       "flat": false,
-      "glass": true,
+      "glass": false,
       "dry": false,
       "sun": false,
       "warm": true
@@ -13755,7 +13751,7 @@
       "dir": 209
      },
      "swell_src": "cdip",
-     "wind_kn": 6.8,
+     "wind_kn": 8.5,
      "cloud": 100,
      "cloud_nbm": 89,
      "dry_h": 23,
@@ -13789,7 +13785,7 @@
      "coves": [
       {
        "name": "County Line Reef (Yerba Buena)",
-       "score": 2.1,
+       "score": 2.0,
        "mapped": true,
        "ft": 3.5,
        "s": 13.3
@@ -13821,7 +13817,7 @@
       "dir": 212
      },
      "swell_src": "cdip",
-     "wind_kn": 4.1,
+     "wind_kn": 3.3,
      "cloud": 0,
      "cloud_nbm": 5,
      "dry_h": 39,
@@ -13847,7 +13843,7 @@
      "veto": "nearshore 3.3 ft at La Jenelle (Port Hueneme) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.92,
+      "p_glass": 0.94,
       "p_dry": 1.0,
       "n": 51
      },
@@ -13887,7 +13883,7 @@
       "dir": 218
      },
      "swell_src": "cdip",
-     "wind_kn": 2.8,
+     "wind_kn": 2.0,
      "cloud": 0,
      "cloud_nbm": 3,
      "dry_h": 47,
@@ -13953,9 +13949,9 @@
       "dir": 207
      },
      "swell_src": "cdip",
-     "wind_kn": 3.3,
+     "wind_kn": 2.5,
      "cloud": 0,
-     "cloud_nbm": 4,
+     "cloud_nbm": 5,
      "dry_h": 63,
      "tide": {
       "ft": 5.9,
@@ -13979,7 +13975,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
+      "p_glass": 1.0,
       "p_dry": 1.0,
       "n": 51
      },
@@ -14019,7 +14015,7 @@
       "dir": 206
      },
      "swell_src": "cdip",
-     "wind_kn": 4.4,
+     "wind_kn": 3.6,
      "cloud": 0,
      "cloud_nbm": 1,
      "dry_h": 71,
@@ -14085,9 +14081,9 @@
       "dir": 205
      },
      "swell_src": "cdip",
-     "wind_kn": 2.7,
+     "wind_kn": 1.9,
      "cloud": 0,
-     "cloud_nbm": 13,
+     "cloud_nbm": 12,
      "dry_h": 72,
      "tide": {
       "ft": 5.9,
@@ -14111,7 +14107,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.8,
+      "p_glass": 0.92,
       "p_dry": 0.98,
       "n": 51
      },
@@ -14151,7 +14147,7 @@
       "dir": 205
      },
      "swell_src": "cdip",
-     "wind_kn": 2.1,
+     "wind_kn": 1.3,
      "cloud": 2,
      "cloud_nbm": 8,
      "dry_h": 72,
@@ -14177,7 +14173,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.94,
+      "p_glass": 0.96,
       "p_dry": 0.96,
       "n": 51
      },
@@ -14217,9 +14213,9 @@
       "dir": 205
      },
      "swell_src": "cdip",
-     "wind_kn": 3.4,
+     "wind_kn": 2.6,
      "cloud": 4,
-     "cloud_nbm": 4,
+     "cloud_nbm": 6,
      "dry_h": 72,
      "tide": {
       "ft": 5.8,
@@ -14243,7 +14239,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.88,
+      "p_glass": 0.92,
       "p_dry": 0.96,
       "n": 51
      },
@@ -14283,9 +14279,9 @@
       "dir": 206
      },
      "swell_src": "cdip",
-     "wind_kn": 3.0,
+     "wind_kn": 2.2,
      "cloud": 0,
-     "cloud_nbm": 1,
+     "cloud_nbm": 2,
      "dry_h": 72,
      "tide": {
       "ft": -0.6,
@@ -14309,7 +14305,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.9,
+      "p_glass": 0.94,
       "p_dry": 1.0,
       "n": 51
      },
@@ -14349,9 +14345,9 @@
       "dir": 219
      },
      "swell_src": "cdip",
-     "wind_kn": 3.6,
+     "wind_kn": 2.8,
      "cloud": 0,
-     "cloud_nbm": 2,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 5.5,
@@ -14363,7 +14359,7 @@
      "start": "2026-12-08T14:46:00-08:00",
      "end": "2026-12-08T16:46:00-08:00",
      "kind": "dusk",
-     "score": 6.2,
+     "score": 6.3,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -14375,7 +14371,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.59,
+      "p_glass": 0.73,
       "p_dry": 1.0,
       "n": 51
      },
@@ -14383,14 +14379,14 @@
      "coves": [
       {
        "name": "La Jenelle (Port Hueneme)",
-       "score": 6.2,
+       "score": 6.3,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "County Line Reef (Yerba Buena)",
-       "score": 6.2,
+       "score": 6.3,
        "mapped": true,
        "ft": 2.4,
        "s": 15.4
@@ -14415,7 +14411,7 @@
       "dir": 217
      },
      "swell_src": "cdip",
-     "wind_kn": 6.3,
+     "wind_kn": 5.5,
      "cloud": 4,
      "cloud_nbm": 0,
      "dry_h": 72,
@@ -14449,7 +14445,7 @@
      "coves": [
       {
        "name": "County Line Reef (Yerba Buena)",
-       "score": 7.9,
+       "score": 8.0,
        "mapped": true,
        "ft": 2.3,
        "s": 20.0
@@ -14481,9 +14477,9 @@
       "dir": 223
      },
      "swell_src": "cdip",
-     "wind_kn": 3.1,
+     "wind_kn": 2.3,
      "cloud": 25,
-     "cloud_nbm": 5,
+     "cloud_nbm": 7,
      "dry_h": 72,
      "tide": {
       "ft": 5.1,
@@ -14495,7 +14491,7 @@
      "start": "2026-12-09T14:46:00-08:00",
      "end": "2026-12-09T16:46:00-08:00",
      "kind": "dusk",
-     "score": 8.8,
+     "score": 8.9,
      "conf": "medium",
      "limit": "all clear",
      "entries": [
@@ -14503,11 +14499,11 @@
       "County Line Reef (Yerba Buena)"
      ],
      "gate": false,
-     "lining_up": false,
+     "lining_up": true,
      "veto": null,
      "aligned": true,
      "odds": {
-      "p_glass": 0.84,
+      "p_glass": 0.92,
       "p_dry": 1.0,
       "n": 51
      },
@@ -14528,7 +14524,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 5.4,
+     "wind_kn": 4.6,
      "cloud": 0,
      "cloud_nbm": 0,
      "dry_h": 72,
@@ -14714,7 +14710,7 @@
     "ft": 5.9,
     "s": null,
     "dir": 256,
-    "age_h": 36.8
+    "age_h": 37.7
    },
    "lat": 34.051,
    "lon": -118.964,
@@ -14724,23 +14720,23 @@
     "kn": 4.3,
     "station": "Leo Carrillo (RAWS)",
     "km": 2.2,
-    "age_h": 0.1
+    "age_h": 1.1
    },
    "wind_vs_model": {
     "bias_kn": -1.6,
-    "dawn_bias_kn": -1.0,
-    "n": 63,
+    "dawn_bias_kn": -1.6,
+    "n": 62,
     "station": "Leo Carrillo (RAWS)",
     "km": 2.2
    },
    "sst_src": "satellite",
    "wind_corr": {
-    "days": 27,
+    "days": 28,
     "need": 21,
-    "on": false,
-    "kn": null,
+    "on": true,
+    "kn": -0.8,
     "median": -0.8,
-    "agree": 0.74,
+    "agree": 0.75,
     "helps": 3,
     "weeks": 4
    },
@@ -14845,8 +14841,8 @@
     "topic": "sydney-dive-75fdf41a",
     "text": "Subscribe to sydney-dive-75fdf41a in the ntfy app"
    },
-   "forecast_sms": "THE DIVE BELL - SYDNEY, the week ahead as of Thu 11pm.\nBest: Sat dawn, 8.7 of 10 - excellent. In by 5:07am at Shelly Beach (Cabbage Tree Bay).\nFri 7.3 / Sat 8.7 / Sun 8.0 / Mon 4.6 / Tue 4.8 / Wed 5.5 / Thu 7.2\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - SYDNEY, the week ahead as of Fri 12am.\nBest: Sat dawn, 8.7 of 10 - excellent. In by 5:07am at Shelly Beach (Cabbage Tree Bay).\nFri 7.3 / Sat 8.7 / Sun 8.0 / Mon 4.6 / Tue 4.8 / Wed 5.5 / Thu 7.2\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-09-06",
    "sst_f": 70,
    "windows": [
@@ -14855,7 +14851,7 @@
      "start": "2026-12-04T05:07:00+11:00",
      "end": "2026-12-04T08:07:00+11:00",
      "kind": "dawn",
-     "score": 5.5,
+     "score": 5.0,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -15469,10 +15465,10 @@
    ],
    "tides": [],
    "buoy_now": {
-    "ft": 4.7,
-    "s": 5.3,
-    "dir": 48,
-    "age_h": 2.7
+    "ft": 4.6,
+    "s": 6.0,
+    "dir": 52,
+    "age_h": 2.5
    },
    "lat": -33.8,
    "lon": 151.297,
@@ -15486,10 +15482,6 @@
    "clearing": null,
    "anchor": null,
    "sst_trend": [
-    {
-     "d": "2026-11-29",
-     "f": 70.2
-    },
     {
      "d": "2026-11-30",
      "f": 70.0
@@ -15517,6 +15509,10 @@
     {
      "d": "2026-12-06",
      "f": 70.8
+    },
+    {
+     "d": "2026-12-07",
+     "f": 70.2
     }
    ],
    "moon": {
@@ -15567,8 +15563,8 @@
     "number": "833-858-2355",
     "text": "Text MAUI to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - MAUI, the week ahead as of Thu 2am.\nBest: Sat dusk, 7.5 of 10 - good, held back by swell. In by 3:45pm at Kahekili (Airport Beach).\nThu 4.0 / Fri 4.0 / Sat 7.5 / Sun 7.2 / Mon 6.5 / Tue 5.9 / Wed 5.4\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-03T04:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - MAUI, the week ahead as of Thu 3am.\nBest: Sat dusk, 7.5 of 10 - good, held back by swell. In by 3:45pm at Kahekili (Airport Beach).\nThu 4.0 / Fri 4.0 / Sat 7.5 / Sun 7.2 / Mon 6.5 / Tue 5.9 / Wed 5.4\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-03T05:00:00-08:00",
    "last_ring": "2026-11-24",
    "sst_f": 78,
    "windows": [
