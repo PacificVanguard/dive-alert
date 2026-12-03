@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:00:00-08:00",
+ "updated": "2026-12-03T04:00:00-08:00",
  "bells": {
   "A": {
    "bell": "Laguna Beach",
@@ -773,7 +773,7 @@
     "rings": 3,
     "held": 3,
     "broke": 0,
-    "taken_back": 3,
+    "taken_back": 4,
     "unverified": 0,
     "last_ring": "2026-11-25"
    },
@@ -1107,6 +1107,52 @@
       "at": "2026-12-02T07:00:00-08:00",
       "why": "stirred up"
      },
+     "morning": {
+      "weather_source": "feed",
+      "wind_kn": 3.0,
+      "cloud_pct": 58,
+      "rain_in": 0.0,
+      "rain_win_in": 0.0,
+      "rain_span_h": 74,
+      "lights": {
+       "glass": true,
+       "dry": true,
+       "sun": false
+      },
+      "verdict": "taken back",
+      "failed": [
+       "sun"
+      ],
+      "verified_at": "2026-12-03T04:00:00-08:00"
+     },
+     "verdicts": {}
+    },
+    {
+     "cove_mop": null,
+     "wkey": "20261204T0613-dawn",
+     "date": "2026-12-04",
+     "kind": "dawn",
+     "start": "2026-12-04T06:13:00-10:00",
+     "end": "2026-12-04T09:13:00-10:00",
+     "score": 8.9,
+     "cove": "Two Step (Honaunau)",
+     "promised_at": "2026-12-03T04:00:00-08:00",
+     "status": "rung",
+     "forecast": {
+      "swell_ft": 3.3,
+      "per_s": 13.4,
+      "wind_kn": 1.5,
+      "cloud_pct": 14,
+      "buoy_expect_ft": null,
+      "odds": {
+       "p_glass": 1.0,
+       "p_dry": 1.0,
+       "n": 51
+      },
+      "mop_ft": null,
+      "sst_f": 79
+     },
+     "taken_back": null,
      "verdicts": {}
     }
    ]
