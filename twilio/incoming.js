@@ -32,7 +32,8 @@ const BELL_TZ = {
   "Sydney": "Australia/Sydney",
 };
 const VERDICTS = { REEF: "clear", BUDDY: "fair", FINS: "murk" };
-const FB_TOPIC = "laguna-dive-86dd82e0-fb";   // the calibration river
+// Feedback topic comes from Twilio Serverless Environment Variables (injected
+// by twilio/wire.sh from GitHub Actions secrets) — never hardcoded in a public repo.
 const LEGAL = "Msg&data rates may apply. Reply HELP for help, STOP to end.";
 const OFF_WORDS = ["BELL ONLY", "NO FORECAST", "QUIET", "DIGEST OFF", "NODIGEST"];
 const ON_WORDS = ["FORECAST", "WEEK", "DIGEST"];          // WEEKLY contains WEEK
@@ -132,9 +133,10 @@ function seasonPhrase(s) {
 // The report id lets a correction supersede the guess it corrects (the
 // engine keeps the newest line per id). It is the tail of Twilio's message
 // SID — opaque, and not a phone number.
-async function logVerdict(verdict, water, w, status, sid) {
+async function logVerdict(fbTopic, verdict, water, w, status, sid) {
+  if (!fbTopic) return;
   try {
-    await fetch("https://ntfy.sh/" + FB_TOPIC, {
+    await fetch("https://ntfy.sh/" + encodeURIComponent(fbTopic), {
       method: "POST",
       body: [VERDICTS[verdict], "sms", water, isoDay(w.date), w.kind, status,
              String(sid || "").slice(-12)].join("|"),
@@ -142,19 +144,23 @@ async function logVerdict(verdict, water, w, status, sid) {
   } catch (e) {}
 }
 
-// The bell's own board — the same file the site reads.
+// The bell's own board — prefers the slim sms_board.json (~4 KB) and falls
+// back to the full zones.json if unavailable.
 let boardUpdated = null;   // the board's own timestamp, read with every lookup
 async function zoneFor(name) {
-  try {
-    const r = await fetch("https://thedivebell.com/data/zones.json?t=" + Date.now());
-    const d = await r.json();
-    boardUpdated = d.updated || null;
-    return Object.values(d.zones).find(
-      (x) => x.name === name || (x.bell && x.bell.name === name)
-    ) || null;
-  } catch (e) {
-    return null;
+  for (const path of ["sms_board.json", "zones.json"]) {
+    try {
+      const r = await fetch("https://thedivebell.com/data/" + path + "?t=" + Date.now());
+      if (!r.ok) continue;
+      const d = await r.json();
+      boardUpdated = d.updated || null;
+      const hit = Object.values(d.zones || {}).find(
+        (x) => x.name === name || (x.bell && x.bell.name === name)
+      );
+      if (hit) return hit;
+    } catch (e) {}
   }
+  return null;
 }
 
 // The forecast is written once, by the engine, and published per bell as
@@ -250,6 +256,8 @@ exports.handler = async function (context, event, callback) {
   const recent = prior.find((m) => Object.keys(VERDICTS).some((v) => m.body.includes(v)) &&
     new Date(m.when).getTime() > hourAgo);
 
+  const fbTopic = context.FB_TOPIC || "";
+
   // 3. YOUR WORD BACK. One text in, one text back, naming the dive.
   if (verdict) {
     const water = (bellWord ? BELLS[bellWord] : null) || home || "";
@@ -261,7 +269,7 @@ exports.handler = async function (context, event, callback) {
     // a verdict re-sent with the right time, minutes after a wrong guess,
     // corrects that report rather than adding a second one
     const rid = said && recent ? recent.sid : event.MessageSid;
-    await logVerdict(verdict, water, w, said ? "confirmed" : "guess", rid);
+    await logVerdict(fbTopic, verdict, water, w, said ? "confirmed" : "guess", rid);
     return reply(
       "Logged: " + verdict.toLowerCase() + " for " + describe(w) + at +
       ". The bell learns from every dive." +
@@ -275,7 +283,7 @@ exports.handler = async function (context, event, callback) {
     const water = (rb ? BELLS[rb] : null) || home || "";
     const said = parseWhen(body, new Date(), BELL_TZ[water] || "America/Los_Angeles");
     if (said) {
-      await logVerdict(rv, water, said, "confirmed", recent.sid);
+      await logVerdict(fbTopic, rv, water, said, "confirmed", recent.sid);
       return reply(
         "Logged: " + rv.toLowerCase() + " for " + describe(said) +
         (water ? " at " + water : "") + ". The bell learns from every dive."

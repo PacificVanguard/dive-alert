@@ -3806,17 +3806,22 @@ def decide_alert(scored, t_now, state, zone_key="A"):
 # =====================================================================
 
 SENTINEL_RUNS = 6   # ~3 days at two runs a day
+_UNCONFIGURED_ERRORS = ("no buoy for this water", "no tide station for this water")
 
 def sentinel_update(state, fetches, zone_key="A"):
     """The 20-year rule: a data source must not be able to die without a human
     hearing about it. Buoys get decommissioned (46223 Dana Point did), APIs
     move — and fail-soft would otherwise hide it forever. Tracks consecutive
     failures per source and announces each outage exactly once, at the
-    threshold crossing; recovery silently resets."""
+    threshold crossing; recovery silently resets. Unconfigured instruments
+    (e.g. Bonaire/Sydney NOAA feeds) are ignored rather than counted as dead."""
     counts = state.setdefault("src_fail", {})
     newly = []
     for name, f in fetches.items():
         key = "%s:%s" % (zone_key, name)   # zones share source NAMES, not health
+        if not f.ok and f.error in _UNCONFIGURED_ERRORS:
+            counts.pop(key, None)
+            continue
         if f.ok:
             counts[key] = 0
         else:
@@ -4829,6 +4834,128 @@ def checkpoint_state(state, dry_run):
     are never written to disk."""
     if state is _LIVE_STATE:
         save_state(state, dry_run)
+
+
+def build_sms_board(board, updated):
+    """Slim ~4 KB subset of zones.json for twilio/incoming.js so inbound SMS
+    webhooks never have to download the full 300+ KB fleet board."""
+    slim = {}
+    for zk, zd in board.items():
+        wins = zd.get("windows") or []
+        best = max(wins, key=lambda w: w.get("score", -1)) if wins else None
+        slim[zk] = {
+            "name": zd.get("name"),
+            "bell": {"name": (zd.get("bell") or {}).get("name")},
+            "read_at": zd.get("read_at"),
+            "forecast_sms": zd.get("forecast_sms"),
+            "casting": {"season": (zd.get("casting") or {}).get("season")},
+            "windows": [{"label": best.get("label"), "score": best.get("score")}] if best else [],
+        }
+    return {"updated": updated, "zones": slim}
+
+
+def rotate_score_log(keep_days=120, log_path=None, archive_dir=None, dry_run=False, today=None):
+    """Archive score_log rows older than keep_days into quarterly files under
+    data/archive/score_log_YYYY-Q#.csv so the active score_log.csv stays bounded
+    in git history without losing any historical rows."""
+    log_path = log_path or LOG_PATH
+    archive_dir = archive_dir or os.path.join(DATA, "archive")
+    if not os.path.exists(log_path):
+        return {"kept": 0, "archived": 0, "quarters": []}
+    today = today or now_pt().date()
+    cutoff = today - timedelta(days=keep_days)
+    with open(log_path, newline="") as f:
+        rdr = csv.DictReader(f)
+        cols = list(rdr.fieldnames or LOG_COLS)
+        rows = list(rdr)
+    keep, by_q = [], {}
+    for r in rows:
+        try:
+            d = datetime.fromisoformat(r.get("run_ts", "")).date()
+        except ValueError:
+            keep.append(r)
+            continue
+        if d < cutoff:
+            q = "%d-Q%d" % (d.year, (d.month - 1) // 3 + 1)
+            by_q.setdefault(q, []).append(r)
+        else:
+            keep.append(r)
+    if not by_q:
+        return {"kept": len(keep), "archived": 0, "quarters": []}
+    if not dry_run:
+        os.makedirs(archive_dir, exist_ok=True)
+        for q, qrows in sorted(by_q.items()):
+            qpath = os.path.join(archive_dir, "score_log_%s.csv" % q)
+            append_log(qpath, cols, qrows, dry_run=False)
+        tmp = log_path + ".rotating"
+        with open(tmp, "w", newline="") as f:
+            wr = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
+            wr.writeheader()
+            for r in keep:
+                wr.writerow(r)
+        os.replace(tmp, log_path)
+    return {
+        "kept": len(keep),
+        "archived": sum(len(v) for v in by_q.values()),
+        "quarters": sorted(by_q.keys()),
+    }
+
+
+def check_review_log(path=None, today=None):
+    """Parse REVIEW_LOG.md and return open entries whose check-by date has passed."""
+    path = path or os.path.join(ROOT, "REVIEW_LOG.md")
+    today = today or now_pt().date()
+    overdue = []
+    if not os.path.exists(path):
+        return overdue
+    with open(path) as f:
+        for line in f:
+            if not line.startswith("|"):
+                continue
+            parts = [p.strip() for p in line.strip().strip("|").split("|")]
+            if len(parts) < 6 or parts[0] in ("date", "---") or parts[0].startswith("-"):
+                continue
+            status = parts[5].lower()
+            if status != "open":
+                continue
+            m = re.search(r"(\d{4}-\d{2}-\d{2})", parts[4])
+            if not m:
+                continue
+            try:
+                due = datetime.fromisoformat(m.group(1)).date()
+            except ValueError:
+                continue
+            if due <= today:
+                overdue.append({
+                    "date": parts[0],
+                    "change": parts[1],
+                    "check_by": m.group(1),
+                    "days_overdue": (today - due).days,
+                })
+    return overdue
+
+
+def cmd_rotate_logs(args):
+    res = rotate_score_log(keep_days=args.keep_days, dry_run=args.dry_run)
+    print("score_log rotation: kept=%d archived=%d quarters=%s%s"
+          % (res["kept"], res["archived"], ",".join(res["quarters"]) or "none",
+             " (dry-run)" if args.dry_run else ""))
+
+
+def cmd_review_check(args):
+    overdue = check_review_log()
+    if not overdue:
+        print("REVIEW_LOG.md: no overdue open hypotheses.")
+        return
+    print("REVIEW_LOG.md: %d overdue open hypotheses:" % len(overdue))
+    for item in overdue:
+        print("  - [%s, %dd overdue] %s" % (item["check_by"], item["days_overdue"], item["change"][:100]))
+    if args.notify:
+        notify_ops({
+            "title": "REVIEW_LOG has %d overdue checks" % len(overdue),
+            "message": "Oldest due %s: %s" % (overdue[-1]["check_by"], overdue[-1]["change"][:140]),
+            "priority": 3,
+        }, dry_run=False, text=False)
 
 
 def append_log(path, cols, rows, dry_run):
@@ -6956,6 +7083,8 @@ def cmd_run(args):
             json.dump({"updated": t_now.isoformat(),
                        "sms_live": CONFIG.get("sms_live", False),
                        "zones": board}, jf, indent=1)
+        with open(os.path.join(DATA, "sms_board.json"), "w") as jf:
+            json.dump(build_sms_board(board, t_now.isoformat()), jf, separators=(",", ":"))
         first = board.get("A") or list(board.values())[0]
         with open(os.path.join(DATA, "latest.json"), "w") as jf:
             json.dump({"updated": t_now.isoformat(), "zone": "A",
@@ -10178,6 +10307,61 @@ def _cmd_test(args):
             check("disagreement: named in notes", any("buoy" in n for n in notes),
                   "notes=%s" % notes)
 
+    # (rh) reliability hardening drills: sentinel unconfigured suppression,
+    # slim sms_board, score_log rotation, and REVIEW_LOG overdue check
+    st_uc = {"src_fail": {"L:ndbc_primary": 324, "L:tides": 324}}
+    fx_uc = {
+        "ndbc_primary": Fetch("ndbc_primary", False, error="no buoy for this water"),
+        "tides": Fetch("tides", False, error="no tide station for this water"),
+        "marine": Fetch("marine", False, error="timeout"),
+    }
+    for _ in range(SENTINEL_RUNS):
+        sentinel_update(st_uc, fx_uc, "L")
+    check("(rh) unconfigured instruments are dropped from src_fail while real outages count",
+          "L:ndbc_primary" not in st_uc["src_fail"] and "L:tides" not in st_uc["src_fail"]
+          and st_uc["src_fail"].get("L:marine") == SENTINEL_RUNS,
+          str(st_uc["src_fail"]))
+
+    sb = build_sms_board({"A": {"name": "Laguna", "bell": {"name": "Laguna Beach"},
+                                "read_at": "2026-12-15T08:00:00-08:00",
+                                "forecast_sms": "THE WEEK AHEAD",
+                                "casting": {"season": "Oct-Jan"},
+                                "windows": [{"label": "Wed dawn", "score": 8.4},
+                                            {"label": "Thu dawn", "score": 6.1}],
+                                "huge_field": "x" * 5000}}, "2026-12-15T08:00:00-08:00")
+    check("(rh) sms_board keeps only SMS fields and top window",
+          "huge_field" not in sb["zones"]["A"] and sb["zones"]["A"]["forecast_sms"] == "THE WEEK AHEAD"
+          and len(sb["zones"]["A"]["windows"]) == 1 and sb["zones"]["A"]["windows"][0]["score"] == 8.4,
+          str(sb))
+
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        lp = os.path.join(td, "score_log.csv")
+        ad = os.path.join(td, "archive")
+        append_log(lp, ["run_ts", "zone", "score"], [
+            {"run_ts": "2026-06-01T08:00:00-07:00", "zone": "A", "score": "7.5"},
+            {"run_ts": "2026-12-01T08:00:00-08:00", "zone": "A", "score": "8.1"},
+        ], dry_run=False)
+        r_rot = rotate_score_log(keep_days=120, log_path=lp, archive_dir=ad,
+                                 today=datetime(2026, 12, 15).date())
+        q_rows = _read_csv(os.path.join(ad, "score_log_2026-Q2.csv"))
+        k_rows = _read_csv(lp)
+        check("(rh) rotate_score_log archives old rows into quarterly CSV and keeps recent rows",
+              r_rot["archived"] == 1 and r_rot["kept"] == 1 and len(q_rows) == 1 and len(k_rows) == 1,
+              str(r_rot))
+
+        rp = os.path.join(td, "REVIEW_LOG.md")
+        with open(rp, "w") as rf:
+            rf.write("| date | change | evidence | proves it wrong | check by | status |\n"
+                     "|---|---|---|---|---|---|\n"
+                     "| 2026-10-01 | test old | e | p | 2026-11-01 | open |\n"
+                     "| 2026-10-01 | test closed | e | p | 2026-11-01 | held |\n"
+                     "| 2026-12-01 | test future | e | p | 2027-01-15 | open |\n")
+        ov = check_review_log(path=rp, today=datetime(2026, 12, 15).date())
+        check("(rh) check_review_log flags only overdue open entries",
+              len(ov) == 1 and ov[0]["change"] == "test old",
+              str(ov))
+
     if failures:
         print("FAILURES: %s" % ", ".join(failures))
         sys.exit(1)
@@ -10231,6 +10415,11 @@ def main():
     p_sc = sub.add_parser("smscheck")
     p_sc.add_argument("--ping", action="store_true",
                       help="also send one test text to KEEPER_PHONE")
+    p_rot = sub.add_parser("rotate-logs", help="archive score_log rows older than --keep-days into quarterly CSVs")
+    p_rot.add_argument("--keep-days", type=int, default=120)
+    p_rot.add_argument("--dry-run", action="store_true")
+    p_rev = sub.add_parser("review-check", help="list overdue open hypotheses in REVIEW_LOG.md")
+    p_rev.add_argument("--notify", action="store_true")
     p_setup = sub.add_parser("setup")
     p_setup.add_argument("--github", action="store_true")
     p_setup.add_argument("--topic", default=None)
@@ -10285,6 +10474,10 @@ def main():
         cmd_share(args)
     elif args.cmd == "smscheck":
         cmd_smscheck(args)
+    elif args.cmd == "rotate-logs":
+        cmd_rotate_logs(args)
+    elif args.cmd == "review-check":
+        cmd_review_check(args)
     elif args.cmd == "ingest":
         state = load_state()
         ingest_feedback(state, dry_run=False)
