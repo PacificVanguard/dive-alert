@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:00:00-08:00",
+ "updated": "2026-12-15T08:00:00-08:00",
  "bells": {
   "A": {
    "bell": "Laguna Beach",
@@ -620,7 +620,36 @@
     "unverified": 0,
     "last_ring": null
    },
-   "rings": []
+   "rings": [
+    {
+     "cove_mop": null,
+     "wkey": "20261216T0620-dawn",
+     "date": "2026-12-16",
+     "kind": "dawn",
+     "start": "2026-12-16T06:20:00-08:00",
+     "end": "2026-12-16T09:20:00-08:00",
+     "score": 8.6,
+     "cove": "Casino Point Dive Park",
+     "promised_at": "2026-12-15T08:00:00-08:00",
+     "status": "rung",
+     "forecast": {
+      "swell_ft": 2.1,
+      "per_s": 10.1,
+      "wind_kn": 3.6,
+      "cloud_pct": 0,
+      "buoy_expect_ft": 2.5,
+      "odds": {
+       "p_glass": 1.0,
+       "p_dry": 1.0,
+       "n": 51
+      },
+      "mop_ft": null,
+      "sst_f": 72
+     },
+     "taken_back": null,
+     "verdicts": {}
+    }
+   ]
   },
   "G": {
    "bell": "Palos Verdes",
@@ -1319,6 +1348,34 @@
        "n": 51
       },
       "mop_ft": 1.8,
+      "sst_f": 72
+     },
+     "taken_back": null,
+     "verdicts": {}
+    },
+    {
+     "cove_mop": "VE019",
+     "wkey": "20261216T1448-dusk",
+     "date": "2026-12-16",
+     "kind": "dusk",
+     "start": "2026-12-16T14:48:00-08:00",
+     "end": "2026-12-16T16:48:00-08:00",
+     "score": 9.1,
+     "cove": "County Line Reef (Yerba Buena)",
+     "promised_at": "2026-12-15T08:00:00-08:00",
+     "status": "rung",
+     "forecast": {
+      "swell_ft": 1.6,
+      "per_s": 14.7,
+      "wind_kn": 0.6,
+      "cloud_pct": 0,
+      "buoy_expect_ft": 2.5,
+      "odds": {
+       "p_glass": 1.0,
+       "p_dry": 1.0,
+       "n": 51
+      },
+      "mop_ft": 2.4,
       "sst_f": 72
      },
      "taken_back": null,
