@@ -14,4 +14,5 @@ jobs:
           TWILIO_ACCOUNT_SID: ${{ secrets.TWILIO_ACCOUNT_SID }}
           TWILIO_AUTH_TOKEN: ${{ secrets.TWILIO_AUTH_TOKEN }}
           TWILIO_FROM: ${{ secrets.TWILIO_FROM }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: bash twilio/wire.sh

@@ -63,6 +63,24 @@ for i in $(seq 1 30); do
 done
 [ "$ST" = "completed" ] || { echo "BUILD TIMED OUT"; exit 1; }
 
+echo "== environment variables"
+FB_VAL="${FB_TOPIC:-${NTFY_TOPIC:+${NTFY_TOPIC}-fb}}"
+if [ -n "$FB_VAL" ]; then
+  EXISTING_VAR=$(curl -sf -u "$AUTH" "$SLS/Services/$SVC/Environments/$ENV/Variables" \
+    | python3 -c "import json,sys; v=[x for x in json.load(sys.stdin)['variables'] if x['key']=='FB_TOPIC']; print(v[0]['sid'] if v else '')")
+  if [ -n "$EXISTING_VAR" ]; then
+    curl -sf -u "$AUTH" -X POST "$SLS/Services/$SVC/Environments/$ENV/Variables/$EXISTING_VAR" \
+      --data-urlencode "Key=FB_TOPIC" --data-urlencode "Value=$FB_VAL" >/dev/null
+    echo "updated FB_TOPIC variable"
+  else
+    curl -sf -u "$AUTH" -X POST "$SLS/Services/$SVC/Environments/$ENV/Variables" \
+      --data-urlencode "Key=FB_TOPIC" --data-urlencode "Value=$FB_VAL" >/dev/null
+    echo "created FB_TOPIC variable"
+  fi
+else
+  echo "WARNING: neither FB_TOPIC nor NTFY_TOPIC set — FB_TOPIC variable not configured"
+fi
+
 echo "== deploy"
 curl -sf -u "$AUTH" -X POST "$SLS/Services/$SVC/Environments/$ENV/Deployments" \
   -d "BuildSid=$BUILD" >/dev/null

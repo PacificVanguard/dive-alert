@@ -1,0 +1,12 @@
+name = "dive-alert-cron"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+# 04:35 PT (pre-dawn), 08:20 PT (Wed weekly / morning backup), 16:00 PT (evening)
+# Covers both PST (UTC-8) and PDT (UTC-7); dive.yml dedupes by window and ISO week.
+crons = [
+  "35 12 * * *",
+  "20 16 * * 3",
+  "0 0 * * *",
+]
