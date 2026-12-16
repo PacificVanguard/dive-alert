@@ -40,10 +40,26 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-PT = ZoneInfo("America/Los_Angeles")
 ROOT = os.path.dirname(os.path.abspath(__file__))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
 DATA = os.path.join(ROOT, "data")
 FIXTURES = os.path.join(ROOT, "fixtures")
+
+from dive_lib.archive import check_review_log as _check_review_log_impl, rotate_score_log as _rotate_score_log_impl
+from dive_lib.utils import (
+    PT,
+    compass,
+    dest_point,
+    hourly_map,
+    km_between,
+    m_to_ft,
+    now_pt,
+    parse_local,
+    piecewise,
+    sentence_case,
+    zone_tz,
+)
 
 # =====================================================================
 # CONFIG — everything tunable lives here. Each constant carries a
@@ -970,57 +986,8 @@ CONFIG = {
 }
 
 # =====================================================================
-# small utilities
+# small utilities (implemented in dive_lib/utils.py and re-exported above)
 # =====================================================================
-
-def now_pt() -> datetime:
-    return datetime.now(tz=PT).replace(minute=0, second=0, microsecond=0)
-
-
-def sentence_case(s: str) -> str:
-    """Uppercase the first letter only. str.capitalize() lowercases the rest,
-    which turns 'best since February' into 'best since february' and
-    'a mellow SSW swell' into 'ssw'."""
-    return s[:1].upper() + s[1:] if s else s
-
-
-def piecewise(x: float, points) -> float:
-    """Piecewise-linear interpolation over [(x, y), ...]; clamps at the ends."""
-    if x <= points[0][0]:
-        return points[0][1]
-    for (x0, y0), (x1, y1) in zip(points, points[1:]):
-        if x <= x1:
-            return y0 + (y1 - y0) * (x - x0) / (x1 - x0)
-    return points[-1][1]
-
-
-def compass(deg: float) -> str:
-    names = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE",
-             "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"]
-    return names[int((deg + 11.25) % 360 // 22.5)]
-
-
-def m_to_ft(m: float) -> float:
-    return m * 3.28084
-
-
-def parse_local(s: str, tz=None) -> datetime:
-    return datetime.fromisoformat(s).replace(tzinfo=tz or PT)
-
-
-def hourly_map(times, vals, tz=None):
-    """{aware datetime -> float} skipping nulls. tz: the zone's own clock —
-    a Hawaii bell must speak Hawaii time or 'in by 9:12am' is a lie."""
-    out = {}
-    for t, v in zip(times, vals):
-        if v is None:
-            continue
-        out[parse_local(t, tz)] = float(v)
-    return out
-
-
-def zone_tz(zone_cfg):
-    return ZoneInfo(zone_cfg.get("tz", "America/Los_Angeles")) if zone_cfg else PT
 
 
 # =====================================================================
@@ -1350,19 +1317,7 @@ for _zk, _pins in SITE_PINS.items():
             _s.setdefault("pin", _pins[_s["name"]])
 
 
-def km_between(lat1, lon1, lat2, lon2):
-    p1, p2 = math.radians(lat1), math.radians(lat2)
-    a = (math.sin((p2 - p1) / 2) ** 2
-         + math.cos(p1) * math.cos(p2) * math.sin(math.radians(lon2 - lon1) / 2) ** 2)
-    return 2 * 6371.0 * math.asin(math.sqrt(a))
-
-
-def dest_point(lat, lon, bearing_deg, km):
-    b, p1, l1, d = math.radians(bearing_deg), math.radians(lat), math.radians(lon), km / 6371.0
-    p2 = math.asin(math.sin(p1) * math.cos(d) + math.cos(p1) * math.sin(d) * math.cos(b))
-    l2 = l1 + math.atan2(math.sin(b) * math.sin(d) * math.cos(p1), math.cos(d) - math.sin(p1) * math.sin(p2))
-    return [round(math.degrees(p2), 5), round(math.degrees(l2), 5)]
-
+# km_between and dest_point live in dive_lib/utils.py and are re-exported above.
 
 _WITNESS_CACHE, _WITNESS_FAILS = {}, {}
 
@@ -4855,84 +4810,19 @@ def build_sms_board(board, updated):
 
 
 def rotate_score_log(keep_days=120, log_path=None, archive_dir=None, dry_run=False, today=None):
-    """Archive score_log rows older than keep_days into quarterly files under
-    data/archive/score_log_YYYY-Q#.csv so the active score_log.csv stays bounded
-    in git history without losing any historical rows."""
-    log_path = log_path or LOG_PATH
-    archive_dir = archive_dir or os.path.join(DATA, "archive")
-    if not os.path.exists(log_path):
-        return {"kept": 0, "archived": 0, "quarters": []}
-    today = today or now_pt().date()
-    cutoff = today - timedelta(days=keep_days)
-    with open(log_path, newline="") as f:
-        rdr = csv.DictReader(f)
-        cols = list(rdr.fieldnames or LOG_COLS)
-        rows = list(rdr)
-    keep, by_q = [], {}
-    for r in rows:
-        try:
-            d = datetime.fromisoformat(r.get("run_ts", "")).date()
-        except ValueError:
-            keep.append(r)
-            continue
-        if d < cutoff:
-            q = "%d-Q%d" % (d.year, (d.month - 1) // 3 + 1)
-            by_q.setdefault(q, []).append(r)
-        else:
-            keep.append(r)
-    if not by_q:
-        return {"kept": len(keep), "archived": 0, "quarters": []}
-    if not dry_run:
-        os.makedirs(archive_dir, exist_ok=True)
-        for q, qrows in sorted(by_q.items()):
-            qpath = os.path.join(archive_dir, "score_log_%s.csv" % q)
-            append_log(qpath, cols, qrows, dry_run=False)
-        tmp = log_path + ".rotating"
-        with open(tmp, "w", newline="") as f:
-            wr = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
-            wr.writeheader()
-            for r in keep:
-                wr.writerow(r)
-        os.replace(tmp, log_path)
-    return {
-        "kept": len(keep),
-        "archived": sum(len(v) for v in by_q.values()),
-        "quarters": sorted(by_q.keys()),
-    }
+    return _rotate_score_log_impl(
+        keep_days=keep_days,
+        log_path=log_path or LOG_PATH,
+        archive_dir=archive_dir or os.path.join(DATA, "archive"),
+        dry_run=dry_run,
+        today=today,
+        default_cols=LOG_COLS,
+        append_fn=append_log,
+    )
 
 
 def check_review_log(path=None, today=None):
-    """Parse REVIEW_LOG.md and return open entries whose check-by date has passed."""
-    path = path or os.path.join(ROOT, "REVIEW_LOG.md")
-    today = today or now_pt().date()
-    overdue = []
-    if not os.path.exists(path):
-        return overdue
-    with open(path) as f:
-        for line in f:
-            if not line.startswith("|"):
-                continue
-            parts = [p.strip() for p in line.strip().strip("|").split("|")]
-            if len(parts) < 6 or parts[0] in ("date", "---") or parts[0].startswith("-"):
-                continue
-            status = parts[5].lower()
-            if status != "open":
-                continue
-            m = re.search(r"(\d{4}-\d{2}-\d{2})", parts[4])
-            if not m:
-                continue
-            try:
-                due = datetime.fromisoformat(m.group(1)).date()
-            except ValueError:
-                continue
-            if due <= today:
-                overdue.append({
-                    "date": parts[0],
-                    "change": parts[1],
-                    "check_by": m.group(1),
-                    "days_overdue": (today - due).days,
-                })
-    return overdue
+    return _check_review_log_impl(path=path or os.path.join(ROOT, "REVIEW_LOG.md"), today=today)
 
 
 def cmd_rotate_logs(args):
