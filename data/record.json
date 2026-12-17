@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:00:00-08:00",
+ "updated": "2026-12-16T18:00:00-08:00",
  "bells": {
   "A": {
    "bell": "Laguna Beach",
@@ -1413,7 +1413,7 @@
     "rings": 1,
     "held": 1,
     "broke": 0,
-    "taken_back": 0,
+    "taken_back": 1,
     "unverified": 0,
     "last_ring": "2026-12-15"
    },
@@ -1495,6 +1495,28 @@
      "taken_back": {
       "at": "2026-12-16T14:00:00-08:00",
       "why": "swell"
+     },
+     "morning": {
+      "weather_source": "feed",
+      "wind_kn": 10.4,
+      "cloud_pct": 0,
+      "rain_in": 0.0,
+      "rain_win_in": 0.0,
+      "rain_span_h": 73,
+      "wind_src": "Leo Carrillo (RAWS), 2 km",
+      "mop_ft": 2.2,
+      "mop_src": "County Line Reef (Yerba Buena)",
+      "lights": {
+       "glass": false,
+       "dry": true,
+       "sun": true,
+       "flat": true
+      },
+      "verdict": "taken back",
+      "failed": [
+       "glass"
+      ],
+      "verified_at": "2026-12-16T18:00:00-08:00"
      },
      "verdicts": {}
     }
