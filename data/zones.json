@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:00:00-08:00",
+ "updated": "2026-12-26T08:00:00-08:00",
  "sms_live": true,
  "zones": {
   "A": {
@@ -41,118 +41,17 @@
     "number": "833-858-2355",
     "text": "Text LAGUNA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - LAGUNA BEACH, the week ahead as of Sat 5am.\nBest: Sat dawn, 5.3 of 10 - marginal, held back by swell.\nSat 5.3 / Sun 4.5 / Mon 2.3 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - LAGUNA BEACH, the week ahead as of Sat 8am.\nBest: Sat dusk, 5.0 of 10 - marginal, held back by swell.\nSat 5.0 / Sun 4.7 / Mon 2.6 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": null,
    "sst_f": 68,
    "windows": [
-    {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:23:00-08:00",
-     "end": "2026-12-26T09:23:00-08:00",
-     "kind": "dawn",
-     "score": 5.3,
-     "conf": "medium",
-     "limit": "swell",
-     "entries": [
-      "Fisherman's Cove",
-      "Shaw's Cove"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": null,
-     "aligned": false,
-     "odds": {
-      "p_glass": 1.0,
-      "p_dry": 1.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "Fisherman's Cove",
-       "score": 6.2,
-       "mapped": true,
-       "ft": 2.3,
-       "s": 16.7
-      },
-      {
-       "name": "Shaw's Cove",
-       "score": 6.3,
-       "mapped": true,
-       "ft": 2.2,
-       "s": 16.7
-      },
-      {
-       "name": "Divers Cove",
-       "score": 6.3,
-       "mapped": true,
-       "ft": 2.2,
-       "s": 16.7
-      },
-      {
-       "name": "Crescent Bay",
-       "score": 5.9,
-       "mapped": true,
-       "ft": 2.4,
-       "s": 16.7
-      },
-      {
-       "name": "Picnic Beach (Heisler)",
-       "score": 5.6,
-       "mapped": true,
-       "ft": 2.6,
-       "s": 16.7
-      },
-      {
-       "name": "Cleo Street barge",
-       "score": 5.3,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      },
-      {
-       "name": "Wood's Cove",
-       "score": 4.7,
-       "mapped": true,
-       "ft": 3.1,
-       "s": 16.7
-      }
-     ],
-     "hazard": null,
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": true,
-      "sun": true,
-      "warm": true
-     },
-     "swell": {
-      "ft": 2.7,
-      "s": 10.7,
-      "dir": 280
-     },
-     "swell_near": {
-      "ft": 2.7,
-      "s": 16.7,
-      "dir": 227
-     },
-     "swell_src": "cdip",
-     "wind_kn": 2.4,
-     "cloud": 0,
-     "cloud_nbm": 3,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.7,
-      "trend": "rising"
-     }
-    },
     {
      "label": "Sat dusk",
      "start": "2026-12-26T14:49:00-08:00",
      "end": "2026-12-26T16:49:00-08:00",
      "kind": "dusk",
-     "score": 4.5,
+     "score": 5.0,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -172,51 +71,51 @@
      "coves": [
       {
        "name": "Shaw's Cove",
-       "score": 5.7,
+       "score": 5.9,
        "mapped": true,
-       "ft": 2.0,
+       "ft": 1.9,
        "s": 16.7
       },
       {
        "name": "Divers Cove",
-       "score": 5.7,
+       "score": 5.9,
        "mapped": true,
-       "ft": 2.0,
+       "ft": 1.9,
        "s": 14.3
       },
       {
        "name": "Fisherman's Cove",
-       "score": 5.6,
+       "score": 5.8,
        "mapped": true,
-       "ft": 2.1,
+       "ft": 2.0,
        "s": 16.7
       },
       {
        "name": "Crescent Bay",
-       "score": 5.2,
+       "score": 5.5,
        "mapped": true,
-       "ft": 2.3,
+       "ft": 2.1,
        "s": 12.5
       },
       {
        "name": "Picnic Beach (Heisler)",
-       "score": 5.0,
+       "score": 5.4,
        "mapped": true,
-       "ft": 2.4,
+       "ft": 2.2,
        "s": 16.7
       },
       {
        "name": "Cleo Street barge",
-       "score": 4.5,
+       "score": 5.0,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Wood's Cove",
-       "score": 4.1,
+       "score": 4.4,
        "mapped": true,
-       "ft": 2.9,
+       "ft": 2.7,
        "s": 14.3
       }
      ],
@@ -234,14 +133,14 @@
       "dir": 279
      },
      "swell_near": {
-      "ft": 2.6,
+      "ft": 2.4,
       "s": 14.3,
       "dir": 231
      },
      "swell_src": "cdip",
-     "wind_kn": 6.1,
-     "cloud": 0,
-     "cloud_nbm": 4,
+     "wind_kn": 6.4,
+     "cloud": 1,
+     "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
       "ft": 0.9,
@@ -253,12 +152,12 @@
      "start": "2026-12-27T06:23:00-08:00",
      "end": "2026-12-27T09:23:00-08:00",
      "kind": "dawn",
-     "score": 4.5,
+     "score": 4.7,
      "conf": "medium",
      "limit": "swell",
      "entries": [
-      "Fisherman's Cove",
-      "Shaw's Cove"
+      "Shaw's Cove",
+      "Fisherman's Cove"
      ],
      "gate": false,
      "lining_up": false,
@@ -272,50 +171,50 @@
      "chance": 0.0,
      "coves": [
       {
-       "name": "Fisherman's Cove",
-       "score": 5.6,
+       "name": "Shaw's Cove",
+       "score": 6.0,
        "mapped": true,
-       "ft": 2.5,
+       "ft": 2.3,
        "s": 15.4
       },
       {
-       "name": "Shaw's Cove",
-       "score": 5.7,
+       "name": "Fisherman's Cove",
+       "score": 5.8,
        "mapped": true,
        "ft": 2.4,
        "s": 15.4
       },
       {
        "name": "Divers Cove",
-       "score": 5.7,
+       "score": 6.0,
        "mapped": true,
-       "ft": 2.4,
+       "ft": 2.3,
        "s": 15.4
       },
       {
        "name": "Crescent Bay",
+       "score": 5.6,
+       "mapped": true,
+       "ft": 2.5,
+       "s": 15.4
+      },
+      {
+       "name": "Picnic Beach (Heisler)",
        "score": 5.3,
        "mapped": true,
        "ft": 2.7,
        "s": 11.8
       },
       {
-       "name": "Picnic Beach (Heisler)",
-       "score": 5.0,
-       "mapped": true,
-       "ft": 2.8,
-       "s": 11.8
-      },
-      {
        "name": "Wood's Cove",
-       "score": 4.0,
+       "score": 4.3,
        "mapped": true,
-       "ft": 3.5,
-       "s": 13.3
+       "ft": 3.3,
+       "s": 15.4
       },
       {
        "name": "Cleo Street barge",
-       "score": 4.5,
+       "score": 4.7,
        "mapped": false,
        "ft": null,
        "s": null
@@ -335,12 +234,12 @@
       "dir": 281
      },
      "swell_near": {
-      "ft": 3.1,
-      "s": 13.3,
-      "dir": 232
+      "ft": 2.9,
+      "s": 15.4,
+      "dir": 228
      },
      "swell_src": "cdip",
-     "wind_kn": 2.0,
+     "wind_kn": 2.1,
      "cloud": 0,
      "cloud_nbm": 3,
      "dry_h": 72,
@@ -354,7 +253,7 @@
      "start": "2026-12-27T14:50:00-08:00",
      "end": "2026-12-27T16:50:00-08:00",
      "kind": "dusk",
-     "score": 2.2,
+     "score": 2.3,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -376,40 +275,40 @@
        "name": "Shaw's Cove",
        "score": 3.6,
        "mapped": true,
-       "ft": 2.8,
+       "ft": 2.7,
        "s": 15.4
       },
       {
        "name": "Divers Cove",
-       "score": 3.6,
+       "score": 3.7,
        "mapped": true,
-       "ft": 2.8,
+       "ft": 2.7,
        "s": 14.3
       },
       {
        "name": "Fisherman's Cove",
        "score": 3.5,
        "mapped": true,
-       "ft": 2.9,
+       "ft": 2.8,
        "s": 15.4
       },
       {
        "name": "Crescent Bay",
-       "score": 3.3,
+       "score": 3.2,
        "mapped": true,
-       "ft": 3.1,
-       "s": 15.4
+       "ft": 2.9,
+       "s": 14.3
       },
       {
        "name": "Picnic Beach (Heisler)",
-       "score": 3.0,
+       "score": 2.9,
        "mapped": true,
-       "ft": 3.3,
+       "ft": 3.1,
        "s": 16.7
       },
       {
        "name": "Cleo Street barge",
-       "score": 2.2,
+       "score": 2.3,
        "mapped": false,
        "ft": null,
        "s": null
@@ -418,7 +317,7 @@
        "name": "Wood's Cove",
        "score": 1.5,
        "mapped": true,
-       "ft": 4.2,
+       "ft": 4.0,
        "s": 14.3
       }
      ],
@@ -436,12 +335,12 @@
       "dir": 279
      },
      "swell_near": {
-      "ft": 3.8,
+      "ft": 3.6,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
-     "wind_kn": 10.1,
+     "wind_kn": 10.9,
      "cloud": 0,
      "cloud_nbm": 3,
      "dry_h": 72,
@@ -455,7 +354,7 @@
      "start": "2026-12-28T06:24:00-08:00",
      "end": "2026-12-28T09:24:00-08:00",
      "kind": "dawn",
-     "score": 2.3,
+     "score": 2.5,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -464,7 +363,7 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 3.2 ft at Shaw's Cove (CDIP)",
+     "veto": "nearshore 3.1 ft at Shaw's Cove (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
@@ -475,49 +374,49 @@
      "coves": [
       {
        "name": "Shaw's Cove",
-       "score": 4.0,
+       "score": 4.3,
        "mapped": true,
-       "ft": 3.2,
-       "s": 14.3
+       "ft": 3.1,
+       "s": 13.3
       },
       {
        "name": "Fisherman's Cove",
-       "score": 3.9,
+       "score": 4.1,
        "mapped": true,
-       "ft": 3.3,
+       "ft": 3.1,
        "s": 14.3
       },
       {
        "name": "Divers Cove",
-       "score": 4.1,
+       "score": 4.3,
        "mapped": true,
-       "ft": 3.2,
+       "ft": 3.0,
        "s": 14.3
       },
       {
        "name": "Crescent Bay",
-       "score": 3.6,
+       "score": 3.8,
        "mapped": true,
-       "ft": 3.5,
+       "ft": 3.4,
        "s": 13.3
       },
       {
        "name": "Picnic Beach (Heisler)",
-       "score": 3.2,
+       "score": 3.5,
        "mapped": true,
-       "ft": 3.8,
+       "ft": 3.6,
        "s": 13.3
       },
       {
        "name": "Wood's Cove",
-       "score": 1.6,
+       "score": 1.9,
        "mapped": true,
-       "ft": 5.0,
+       "ft": 4.8,
        "s": 13.3
       },
       {
        "name": "Cleo Street barge",
-       "score": 2.3,
+       "score": 2.5,
        "mapped": false,
        "ft": null,
        "s": null
@@ -537,14 +436,14 @@
       "dir": 277
      },
      "swell_near": {
-      "ft": 4.4,
+      "ft": 4.2,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 2.0,
      "cloud": 6,
-     "cloud_nbm": 45,
+     "cloud_nbm": 65,
      "dry_h": 72,
      "tide": {
       "ft": 2.2,
@@ -556,7 +455,7 @@
      "start": "2026-12-28T14:51:00-08:00",
      "end": "2026-12-28T16:51:00-08:00",
      "kind": "dusk",
-     "score": 2.3,
+     "score": 2.6,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -565,10 +464,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 43% of runs",
+     "veto": "models split: glassy in 31% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.43,
+      "p_glass": 0.31,
       "p_dry": 1.0,
       "n": 51
      },
@@ -576,51 +475,51 @@
      "coves": [
       {
        "name": "Shaw's Cove",
-       "score": 3.8,
+       "score": 4.1,
        "mapped": true,
-       "ft": 2.4,
+       "ft": 2.3,
        "s": 13.3
       },
       {
        "name": "Divers Cove",
-       "score": 3.8,
+       "score": 4.1,
+       "mapped": true,
+       "ft": 2.3,
+       "s": 13.3
+      },
+      {
+       "name": "Fisherman's Cove",
+       "score": 3.9,
        "mapped": true,
        "ft": 2.4,
        "s": 13.3
       },
       {
-       "name": "Fisherman's Cove",
-       "score": 3.6,
+       "name": "Crescent Bay",
+       "score": 3.4,
        "mapped": true,
-       "ft": 2.5,
+       "ft": 2.6,
        "s": 13.3
       },
       {
-       "name": "Crescent Bay",
-       "score": 3.3,
+       "name": "Picnic Beach (Heisler)",
+       "score": 3.2,
        "mapped": true,
        "ft": 2.7,
        "s": 12.5
       },
       {
-       "name": "Picnic Beach (Heisler)",
-       "score": 3.0,
-       "mapped": true,
-       "ft": 2.9,
-       "s": 12.5
-      },
-      {
        "name": "Cleo Street barge",
-       "score": 2.3,
+       "score": 2.6,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Wood's Cove",
-       "score": 1.7,
+       "score": 2.1,
        "mapped": true,
-       "ft": 3.6,
+       "ft": 3.4,
        "s": 12.5
       }
      ],
@@ -638,14 +537,14 @@
       "dir": 277
      },
      "swell_near": {
-      "ft": 3.3,
+      "ft": 3.1,
       "s": 13.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 7.5,
      "cloud": 83,
-     "cloud_nbm": 41,
+     "cloud_nbm": 39,
      "dry_h": 72,
      "tide": {
       "ft": 3.1,
@@ -670,51 +569,51 @@
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.39,
+      "p_dry": 0.27,
       "n": 51
      },
      "chance": 0.0,
      "coves": [
       {
        "name": "Shaw's Cove",
-       "score": 2.3,
+       "score": 2.0,
        "mapped": true,
        "ft": 4.4,
        "s": 14.3
       },
       {
        "name": "Fisherman's Cove",
-       "score": 2.1,
-       "mapped": true,
-       "ft": 4.6,
-       "s": 14.3
-      },
-      {
-       "name": "Divers Cove",
-       "score": 2.2,
+       "score": 1.8,
        "mapped": true,
        "ft": 4.5,
        "s": 14.3
       },
       {
-       "name": "Crescent Bay",
-       "score": 1.7,
+       "name": "Divers Cove",
+       "score": 1.9,
        "mapped": true,
-       "ft": 4.9,
+       "ft": 4.4,
+       "s": 14.3
+      },
+      {
+       "name": "Crescent Bay",
+       "score": 1.4,
+       "mapped": true,
+       "ft": 4.8,
        "s": 14.3
       },
       {
        "name": "Picnic Beach (Heisler)",
-       "score": 1.5,
+       "score": 1.1,
        "mapped": true,
-       "ft": 5.1,
-       "s": 14.3
+       "ft": 5.0,
+       "s": 12.5
       },
       {
        "name": "Wood's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.4,
+       "ft": 6.2,
        "s": 14.3
       },
       {
@@ -739,7 +638,7 @@
       "dir": 278
      },
      "swell_near": {
-      "ft": 5.9,
+      "ft": 5.7,
       "s": 14.3,
       "dir": 232
      },
@@ -767,11 +666,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 5.0 ft at Shaw's Cove (CDIP)",
+     "veto": "nearshore 4.8 ft at Shaw's Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.73,
-      "p_dry": 0.33,
+      "p_glass": 0.76,
+      "p_dry": 0.22,
       "n": 51
      },
      "chance": 0.0,
@@ -780,43 +679,43 @@
        "name": "Shaw's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.0,
+       "ft": 4.8,
        "s": 14.3
       },
       {
        "name": "Fisherman's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.1,
+       "ft": 5.0,
        "s": 14.3
       },
       {
        "name": "Divers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.0,
+       "ft": 4.8,
        "s": 14.3
       },
       {
        "name": "Crescent Bay",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.4,
+       "ft": 5.3,
        "s": 14.3
       },
       {
        "name": "Wood's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.1,
+       "ft": 6.9,
        "s": 14.3
       },
       {
        "name": "Picnic Beach (Heisler)",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.6,
-       "s": 14.3
+       "ft": 5.4,
+       "s": 15.4
       },
       {
        "name": "Cleo Street barge",
@@ -840,14 +739,14 @@
       "dir": 276
      },
      "swell_near": {
-      "ft": 6.7,
+      "ft": 6.6,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 6.2,
      "cloud": 100,
-     "cloud_nbm": 74,
+     "cloud_nbm": 75,
      "dry_h": 72,
      "tide": {
       "ft": 3.6,
@@ -868,56 +767,56 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 3.6 ft at Shaw's Cove (CDIP)",
+     "veto": "nearshore 3.4 ft at Shaw's Cove (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 0.59,
-      "p_dry": 0.55,
+      "p_dry": 0.71,
       "n": 51
      },
      "chance": 0.0,
      "coves": [
       {
        "name": "Shaw's Cove",
+       "score": 2.1,
+       "mapped": true,
+       "ft": 3.4,
+       "s": 14.3
+      },
+      {
+       "name": "Fisherman's Cove",
        "score": 1.9,
        "mapped": true,
        "ft": 3.6,
        "s": 14.3
       },
       {
-       "name": "Fisherman's Cove",
-       "score": 1.6,
-       "mapped": true,
-       "ft": 3.7,
-       "s": 14.3
-      },
-      {
        "name": "Divers Cove",
-       "score": 1.8,
+       "score": 2.0,
        "mapped": true,
-       "ft": 3.6,
+       "ft": 3.5,
        "s": 14.3
       },
       {
        "name": "Crescent Bay",
-       "score": 1.3,
+       "score": 1.5,
        "mapped": true,
-       "ft": 3.9,
+       "ft": 3.7,
+       "s": 13.3
+      },
+      {
+       "name": "Picnic Beach (Heisler)",
+       "score": 1.2,
+       "mapped": true,
+       "ft": 4.0,
        "s": 13.3
       },
       {
        "name": "Wood's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.4,
+       "ft": 5.1,
        "s": 14.3
-      },
-      {
-       "name": "Picnic Beach (Heisler)",
-       "score": 1.0,
-       "mapped": true,
-       "ft": 4.2,
-       "s": 13.3
       },
       {
        "name": "Cleo Street barge",
@@ -941,14 +840,14 @@
       "dir": 277
      },
      "swell_near": {
-      "ft": 5.1,
+      "ft": 4.8,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 6.8,
      "cloud": 100,
-     "cloud_nbm": 92,
+     "cloud_nbm": 91,
      "dry_h": 72,
      "tide": {
       "ft": 2.9,
@@ -973,7 +872,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.02,
-      "p_dry": 0.45,
+      "p_dry": 0.61,
       "n": 51
      },
      "chance": 0.0,
@@ -982,43 +881,43 @@
        "name": "Shaw's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.6,
+       "ft": 4.1,
        "s": 13.3
       },
       {
        "name": "Fisherman's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.7,
+       "ft": 4.2,
        "s": 13.3
       },
       {
        "name": "Divers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.6,
+       "ft": 4.1,
        "s": 13.3
       },
       {
        "name": "Crescent Bay",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.8,
-       "s": 13.3
+       "ft": 4.3,
+       "s": 12.5
       },
       {
        "name": "Wood's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.5,
+       "ft": 5.1,
        "s": 13.3
       },
       {
        "name": "Picnic Beach (Heisler)",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.9,
-       "s": 13.3
+       "ft": 4.5,
+       "s": 12.5
       },
       {
        "name": "Cleo Street barge",
@@ -1042,14 +941,14 @@
       "dir": 276
      },
      "swell_near": {
-      "ft": 4.3,
+      "ft": 4.8,
       "s": 13.3,
       "dir": 233
      },
      "swell_src": "cdip",
      "wind_kn": 9.8,
      "cloud": 100,
-     "cloud_nbm": 87,
+     "cloud_nbm": 88,
      "dry_h": 72,
      "tide": {
       "ft": 3.4,
@@ -1074,52 +973,52 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.0,
-      "p_dry": 0.12,
+      "p_dry": 0.37,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [
       {
        "name": "Shaw's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.0,
-       "s": 5.6
+       "ft": 8.9,
+       "s": 6.2
       },
       {
        "name": "Fisherman's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.2,
-       "s": 5.6
+       "ft": 9.1,
+       "s": 6.2
       },
       {
        "name": "Divers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.1,
-       "s": 5.6
+       "ft": 8.9,
+       "s": 6.2
       },
       {
        "name": "Crescent Bay",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.1,
-       "s": 13.3
+       "ft": 8.9,
+       "s": 6.2
       },
       {
        "name": "Wood's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 9.5,
-       "s": 13.3
+       "ft": 9.8,
+       "s": 6.2
       },
       {
        "name": "Picnic Beach (Heisler)",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.4,
-       "s": 13.3
+       "ft": 9.2,
+       "s": 6.2
       },
       {
        "name": "Cleo Street barge",
@@ -1143,9 +1042,9 @@
       "dir": 277
      },
      "swell_near": {
-      "ft": 9.2,
-      "s": 14.3,
-      "dir": 232
+      "ft": 9.6,
+      "s": 6.2,
+      "dir": 213
      },
      "swell_src": "cdip",
      "wind_kn": 19.2,
@@ -1174,8 +1073,8 @@
      "veto": "nearshore 6.0 ft at Shaw's Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.94,
-      "p_dry": 0.04,
+      "p_glass": 0.92,
+      "p_dry": 0.22,
       "n": 51
      },
      "chance": 0.004,
@@ -1199,27 +1098,27 @@
        "score": 1.0,
        "mapped": true,
        "ft": 6.0,
-       "s": 14.3
+       "s": 13.3
       },
       {
        "name": "Crescent Bay",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.4,
+       "ft": 6.2,
        "s": 13.3
       },
       {
        "name": "Wood's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.2,
+       "ft": 7.6,
        "s": 13.3
       },
       {
        "name": "Picnic Beach (Heisler)",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.6,
+       "ft": 6.5,
        "s": 13.3
       },
       {
@@ -1244,14 +1143,14 @@
       "dir": 278
      },
      "swell_near": {
-      "ft": 7.8,
-      "s": 14.3,
-      "dir": 232
+      "ft": 7.3,
+      "s": 13.3,
+      "dir": 233
      },
      "swell_src": "cdip",
      "wind_kn": 3.0,
      "cloud": 100,
-     "cloud_nbm": 79,
+     "cloud_nbm": 80,
      "dry_h": 1,
      "tide": {
       "ft": 2.7,
@@ -1285,21 +1184,21 @@
        "name": "Shaw's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.0,
+       "ft": 6.2,
        "s": 15.4
       },
       {
        "name": "Fisherman's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.2,
-       "s": 15.4
+       "ft": 6.3,
+       "s": 14.3
       },
       {
        "name": "Divers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.0,
+       "ft": 6.1,
        "s": 15.4
       },
       {
@@ -1313,14 +1212,14 @@
        "name": "Wood's Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.7,
+       "ft": 8.1,
        "s": 15.4
       },
       {
        "name": "Picnic Beach (Heisler)",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.8,
+       "ft": 6.7,
        "s": 15.4
       },
       {
@@ -1345,14 +1244,14 @@
       "dir": 220
      },
      "swell_near": {
-      "ft": 8.2,
+      "ft": 7.8,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 10.2,
      "cloud": 100,
-     "cloud_nbm": 84,
+     "cloud_nbm": 86,
      "dry_h": 0,
      "tide": {
       "ft": 4.4,
@@ -1399,11 +1298,58 @@
      "swell_src": "model",
      "wind_kn": 8.3,
      "cloud": 94,
-     "cloud_nbm": 76,
+     "cloud_nbm": 78,
      "dry_h": 1,
      "tide": {
       "ft": 1.7,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:25:00-08:00",
+     "end": "2027-01-02T09:25:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "Fisherman's Cove",
+      "Shaw's Cove"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": "models split: glassy in 8% of runs",
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.08,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": false,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 5.0,
+      "s": 8.7,
+      "dir": 254
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 9.4,
+     "cloud": 100,
+     "cloud_nbm": 40,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.1,
+      "trend": "falling"
      }
     }
    ],
@@ -1581,14 +1527,14 @@
    ],
    "buoy_now": {
     "ft": 3.3,
-    "s": 12.0,
-    "dir": 263,
-    "age_h": 0.7
+    "s": 10.0,
+    "dir": 270,
+    "age_h": 0.5
    },
    "lat": 33.542,
    "lon": -117.785,
    "water": {
-    "f": 68.3,
+    "f": 68.5,
     "station": "Newport Pier",
     "km": 15.2,
     "age_h": 0.0,
@@ -1597,10 +1543,10 @@
    "shore": {
     "station": "Newport Pier",
     "km": 15.2,
-    "ntu": 0.25,
-    "chl": 0.9,
+    "ntu": 0.27,
+    "chl": 0.83,
     "age_h": 0.0,
-    "ntu_med_24h": 0.251
+    "ntu_med_24h": 0.256
    },
    "wind_now": null,
    "wind_vs_model": null,
@@ -1621,7 +1567,7 @@
     "n": 645,
     "drives": true,
     "read": true,
-    "anchor": 2.999
+    "anchor": 2.746
    },
    "clearing": null,
    "anchor": 0.79,
@@ -1661,8 +1607,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -1707,83 +1653,17 @@
     "number": "833-858-2355",
     "text": "Text DANA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - DANA POINT, the week ahead as of Sat 5am.\nBest: Sat dusk, 4.5 of 10 - rough, held back by swell.\nSat 4.5 / Sun 4.3 / Mon 2.6 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - DANA POINT, the week ahead as of Sat 8am.\nBest: Sat dusk, 4.8 of 10 - rough, held back by swell.\nSat 4.8 / Sun 4.8 / Mon 3.1 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": null,
    "sst_f": 69,
    "windows": [
-    {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:23:00-08:00",
-     "end": "2026-12-26T09:23:00-08:00",
-     "kind": "dawn",
-     "score": 4.4,
-     "conf": "medium",
-     "limit": "swell",
-     "entries": [
-      "Dana Point Harbor breakwall (outside)",
-      "Salt Creek"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": "nearshore 4.3 ft at Dana Point Harbor breakwall (outside) (CDIP)",
-     "aligned": false,
-     "odds": {
-      "p_glass": 1.0,
-      "p_dry": 1.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "Dana Point Harbor breakwall (outside)",
-       "score": 4.4,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      },
-      {
-       "name": "Salt Creek",
-       "score": 4.4,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      }
-     ],
-     "hazard": null,
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": true,
-      "sun": true,
-      "warm": true
-     },
-     "swell": {
-      "ft": 2.4,
-      "s": 11.0,
-      "dir": 282
-     },
-     "swell_near": {
-      "ft": 4.3,
-      "s": 16.7,
-      "dir": 215
-     },
-     "swell_src": "cdip",
-     "wind_kn": 2.2,
-     "cloud": 0,
-     "cloud_nbm": 3,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.7,
-      "trend": "rising"
-     }
-    },
     {
      "label": "Sat dusk",
      "start": "2026-12-26T14:49:00-08:00",
      "end": "2026-12-26T16:49:00-08:00",
      "kind": "dusk",
-     "score": 4.5,
+     "score": 4.8,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -1792,10 +1672,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 3.8 ft at Dana Point Harbor breakwall (outside) (CDIP)",
+     "veto": "nearshore 3.5 ft at Dana Point Harbor breakwall (outside) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
+      "p_glass": 0.94,
       "p_dry": 1.0,
       "n": 51
      },
@@ -1803,14 +1683,14 @@
      "coves": [
       {
        "name": "Dana Point Harbor breakwall (outside)",
-       "score": 4.5,
+       "score": 4.8,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Salt Creek",
-       "score": 4.5,
+       "score": 4.8,
        "mapped": false,
        "ft": null,
        "s": null
@@ -1830,14 +1710,14 @@
       "dir": 281
      },
      "swell_near": {
-      "ft": 3.8,
+      "ft": 3.5,
       "s": 15.4,
       "dir": 216
      },
      "swell_src": "cdip",
-     "wind_kn": 5.5,
-     "cloud": 0,
-     "cloud_nbm": 4,
+     "wind_kn": 5.9,
+     "cloud": 1,
+     "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
       "ft": 0.9,
@@ -1849,7 +1729,7 @@
      "start": "2026-12-27T06:23:00-08:00",
      "end": "2026-12-27T09:23:00-08:00",
      "kind": "dawn",
-     "score": 4.3,
+     "score": 4.8,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -1858,7 +1738,7 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 4.7 ft at Dana Point Harbor breakwall (outside) (CDIP)",
+     "veto": "nearshore 4.3 ft at Dana Point Harbor breakwall (outside) (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
@@ -1869,14 +1749,14 @@
      "coves": [
       {
        "name": "Dana Point Harbor breakwall (outside)",
-       "score": 4.3,
+       "score": 4.8,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Salt Creek",
-       "score": 4.3,
+       "score": 4.8,
        "mapped": false,
        "ft": null,
        "s": null
@@ -1896,14 +1776,14 @@
       "dir": 284
      },
      "swell_near": {
-      "ft": 4.7,
+      "ft": 4.3,
       "s": 16.7,
       "dir": 215
      },
      "swell_src": "cdip",
-     "wind_kn": 2.4,
+     "wind_kn": 2.3,
      "cloud": 0,
-     "cloud_nbm": 3,
+     "cloud_nbm": 2,
      "dry_h": 72,
      "tide": {
       "ft": 2.7,
@@ -1915,7 +1795,7 @@
      "start": "2026-12-27T14:50:00-08:00",
      "end": "2026-12-27T16:50:00-08:00",
      "kind": "dusk",
-     "score": 1.5,
+     "score": 2.2,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -1935,14 +1815,14 @@
      "coves": [
       {
        "name": "Dana Point Harbor breakwall (outside)",
-       "score": 1.5,
+       "score": 2.2,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Salt Creek",
-       "score": 1.5,
+       "score": 2.2,
        "mapped": false,
        "ft": null,
        "s": null
@@ -1962,12 +1842,12 @@
       "dir": 280
      },
      "swell_near": {
-      "ft": 5.8,
+      "ft": 5.4,
       "s": 16.7,
       "dir": 215
      },
      "swell_src": "cdip",
-     "wind_kn": 9.3,
+     "wind_kn": 10.3,
      "cloud": 0,
      "cloud_nbm": 3,
      "dry_h": 72,
@@ -1981,7 +1861,7 @@
      "start": "2026-12-28T06:23:00-08:00",
      "end": "2026-12-28T09:23:00-08:00",
      "kind": "dawn",
-     "score": 1.2,
+     "score": 2.0,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -1990,10 +1870,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 6.6 ft at Dana Point Harbor breakwall (outside) (CDIP)",
+     "veto": "nearshore 6.1 ft at Dana Point Harbor breakwall (outside) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
+      "p_glass": 1.0,
       "p_dry": 1.0,
       "n": 51
      },
@@ -2001,14 +1881,14 @@
      "coves": [
       {
        "name": "Dana Point Harbor breakwall (outside)",
-       "score": 1.2,
+       "score": 2.0,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Salt Creek",
-       "score": 1.2,
+       "score": 2.0,
        "mapped": false,
        "ft": null,
        "s": null
@@ -2028,14 +1908,14 @@
       "dir": 278
      },
      "swell_near": {
-      "ft": 6.6,
+      "ft": 6.1,
       "s": 16.7,
       "dir": 216
      },
      "swell_src": "cdip",
      "wind_kn": 1.8,
      "cloud": 6,
-     "cloud_nbm": 44,
+     "cloud_nbm": 64,
      "dry_h": 72,
      "tide": {
       "ft": 2.2,
@@ -2047,7 +1927,7 @@
      "start": "2026-12-28T14:51:00-08:00",
      "end": "2026-12-28T16:51:00-08:00",
      "kind": "dusk",
-     "score": 2.6,
+     "score": 3.1,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -2056,10 +1936,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 4.5 ft at Dana Point Harbor breakwall (outside) (CDIP)",
+     "veto": "nearshore 4.2 ft at Dana Point Harbor breakwall (outside) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.65,
+      "p_glass": 0.67,
       "p_dry": 1.0,
       "n": 51
      },
@@ -2067,14 +1947,14 @@
      "coves": [
       {
        "name": "Dana Point Harbor breakwall (outside)",
-       "score": 2.6,
+       "score": 3.1,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Salt Creek",
-       "score": 2.6,
+       "score": 3.1,
        "mapped": false,
        "ft": null,
        "s": null
@@ -2094,14 +1974,14 @@
       "dir": 279
      },
      "swell_near": {
-      "ft": 4.5,
+      "ft": 4.2,
       "s": 12.5,
       "dir": 222
      },
      "swell_src": "cdip",
      "wind_kn": 6.2,
      "cloud": 68,
-     "cloud_nbm": 40,
+     "cloud_nbm": 37,
      "dry_h": 72,
      "tide": {
       "ft": 3.1,
@@ -2122,11 +2002,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 7.3 ft at Dana Point Harbor breakwall (outside) (CDIP)",
+     "veto": "nearshore 6.8 ft at Dana Point Harbor breakwall (outside) (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.51,
+      "p_dry": 0.31,
       "n": 51
      },
      "chance": 0.0,
@@ -2160,14 +2040,14 @@
       "dir": 280
      },
      "swell_near": {
-      "ft": 7.3,
-      "s": 14.3,
-      "dir": 217
+      "ft": 6.8,
+      "s": 16.7,
+      "dir": 215
      },
      "swell_src": "cdip",
      "wind_kn": 1.8,
      "cloud": 82,
-     "cloud_nbm": 57,
+     "cloud_nbm": 56,
      "dry_h": 1,
      "tide": {
       "ft": 2.3,
@@ -2188,11 +2068,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 39% of runs",
+     "veto": "models split: glassy in 43% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.39,
-      "p_dry": 0.37,
+      "p_glass": 0.43,
+      "p_dry": 0.27,
       "n": 51
      },
      "chance": 0.0,
@@ -2226,7 +2106,7 @@
       "dir": 279
      },
      "swell_near": {
-      "ft": 7.8,
+      "ft": 7.3,
       "s": 16.7,
       "dir": 215
      },
@@ -2254,11 +2134,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 47% of runs",
+     "veto": "nearshore 5.9 ft at Dana Point Harbor breakwall (outside) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.47,
-      "p_dry": 0.57,
+      "p_glass": 0.55,
+      "p_dry": 0.82,
       "n": 51
      },
      "chance": 0.0,
@@ -2292,14 +2172,14 @@
       "dir": 276
      },
      "swell_near": {
-      "ft": 6.5,
+      "ft": 5.9,
       "s": 14.3,
       "dir": 218
      },
      "swell_src": "cdip",
      "wind_kn": 7.1,
      "cloud": 100,
-     "cloud_nbm": 89,
+     "cloud_nbm": 88,
      "dry_h": 8,
      "tide": {
       "ft": 2.9,
@@ -2320,11 +2200,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 8% of runs",
+     "veto": "models split: glassy in 2% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.08,
-      "p_dry": 0.35,
+      "p_glass": 0.02,
+      "p_dry": 0.57,
       "n": 51
      },
      "chance": 0.0,
@@ -2358,9 +2238,9 @@
       "dir": 279
      },
      "swell_near": {
-      "ft": 5.4,
-      "s": 16.7,
-      "dir": 215
+      "ft": 5.9,
+      "s": 13.3,
+      "dir": 220
      },
      "swell_src": "cdip",
      "wind_kn": 10.0,
@@ -2390,10 +2270,10 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.0,
-      "p_dry": 0.14,
+      "p_dry": 0.33,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [
       {
        "name": "Dana Point Harbor breakwall (outside)",
@@ -2424,14 +2304,14 @@
       "dir": 279
      },
      "swell_near": {
-      "ft": 10.5,
-      "s": 15.4,
-      "dir": 216
+      "ft": 10.0,
+      "s": 6.2,
+      "dir": 204
      },
      "swell_src": "cdip",
      "wind_kn": 17.5,
      "cloud": 99,
-     "cloud_nbm": 86,
+     "cloud_nbm": 87,
      "dry_h": 0,
      "tide": {
       "ft": 3.7,
@@ -2452,11 +2332,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 9.1 ft at Dana Point Harbor breakwall (outside) (CDIP)",
+     "veto": "nearshore 8.2 ft at Dana Point Harbor breakwall (outside) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.9,
-      "p_dry": 0.04,
+      "p_glass": 0.92,
+      "p_dry": 0.18,
       "n": 51
      },
      "chance": 0.004,
@@ -2490,14 +2370,14 @@
       "dir": 270
      },
      "swell_near": {
-      "ft": 9.1,
+      "ft": 8.2,
       "s": 15.4,
       "dir": 216
      },
      "swell_src": "cdip",
      "wind_kn": 3.3,
      "cloud": 99,
-     "cloud_nbm": 79,
+     "cloud_nbm": 81,
      "dry_h": 0,
      "tide": {
       "ft": 2.7,
@@ -2556,14 +2436,14 @@
       "dir": 203
      },
      "swell_near": {
-      "ft": 11.2,
+      "ft": 9.8,
       "s": 16.7,
       "dir": 215
      },
      "swell_src": "cdip",
      "wind_kn": 9.5,
      "cloud": 100,
-     "cloud_nbm": 82,
+     "cloud_nbm": 84,
      "dry_h": 0,
      "tide": {
       "ft": 4.5,
@@ -2610,11 +2490,58 @@
      "swell_src": "model",
      "wind_kn": 8.0,
      "cloud": 97,
-     "cloud_nbm": 76,
+     "cloud_nbm": 77,
      "dry_h": 1,
      "tide": {
       "ft": 1.7,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:25:00-08:00",
+     "end": "2027-01-02T09:25:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "Dana Point Harbor breakwall (outside)",
+      "Salt Creek"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": "models split: glassy in 16% of runs",
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.16,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": false,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 6.2,
+      "s": 7.4,
+      "dir": 241
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 10.6,
+     "cloud": 97,
+     "cloud_nbm": 42,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.1,
+      "trend": "falling"
      }
     }
    ],
@@ -2792,14 +2719,14 @@
    ],
    "buoy_now": {
     "ft": 3.3,
-    "s": 12.0,
-    "dir": 263,
-    "age_h": 0.8
+    "s": 10.0,
+    "dir": 270,
+    "age_h": 0.6
    },
    "lat": 33.46,
    "lon": -117.714,
    "water": {
-    "f": 68.3,
+    "f": 68.5,
     "station": "Newport Pier",
     "km": 25.8,
     "age_h": 0.0,
@@ -2808,10 +2735,10 @@
    "shore": {
     "station": "Newport Pier",
     "km": 25.8,
-    "ntu": 0.25,
-    "chl": 0.9,
+    "ntu": 0.27,
+    "chl": 0.83,
     "age_h": 0.0,
-    "ntu_med_24h": 0.251
+    "ntu_med_24h": 0.256
    },
    "wind_now": null,
    "wind_vs_model": null,
@@ -2832,7 +2759,7 @@
     "n": 652,
     "drives": true,
     "read": true,
-    "anchor": 3.359
+    "anchor": 2.94
    },
    "clearing": null,
    "anchor": 0.851,
@@ -2872,8 +2799,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -2918,17 +2845,17 @@
     "number": "833-858-2355",
     "text": "Text JOLLA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - LA JOLLA, the week ahead as of Sat 5am.\nBest: Sat dawn, 4.1 of 10 - rough, held back by swell.\nSat 4.1 / Sun 2.6 / Mon 1.0 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - LA JOLLA, the week ahead as of Sat 8am.\nBest: Sat dusk, 3.8 of 10 - rough, held back by swell.\nSat 3.8 / Sun 2.8 / Mon 1.0 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-12-15",
    "sst_f": 69,
    "windows": [
     {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:19:00-08:00",
-     "end": "2026-12-26T09:19:00-08:00",
-     "kind": "dawn",
-     "score": 4.1,
+     "label": "Sat dusk",
+     "start": "2026-12-26T14:49:00-08:00",
+     "end": "2026-12-26T16:49:00-08:00",
+     "kind": "dusk",
+     "score": 3.8,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -2937,10 +2864,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 5.4 ft at La Jolla Cove (CDIP)",
+     "veto": "nearshore 5.2 ft at La Jolla Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 1.0,
+      "p_glass": 0.84,
       "p_dry": 1.0,
       "n": 51
      },
@@ -2948,14 +2875,14 @@
      "coves": [
       {
        "name": "La Jolla Cove",
-       "score": 4.1,
+       "score": 3.8,
        "mapped": true,
-       "ft": 5.4,
-       "s": 16.7
+       "ft": 5.2,
+       "s": 15.4
       },
       {
        "name": "La Jolla Shores (Canyon)",
-       "score": 4.1,
+       "score": 3.8,
        "mapped": false,
        "ft": null,
        "s": null
@@ -2970,83 +2897,17 @@
       "warm": true
      },
      "swell": {
-      "ft": 1.7,
-      "s": 11.6,
-      "dir": 278
-     },
-     "swell_near": {
-      "ft": 5.4,
-      "s": 16.7,
-      "dir": 327
-     },
-     "swell_src": "cdip",
-     "wind_kn": 3.4,
-     "cloud": 0,
-     "cloud_nbm": 2,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.6,
-      "trend": "rising"
-     }
-    },
-    {
-     "label": "Sat dusk",
-     "start": "2026-12-26T14:49:00-08:00",
-     "end": "2026-12-26T16:49:00-08:00",
-     "kind": "dusk",
-     "score": 3.3,
-     "conf": "medium",
-     "limit": "swell",
-     "entries": [
-      "La Jolla Cove",
-      "La Jolla Shores (Canyon)"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": "models split: glassy in 4% of runs",
-     "aligned": false,
-     "odds": {
-      "p_glass": 0.04,
-      "p_dry": 1.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "La Jolla Cove",
-       "score": 3.3,
-       "mapped": true,
-       "ft": 5.3,
-       "s": 15.4
-      },
-      {
-       "name": "La Jolla Shores (Canyon)",
-       "score": 3.3,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      }
-     ],
-     "hazard": null,
-     "axes": {
-      "flat": false,
-      "glass": false,
-      "dry": true,
-      "sun": true,
-      "warm": true
-     },
-     "swell": {
       "ft": 2.0,
       "s": 10.3,
       "dir": 276
      },
      "swell_near": {
-      "ft": 5.3,
+      "ft": 5.2,
       "s": 15.4,
       "dir": 329
      },
      "swell_src": "cdip",
-     "wind_kn": 8.3,
+     "wind_kn": 6.2,
      "cloud": 0,
      "cloud_nbm": 3,
      "dry_h": 72,
@@ -3060,7 +2921,7 @@
      "start": "2026-12-27T06:20:00-08:00",
      "end": "2026-12-27T09:20:00-08:00",
      "kind": "dawn",
-     "score": 2.6,
+     "score": 2.8,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -3069,7 +2930,7 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 6.7 ft at La Jolla Cove (CDIP)",
+     "veto": "nearshore 6.5 ft at La Jolla Cove (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
@@ -3080,14 +2941,14 @@
      "coves": [
       {
        "name": "La Jolla Cove",
-       "score": 2.6,
+       "score": 2.8,
        "mapped": true,
-       "ft": 6.7,
+       "ft": 6.5,
        "s": 12.5
       },
       {
        "name": "La Jolla Shores (Canyon)",
-       "score": 2.6,
+       "score": 2.8,
        "mapped": false,
        "ft": null,
        "s": null
@@ -3107,13 +2968,13 @@
       "dir": 274
      },
      "swell_near": {
-      "ft": 6.7,
+      "ft": 6.5,
       "s": 12.5,
       "dir": 329
      },
      "swell_src": "cdip",
-     "wind_kn": 3.9,
-     "cloud": 2,
+     "wind_kn": 3.1,
+     "cloud": 0,
      "cloud_nbm": 2,
      "dry_h": 72,
      "tide": {
@@ -3148,8 +3009,8 @@
        "name": "La Jolla Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.6,
-       "s": 13.3
+       "ft": 7.5,
+       "s": 11.8
       },
       {
        "name": "La Jolla Shores (Canyon)",
@@ -3173,13 +3034,13 @@
       "dir": 276
      },
      "swell_near": {
-      "ft": 7.6,
-      "s": 13.3,
-      "dir": 329
+      "ft": 7.5,
+      "s": 11.8,
+      "dir": 328
      },
      "swell_src": "cdip",
-     "wind_kn": 10.6,
-     "cloud": 2,
+     "wind_kn": 12.1,
+     "cloud": 1,
      "cloud_nbm": 4,
      "dry_h": 72,
      "tide": {
@@ -3244,9 +3105,9 @@
       "dir": 330
      },
      "swell_src": "cdip",
-     "wind_kn": 2.5,
+     "wind_kn": 2.6,
      "cloud": 2,
-     "cloud_nbm": 43,
+     "cloud_nbm": 59,
      "dry_h": 72,
      "tide": {
       "ft": 2.1,
@@ -3267,10 +3128,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 25% of runs",
+     "veto": "models split: glassy in 22% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.25,
+      "p_glass": 0.22,
       "p_dry": 1.0,
       "n": 51
      },
@@ -3310,9 +3171,9 @@
       "dir": 330
      },
      "swell_src": "cdip",
-     "wind_kn": 8.3,
+     "wind_kn": 8.4,
      "cloud": 84,
-     "cloud_nbm": 40,
+     "cloud_nbm": 39,
      "dry_h": 72,
      "tide": {
       "ft": 3.0,
@@ -3333,11 +3194,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 4% of runs",
+     "veto": "models split: glassy in 0% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.04,
-      "p_dry": 0.37,
+      "p_glass": 0.0,
+      "p_dry": 0.22,
       "n": 51
      },
      "chance": 0.0,
@@ -3346,7 +3207,7 @@
        "name": "La Jolla Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 10.6,
+       "ft": 10.7,
        "s": 13.3
       },
       {
@@ -3371,14 +3232,14 @@
       "dir": 273
      },
      "swell_near": {
-      "ft": 10.6,
+      "ft": 10.7,
       "s": 13.3,
       "dir": 330
      },
      "swell_src": "cdip",
-     "wind_kn": 9.9,
+     "wind_kn": 10.0,
      "cloud": 86,
-     "cloud_nbm": 69,
+     "cloud_nbm": 67,
      "dry_h": 72,
      "tide": {
       "ft": 2.2,
@@ -3399,11 +3260,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 18% of runs",
+     "veto": "models split: glassy in 20% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.18,
-      "p_dry": 0.22,
+      "p_glass": 0.2,
+      "p_dry": 0.18,
       "n": 51
      },
      "chance": 0.0,
@@ -3412,7 +3273,7 @@
        "name": "La Jolla Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 12.4,
+       "ft": 12.6,
        "s": 13.3
       },
       {
@@ -3437,14 +3298,14 @@
       "dir": 274
      },
      "swell_near": {
-      "ft": 12.4,
+      "ft": 12.6,
       "s": 13.3,
       "dir": 330
      },
      "swell_src": "cdip",
-     "wind_kn": 8.2,
+     "wind_kn": 8.3,
      "cloud": 83,
-     "cloud_nbm": 66,
+     "cloud_nbm": 67,
      "dry_h": 72,
      "tide": {
       "ft": 3.4,
@@ -3465,11 +3326,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 9.7 ft at La Jolla Cove (CDIP)",
+     "veto": "nearshore 9.9 ft at La Jolla Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
-      "p_dry": 0.47,
+      "p_glass": 1.0,
+      "p_dry": 0.73,
       "n": 51
      },
      "chance": 0.0,
@@ -3478,8 +3339,8 @@
        "name": "La Jolla Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 9.7,
-       "s": 14.3
+       "ft": 9.9,
+       "s": 12.5
       },
       {
        "name": "La Jolla Shores (Canyon)",
@@ -3503,14 +3364,14 @@
       "dir": 270
      },
      "swell_near": {
-      "ft": 9.7,
-      "s": 14.3,
-      "dir": 329
+      "ft": 9.9,
+      "s": 12.5,
+      "dir": 330
      },
      "swell_src": "cdip",
-     "wind_kn": 4.6,
+     "wind_kn": 4.7,
      "cloud": 100,
-     "cloud_nbm": 84,
+     "cloud_nbm": 83,
      "dry_h": 72,
      "tide": {
       "ft": 2.8,
@@ -3535,7 +3396,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.0,
-      "p_dry": 0.51,
+      "p_dry": 0.76,
       "n": 51
      },
      "chance": 0.0,
@@ -3544,7 +3405,7 @@
        "name": "La Jolla Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.2,
+       "ft": 7.7,
        "s": 12.5
       },
       {
@@ -3569,12 +3430,12 @@
       "dir": 270
      },
      "swell_near": {
-      "ft": 7.2,
+      "ft": 7.7,
       "s": 12.5,
       "dir": 330
      },
      "swell_src": "cdip",
-     "wind_kn": 11.6,
+     "wind_kn": 11.7,
      "cloud": 100,
      "cloud_nbm": 80,
      "dry_h": 72,
@@ -3601,7 +3462,73 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.0,
-      "p_dry": 0.24,
+      "p_dry": 0.49,
+      "n": 51
+     },
+     "chance": 0.0,
+     "coves": [
+      {
+       "name": "La Jolla Cove",
+       "score": 1.0,
+       "mapped": true,
+       "ft": 9.7,
+       "s": 12.5
+      },
+      {
+       "name": "La Jolla Shores (Canyon)",
+       "score": 1.0,
+       "mapped": false,
+       "ft": null,
+       "s": null
+      }
+     ],
+     "hazard": "High Surf Advisory",
+     "axes": {
+      "flat": false,
+      "glass": false,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 3.2,
+      "s": 9.1,
+      "dir": 265
+     },
+     "swell_near": {
+      "ft": 9.7,
+      "s": 12.5,
+      "dir": 330
+     },
+     "swell_src": "cdip",
+     "wind_kn": 14.2,
+     "cloud": 100,
+     "cloud_nbm": 86,
+     "dry_h": 0,
+     "tide": {
+      "ft": 3.6,
+      "trend": "falling"
+     }
+    },
+    {
+     "label": "Thu dusk",
+     "start": "2026-12-31T14:52:00-08:00",
+     "end": "2026-12-31T16:52:00-08:00",
+     "kind": "dusk",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "La Jolla Cove",
+      "La Jolla Shores (Canyon)"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": "models split: glassy in 4% of runs",
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.04,
+      "p_dry": 0.39,
       "n": 51
      },
      "chance": 0.004,
@@ -3630,9 +3557,9 @@
       "warm": true
      },
      "swell": {
-      "ft": 3.2,
-      "s": 9.1,
-      "dir": 265
+      "ft": 2.6,
+      "s": 12.1,
+      "dir": 276
      },
      "swell_near": {
       "ft": 10.6,
@@ -3640,73 +3567,7 @@
       "dir": 330
      },
      "swell_src": "cdip",
-     "wind_kn": 14.1,
-     "cloud": 100,
-     "cloud_nbm": 86,
-     "dry_h": 0,
-     "tide": {
-      "ft": 3.6,
-      "trend": "falling"
-     }
-    },
-    {
-     "label": "Thu dusk",
-     "start": "2026-12-31T14:52:00-08:00",
-     "end": "2026-12-31T16:52:00-08:00",
-     "kind": "dusk",
-     "score": 1.0,
-     "conf": "medium",
-     "limit": "rain",
-     "entries": [
-      "La Jolla Cove",
-      "La Jolla Shores (Canyon)"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": "models split: glassy in 8% of runs",
-     "aligned": false,
-     "odds": {
-      "p_glass": 0.08,
-      "p_dry": 0.1,
-      "n": 51
-     },
-     "chance": 0.004,
-     "coves": [
-      {
-       "name": "La Jolla Cove",
-       "score": 1.0,
-       "mapped": true,
-       "ft": 11.4,
-       "s": 14.3
-      },
-      {
-       "name": "La Jolla Shores (Canyon)",
-       "score": 1.0,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      }
-     ],
-     "hazard": "High Surf Advisory",
-     "axes": {
-      "flat": false,
-      "glass": false,
-      "dry": false,
-      "sun": false,
-      "warm": true
-     },
-     "swell": {
-      "ft": 2.6,
-      "s": 12.1,
-      "dir": 276
-     },
-     "swell_near": {
-      "ft": 11.4,
-      "s": 14.3,
-      "dir": 329
-     },
-     "swell_src": "cdip",
-     "wind_kn": 11.6,
+     "wind_kn": 11.7,
      "cloud": 100,
      "cloud_nbm": 75,
      "dry_h": 0,
@@ -3742,8 +3603,8 @@
        "name": "La Jolla Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 13.0,
-       "s": 15.4
+       "ft": 12.6,
+       "s": 16.7
       },
       {
        "name": "La Jolla Shores (Canyon)",
@@ -3767,14 +3628,14 @@
       "dir": 237
      },
      "swell_near": {
-      "ft": 13.0,
-      "s": 15.4,
-      "dir": 328
+      "ft": 12.6,
+      "s": 16.7,
+      "dir": 327
      },
      "swell_src": "cdip",
-     "wind_kn": 7.7,
+     "wind_kn": 7.8,
      "cloud": 100,
-     "cloud_nbm": 79,
+     "cloud_nbm": 82,
      "dry_h": 0,
      "tide": {
       "ft": 4.3,
@@ -3799,7 +3660,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.33,
-      "p_dry": 0.02,
+      "p_dry": 0.0,
       "n": 51
      },
      "chance": 0.004,
@@ -3819,13 +3680,60 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 8.7,
+     "wind_kn": 8.8,
      "cloud": 100,
-     "cloud_nbm": 76,
+     "cloud_nbm": 77,
      "dry_h": 1,
      "tide": {
       "ft": 1.7,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:21:00-08:00",
+     "end": "2027-01-02T09:21:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "La Jolla Cove",
+      "La Jolla Shores (Canyon)"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": "models split: glassy in 0% of runs",
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.0,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": false,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 7.8,
+      "s": 7.5,
+      "dir": 252
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 22.9,
+     "cloud": 100,
+     "cloud_nbm": 46,
+     "dry_h": 0,
+     "tide": {
+      "ft": 4.9,
+      "trend": "falling"
      }
     }
    ],
@@ -4002,10 +3910,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 2.0,
-    "s": 11.0,
-    "dir": 291,
-    "age_h": 0.3
+    "ft": 2.6,
+    "s": 14.0,
+    "dir": 299,
+    "age_h": 0.6
    },
    "lat": 32.85,
    "lon": -117.272,
@@ -4019,32 +3927,32 @@
    "shore": {
     "station": "Scripps Pier",
     "km": 2.4,
-    "ntu": 0.19,
-    "chl": 0.75,
-    "age_h": 0.1,
-    "ntu_med_24h": 0.221
+    "ntu": 0.18,
+    "chl": 0.63,
+    "age_h": 0.0,
+    "ntu_med_24h": 0.227
    },
    "wind_now": {
-    "kn": 2.72,
+    "kn": 5.05,
     "station": "Scripps Pier (NOAA)",
     "km": 2.3,
     "age_h": 0.0
    },
    "wind_vs_model": {
-    "bias_kn": 1.5,
-    "dawn_bias_kn": 0.9,
+    "bias_kn": 1.3,
+    "dawn_bias_kn": 0.5,
     "n": 73,
     "station": "Scripps Pier (NOAA)",
     "km": 2.3
    },
    "sst_src": "measured",
    "wind_corr": {
-    "days": 27,
+    "days": 28,
     "need": 21,
     "on": true,
-    "kn": 1.0,
-    "median": 1.0,
-    "agree": 0.85,
+    "kn": 1.1,
+    "median": 1.1,
+    "agree": 0.86,
     "helps": 3,
     "weeks": 4
    },
@@ -4068,7 +3976,7 @@
    "clearing": {
     "station": "Scripps Pier",
     "km": 2.4,
-    "ntu": 0.27,
+    "ntu": 0.24,
     "clear": 0.82,
     "state": "clear"
    },
@@ -4109,8 +4017,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -4155,17 +4063,141 @@
     "number": "833-858-2355",
     "text": "Text MONTEREY to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - MONTEREY, the week ahead as of Sat 5am.\nBest: Sat dawn, 4.6 of 10 - rough, held back by stirred-up water. NWS has a beach hazards statement out for Sat - no cove named under a warning.\nSat 4.6 / Sun 1.8 / Mon 3.0 / Tue 2.4 / Wed 1.0 / Thu 1.3 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - MONTEREY, the week ahead as of Sat 8am.\nBest: Mon dawn, 3.0 of 10 - rough, held back by stirred-up water.\nSat 1.0 / Sun 2.1 / Mon 3.0 / Tue 2.4 / Wed 1.0 / Thu 1.3 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-10-16",
    "sst_f": 64,
    "windows": [
     {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:48:00-08:00",
-     "end": "2026-12-26T09:48:00-08:00",
+     "label": "Sat dusk",
+     "start": "2026-12-26T14:58:00-08:00",
+     "end": "2026-12-26T16:58:00-08:00",
+     "kind": "dusk",
+     "score": 1.0,
+     "conf": "high",
+     "limit": "wind",
+     "entries": [
+      "Breakwater (San Carlos)",
+      "McAbee Beach"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": "models split: glassy in 2% of runs",
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.02,
+      "p_dry": 0.02,
+      "n": 51
+     },
+     "chance": null,
+     "coves": [
+      {
+       "name": "Breakwater (San Carlos)",
+       "score": 1.5,
+       "mapped": true,
+       "ft": 0.6,
+       "s": 14.3
+      },
+      {
+       "name": "McAbee Beach",
+       "score": 1.0,
+       "mapped": true,
+       "ft": 2.5,
+       "s": 16.7
+      }
+     ],
+     "hazard": "High Surf Advisory",
+     "axes": {
+      "flat": false,
+      "glass": false,
+      "dry": true,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 4.8,
+      "s": 9.7,
+      "dir": 275
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 13.4,
+     "cloud": 100,
+     "cloud_nbm": 87,
+     "dry_h": 72,
+     "tide": {
+      "ft": 2.4,
+      "trend": "falling"
+     }
+    },
+    {
+     "label": "Sun dawn",
+     "start": "2026-12-27T06:48:00-08:00",
+     "end": "2026-12-27T09:48:00-08:00",
      "kind": "dawn",
-     "score": 4.6,
+     "score": 2.1,
+     "conf": "high",
+     "limit": "swell",
+     "entries": [
+      "Breakwater (San Carlos)",
+      "McAbee Beach"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": null,
+     "aligned": false,
+     "odds": {
+      "p_glass": 1.0,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.0,
+     "coves": [
+      {
+       "name": "Breakwater (San Carlos)",
+       "score": 2.6,
+       "mapped": true,
+       "ft": 0.8,
+       "s": 14.3
+      },
+      {
+       "name": "McAbee Beach",
+       "score": 1.0,
+       "mapped": true,
+       "ft": 2.8,
+       "s": 15.4
+      }
+     ],
+     "hazard": "High Surf Advisory",
+     "axes": {
+      "flat": false,
+      "glass": true,
+      "dry": true,
+      "sun": true,
+      "warm": true
+     },
+     "swell": {
+      "ft": 6.0,
+      "s": 10.7,
+      "dir": 289
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 4.5,
+     "cloud": 7,
+     "cloud_nbm": 3,
+     "dry_h": 72,
+     "tide": {
+      "ft": 2.6,
+      "trend": "rising"
+     }
+    },
+    {
+     "label": "Sun dusk",
+     "start": "2026-12-27T14:59:00-08:00",
+     "end": "2026-12-27T16:59:00-08:00",
+     "kind": "dusk",
+     "score": 1.8,
      "conf": "medium",
      "limit": "stirred up",
      "entries": [
@@ -4177,131 +4209,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 1.0,
-      "p_dry": 0.16,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "Breakwater (San Carlos)",
-       "score": 4.9,
-       "mapped": true,
-       "ft": 0.5,
-       "s": 14.3
-      },
-      {
-       "name": "McAbee Beach",
-       "score": 1.2,
-       "mapped": true,
-       "ft": 2.3,
-       "s": 16.7
-      }
-     ],
-     "hazard": "Beach Hazards Statement",
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": true,
-      "sun": false,
-      "warm": true
-     },
-     "swell": {
-      "ft": 3.5,
-      "s": 11.7,
-      "dir": 286
-     },
-     "swell_near": null,
-     "swell_src": "model",
-     "wind_kn": 4.0,
-     "cloud": 100,
-     "cloud_nbm": 65,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.3,
-      "trend": "rising"
-     }
-    },
-    {
-     "label": "Sat dusk",
-     "start": "2026-12-26T14:58:00-08:00",
-     "end": "2026-12-26T16:58:00-08:00",
-     "kind": "dusk",
-     "score": 1.0,
-     "conf": "medium",
-     "limit": "rain",
-     "entries": [
-      "Breakwater (San Carlos)",
-      "McAbee Beach"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": "models split: glassy in 0% of runs",
-     "aligned": false,
-     "odds": {
-      "p_glass": 0.0,
-      "p_dry": 0.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "Breakwater (San Carlos)",
-       "score": 1.6,
-       "mapped": true,
-       "ft": 0.6,
-       "s": 14.3
-      },
-      {
-       "name": "McAbee Beach",
-       "score": 1.0,
-       "mapped": true,
-       "ft": 2.6,
-       "s": 16.7
-      }
-     ],
-     "hazard": "High Surf Advisory",
-     "axes": {
-      "flat": false,
-      "glass": false,
-      "dry": false,
-      "sun": false,
-      "warm": true
-     },
-     "swell": {
-      "ft": 4.8,
-      "s": 9.7,
-      "dir": 275
-     },
-     "swell_near": null,
-     "swell_src": "model",
-     "wind_kn": 12.5,
-     "cloud": 100,
-     "cloud_nbm": 86,
-     "dry_h": 0,
-     "tide": {
-      "ft": 2.4,
-      "trend": "falling"
-     }
-    },
-    {
-     "label": "Sun dawn",
-     "start": "2026-12-27T06:48:00-08:00",
-     "end": "2026-12-27T09:48:00-08:00",
-     "kind": "dawn",
-     "score": 1.8,
-     "conf": "medium",
-     "limit": "rain",
-     "entries": [
-      "Breakwater (San Carlos)",
-      "McAbee Beach"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": null,
-     "aligned": false,
-     "odds": {
-      "p_glass": 1.0,
+      "p_glass": 0.98,
       "p_dry": 0.0,
       "n": 51
      },
@@ -4309,69 +4217,7 @@
      "coves": [
       {
        "name": "Breakwater (San Carlos)",
-       "score": 2.3,
-       "mapped": true,
-       "ft": 0.8,
-       "s": 14.3
-      },
-      {
-       "name": "McAbee Beach",
-       "score": 1.0,
-       "mapped": true,
-       "ft": 2.9,
-       "s": 15.4
-      }
-     ],
-     "hazard": "High Surf Advisory",
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": false,
-      "sun": false,
-      "warm": true
-     },
-     "swell": {
-      "ft": 6.0,
-      "s": 10.7,
-      "dir": 289
-     },
-     "swell_near": null,
-     "swell_src": "model",
-     "wind_kn": 3.9,
-     "cloud": 54,
-     "cloud_nbm": 10,
-     "dry_h": 1,
-     "tide": {
-      "ft": 2.6,
-      "trend": "rising"
-     }
-    },
-    {
-     "label": "Sun dusk",
-     "start": "2026-12-27T14:59:00-08:00",
-     "end": "2026-12-27T16:59:00-08:00",
-     "kind": "dusk",
-     "score": 1.6,
-     "conf": "medium",
-     "limit": "rain",
-     "entries": [
-      "Breakwater (San Carlos)",
-      "McAbee Beach"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": null,
-     "aligned": false,
-     "odds": {
-      "p_glass": 1.0,
-      "p_dry": 0.02,
-      "n": 51
-     },
-     "chance": 0.0,
-     "coves": [
-      {
-       "name": "Breakwater (San Carlos)",
-       "score": 2.2,
+       "score": 2.4,
        "mapped": true,
        "ft": 0.8,
        "s": 14.3
@@ -4388,7 +4234,7 @@
      "axes": {
       "flat": false,
       "glass": true,
-      "dry": false,
+      "dry": true,
       "sun": false,
       "warm": true
      },
@@ -4399,10 +4245,10 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 3.2,
-     "cloud": 100,
-     "cloud_nbm": 36,
-     "dry_h": 1,
+     "wind_kn": 3.6,
+     "cloud": 91,
+     "cloud_nbm": 37,
+     "dry_h": 72,
      "tide": {
       "ft": 3.5,
       "trend": "falling"
@@ -4415,7 +4261,7 @@
      "kind": "dawn",
      "score": 3.0,
      "conf": "medium",
-     "limit": "rain",
+     "limit": "stirred up",
      "entries": [
       "Breakwater (San Carlos)",
       "McAbee Beach"
@@ -4425,8 +4271,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.9,
-      "p_dry": 0.51,
+      "p_glass": 0.88,
+      "p_dry": 0.69,
       "n": 51
      },
      "chance": 0.0,
@@ -4450,7 +4296,7 @@
      "axes": {
       "flat": false,
       "glass": true,
-      "dry": false,
+      "dry": true,
       "sun": false,
       "warm": true
      },
@@ -4463,8 +4309,8 @@
      "swell_src": "model",
      "wind_kn": 4.3,
      "cloud": 100,
-     "cloud_nbm": 77,
-     "dry_h": 16,
+     "cloud_nbm": 83,
+     "dry_h": 72,
      "tide": {
       "ft": 2.5,
       "trend": "falling"
@@ -4487,7 +4333,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.82,
+      "p_glass": 0.86,
       "p_dry": 0.02,
       "n": 51
      },
@@ -4559,14 +4405,14 @@
        "name": "Breakwater (San Carlos)",
        "score": 2.9,
        "mapped": true,
-       "ft": 0.8,
+       "ft": 0.7,
        "s": 14.3
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.1,
+       "ft": 2.8,
        "s": 15.4
       }
      ],
@@ -4612,7 +4458,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.92,
-      "p_dry": 0.02,
+      "p_dry": 0.0,
       "n": 51
      },
      "chance": 0.0,
@@ -4628,7 +4474,7 @@
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 2.9,
+       "ft": 2.7,
        "s": 18.2
       }
      ],
@@ -4670,10 +4516,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": null,
+     "veto": "models split: glassy in 49% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.59,
+      "p_glass": 0.49,
       "p_dry": 0.0,
       "n": 51
      },
@@ -4684,13 +4530,13 @@
        "score": 1.7,
        "mapped": true,
        "ft": 0.7,
-       "s": 14.3
+       "s": 11.1
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 2.7,
+       "ft": 2.6,
        "s": 16.7
       }
      ],
@@ -4732,10 +4578,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 47% of runs",
+     "veto": "models split: glassy in 43% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.47,
+      "p_glass": 0.43,
       "p_dry": 0.0,
       "n": 51
      },
@@ -4743,16 +4589,16 @@
      "coves": [
       {
        "name": "Breakwater (San Carlos)",
-       "score": 1.5,
+       "score": 1.4,
        "mapped": true,
-       "ft": 0.8,
+       "ft": 0.7,
        "s": 14.3
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 2.9,
+       "ft": 2.8,
        "s": 15.4
       }
      ],
@@ -4773,7 +4619,7 @@
      "swell_src": "model",
      "wind_kn": 7.6,
      "cloud": 100,
-     "cloud_nbm": 80,
+     "cloud_nbm": 82,
      "dry_h": 0,
      "tide": {
       "ft": 3.4,
@@ -4797,11 +4643,11 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.78,
+      "p_glass": 0.76,
       "p_dry": 0.0,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [
       {
        "name": "Breakwater (San Carlos)",
@@ -4814,7 +4660,7 @@
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.3,
+       "ft": 3.1,
        "s": 14.3
       }
      ],
@@ -4835,7 +4681,7 @@
      "swell_src": "model",
      "wind_kn": 3.2,
      "cloud": 100,
-     "cloud_nbm": 78,
+     "cloud_nbm": 80,
      "dry_h": 1,
      "tide": {
       "ft": 4.4,
@@ -4859,7 +4705,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.76,
+      "p_glass": 0.82,
       "p_dry": 0.0,
       "n": 51
      },
@@ -4876,7 +4722,7 @@
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.8,
+       "ft": 3.3,
        "s": 16.7
       }
      ],
@@ -4897,7 +4743,7 @@
      "swell_src": "model",
      "wind_kn": 4.0,
      "cloud": 100,
-     "cloud_nbm": 65,
+     "cloud_nbm": 68,
      "dry_h": 1,
      "tide": {
       "ft": 2.3,
@@ -4929,16 +4775,16 @@
      "coves": [
       {
        "name": "Breakwater (San Carlos)",
-       "score": 1.5,
+       "score": 1.4,
        "mapped": true,
        "ft": 1.0,
-       "s": 14.3
+       "s": 18.2
       },
       {
        "name": "McAbee Beach",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.6,
+       "ft": 4.8,
        "s": 16.7
       }
      ],
@@ -4959,7 +4805,7 @@
      "swell_src": "model",
      "wind_kn": 6.5,
      "cloud": 100,
-     "cloud_nbm": 74,
+     "cloud_nbm": 75,
      "dry_h": 0,
      "tide": {
       "ft": 5.1,
@@ -5011,6 +4857,53 @@
      "tide": {
       "ft": 1.2,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:49:00-08:00",
+     "end": "2027-01-02T09:49:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "Breakwater (San Carlos)",
+      "McAbee Beach"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": null,
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.9,
+      "p_dry": 0.02,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": true,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 5.6,
+      "s": 12.0,
+      "dir": 288
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 1.7,
+     "cloud": 92,
+     "cloud_nbm": 35,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.5,
+      "trend": "falling"
      }
     }
    ],
@@ -5192,10 +5085,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 7.5,
-    "s": 17.0,
-    "dir": 281,
-    "age_h": 0.7
+    "ft": 7.2,
+    "s": 15.0,
+    "dir": 278,
+    "age_h": 0.5
    },
    "lat": 36.611,
    "lon": -121.898,
@@ -5208,13 +5101,13 @@
    },
    "shore": null,
    "wind_now": {
-    "kn": 7.0,
+    "kn": 9.0,
     "station": "Monterey Airport",
     "km": 5.5,
-    "age_h": 0.1
+    "age_h": 2.8
    },
    "wind_vs_model": {
-    "bias_kn": 0.7,
+    "bias_kn": 0.8,
     "dawn_bias_kn": null,
     "n": 16,
     "station": "Monterey Airport",
@@ -5222,12 +5115,12 @@
    },
    "sst_src": "measured",
    "wind_corr": {
-    "days": 27,
+    "days": 28,
     "need": 21,
     "on": false,
     "kn": null,
     "median": -0.1,
-    "agree": 0.56,
+    "agree": 0.54,
     "helps": 2,
     "weeks": 4
    },
@@ -5235,7 +5128,7 @@
     "drives": false,
     "read": true,
     "why": "Monterey Bay: no nearshore buoy outside CDIP's own inputs stands close enough to judge it yet",
-    "anchor": 1.344
+    "anchor": 1.342
    },
    "clearing": null,
    "anchor": 0.747,
@@ -5275,8 +5168,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -5321,58 +5214,11 @@
     "number": "833-858-2355",
     "text": "Text CATALINA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - CATALINA, the week ahead as of Sat 5am.\nBest: Sat dawn, 4.3 of 10 - rough, held back by stirred-up water.\nSat 4.3 / Sun 3.5 / Mon 3.5 / Tue 1.9 / Wed 1.5 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - CATALINA, the week ahead as of Sat 8am.\nBest: Sat dusk, 4.3 of 10 - rough, held back by stirred-up water.\nSat 4.3 / Sun 3.7 / Mon 3.4 / Tue 1.9 / Wed 1.5 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-12-16",
    "sst_f": 69,
    "windows": [
-    {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:25:00-08:00",
-     "end": "2026-12-26T09:25:00-08:00",
-     "kind": "dawn",
-     "score": 4.3,
-     "conf": "medium",
-     "limit": "stirred up",
-     "entries": [
-      "Casino Point Dive Park",
-      "Lover's Cove"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": null,
-     "aligned": false,
-     "odds": {
-      "p_glass": 0.96,
-      "p_dry": 1.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [],
-     "hazard": null,
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": true,
-      "sun": true,
-      "warm": true
-     },
-     "swell": {
-      "ft": 5.5,
-      "s": 8.9,
-      "dir": 283
-     },
-     "swell_near": null,
-     "swell_src": "model",
-     "wind_kn": 5.1,
-     "cloud": 2,
-     "cloud_nbm": 2,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.9,
-      "trend": "rising"
-     }
-    },
     {
      "label": "Sat dusk",
      "start": "2026-12-26T14:52:00-08:00",
@@ -5390,7 +5236,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.65,
+      "p_glass": 0.51,
       "p_dry": 1.0,
       "n": 51
      },
@@ -5411,7 +5257,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 6.6,
+     "wind_kn": 7.0,
      "cloud": 0,
      "cloud_nbm": 4,
      "dry_h": 72,
@@ -5425,7 +5271,7 @@
      "start": "2026-12-27T06:25:00-08:00",
      "end": "2026-12-27T09:25:00-08:00",
      "kind": "dawn",
-     "score": 3.5,
+     "score": 3.7,
      "conf": "medium",
      "limit": "stirred up",
      "entries": [
@@ -5434,10 +5280,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": null,
+     "veto": "models split: glassy in 35% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.51,
+      "p_glass": 0.35,
       "p_dry": 1.0,
       "n": 51
      },
@@ -5458,8 +5304,8 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 7.1,
-     "cloud": 21,
+     "wind_kn": 7.4,
+     "cloud": 7,
      "cloud_nbm": 4,
      "dry_h": 72,
      "tide": {
@@ -5505,7 +5351,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 10.2,
+     "wind_kn": 10.4,
      "cloud": 0,
      "cloud_nbm": 4,
      "dry_h": 72,
@@ -5519,7 +5365,7 @@
      "start": "2026-12-28T06:26:00-08:00",
      "end": "2026-12-28T09:26:00-08:00",
      "kind": "dawn",
-     "score": 3.5,
+     "score": 3.4,
      "conf": "medium",
      "limit": "stirred up",
      "entries": [
@@ -5531,7 +5377,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.88,
+      "p_glass": 0.84,
       "p_dry": 1.0,
       "n": 51
      },
@@ -5554,7 +5400,7 @@
      "swell_src": "model",
      "wind_kn": 4.3,
      "cloud": 7,
-     "cloud_nbm": 44,
+     "cloud_nbm": 62,
      "dry_h": 72,
      "tide": {
       "ft": 2.4,
@@ -5601,7 +5447,7 @@
      "swell_src": "model",
      "wind_kn": 4.9,
      "cloud": 100,
-     "cloud_nbm": 53,
+     "cloud_nbm": 52,
      "dry_h": 72,
      "tide": {
       "ft": 2.8,
@@ -5625,8 +5471,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.8,
-      "p_dry": 0.75,
+      "p_glass": 0.78,
+      "p_dry": 0.51,
       "n": 51
      },
      "chance": 0.0,
@@ -5648,7 +5494,7 @@
      "swell_src": "model",
      "wind_kn": 5.1,
      "cloud": 50,
-     "cloud_nbm": 46,
+     "cloud_nbm": 45,
      "dry_h": 72,
      "tide": {
       "ft": 2.4,
@@ -5672,8 +5518,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.96,
-      "p_dry": 0.73,
+      "p_glass": 0.92,
+      "p_dry": 0.51,
       "n": 51
      },
      "chance": 0.0,
@@ -5716,11 +5562,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 49% of runs",
+     "veto": "models split: glassy in 43% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.49,
-      "p_dry": 0.92,
+      "p_glass": 0.43,
+      "p_dry": 0.94,
       "n": 51
      },
      "chance": 0.0,
@@ -5742,7 +5588,7 @@
      "swell_src": "model",
      "wind_kn": 7.1,
      "cloud": 100,
-     "cloud_nbm": 76,
+     "cloud_nbm": 75,
      "dry_h": 72,
      "tide": {
       "ft": 3.0,
@@ -5763,11 +5609,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 35% of runs",
+     "veto": "models split: glassy in 24% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.35,
-      "p_dry": 0.82,
+      "p_glass": 0.24,
+      "p_dry": 0.86,
       "n": 51
      },
      "chance": 0.0,
@@ -5789,7 +5635,7 @@
      "swell_src": "model",
      "wind_kn": 9.3,
      "cloud": 100,
-     "cloud_nbm": 84,
+     "cloud_nbm": 85,
      "dry_h": 72,
      "tide": {
       "ft": 3.2,
@@ -5810,14 +5656,14 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 47% of runs",
+     "veto": "models split: glassy in 45% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.47,
-      "p_dry": 0.31,
+      "p_glass": 0.45,
+      "p_dry": 0.47,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [],
      "hazard": null,
      "axes": {
@@ -5836,7 +5682,7 @@
      "swell_src": "model",
      "wind_kn": 6.6,
      "cloud": 100,
-     "cloud_nbm": 74,
+     "cloud_nbm": 75,
      "dry_h": 0,
      "tide": {
       "ft": 3.7,
@@ -5860,8 +5706,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.8,
-      "p_dry": 0.18,
+      "p_glass": 0.84,
+      "p_dry": 0.27,
       "n": 51
      },
      "chance": 0.004,
@@ -5883,7 +5729,7 @@
      "swell_src": "model",
      "wind_kn": 3.9,
      "cloud": 100,
-     "cloud_nbm": 60,
+     "cloud_nbm": 63,
      "dry_h": 1,
      "tide": {
       "ft": 2.6,
@@ -5930,7 +5776,7 @@
      "swell_src": "model",
      "wind_kn": 8.4,
      "cloud": 100,
-     "cloud_nbm": 68,
+     "cloud_nbm": 70,
      "dry_h": 1,
      "tide": {
       "ft": 4.4,
@@ -5977,11 +5823,58 @@
      "swell_src": "model",
      "wind_kn": 11.3,
      "cloud": 100,
-     "cloud_nbm": 72,
+     "cloud_nbm": 73,
      "dry_h": 0,
      "tide": {
       "ft": 1.7,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:27:00-08:00",
+     "end": "2027-01-02T09:27:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "Casino Point Dive Park",
+      "Lover's Cove"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": "models split: glassy in 0% of runs",
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.0,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": false,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 14.8,
+      "s": 8.5,
+      "dir": 250
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 24.0,
+     "cloud": 88,
+     "cloud_nbm": 30,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.1,
+      "trend": "falling"
      }
     }
    ],
@@ -6163,10 +6056,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 4.3,
-    "s": 17.0,
-    "dir": 264,
-    "age_h": 0.3
+    "ft": 4.6,
+    "s": 14.0,
+    "dir": 261,
+    "age_h": 0.6
    },
    "lat": 33.345,
    "lon": -118.325,
@@ -6215,8 +6108,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -6261,83 +6154,17 @@
     "number": "833-858-2355",
     "text": "Text PALOS to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - PALOS VERDES, the week ahead as of Sat 5am.\nBest: Sat dawn, 2.6 of 10 - rough, held back by swell. NWS has a beach hazards statement out for Sat - no cove named under a warning.\nSat 2.6 / Sun 1.2 / Mon 1.0 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - PALOS VERDES, the week ahead as of Sat 8am.\nBest: Sat dusk, 2.5 of 10 - rough, held back by swell. NWS has a beach hazards statement out for Sat - no cove named under a warning.\nSat 2.5 / Sun 1.5 / Mon 1.0 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-12-15",
    "sst_f": 69,
    "windows": [
-    {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:26:00-08:00",
-     "end": "2026-12-26T09:26:00-08:00",
-     "kind": "dawn",
-     "score": 2.6,
-     "conf": "medium",
-     "limit": "swell",
-     "entries": [
-      "Terranea (Old Marineland)",
-      "Christmas Tree Cove"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": "nearshore 3.8 ft at Terranea (Old Marineland) (CDIP)",
-     "aligned": false,
-     "odds": {
-      "p_glass": 1.0,
-      "p_dry": 1.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "Terranea (Old Marineland)",
-       "score": 2.6,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      },
-      {
-       "name": "Christmas Tree Cove",
-       "score": 2.3,
-       "mapped": true,
-       "ft": 4.1,
-       "s": 16.7
-      }
-     ],
-     "hazard": "Beach Hazards Statement",
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": true,
-      "sun": true,
-      "warm": true
-     },
-     "swell": {
-      "ft": 3.9,
-      "s": 10.3,
-      "dir": 275
-     },
-     "swell_near": {
-      "ft": 3.8,
-      "s": 16.7,
-      "dir": 228
-     },
-     "swell_src": "cdip",
-     "wind_kn": 3.7,
-     "cloud": 0,
-     "cloud_nbm": 2,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.8,
-      "trend": "rising"
-     }
-    },
     {
      "label": "Sat dusk",
      "start": "2026-12-26T14:51:00-08:00",
      "end": "2026-12-26T16:51:00-08:00",
      "kind": "dusk",
-     "score": 1.8,
+     "score": 2.5,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -6346,10 +6173,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 2% of runs",
+     "veto": "models split: glassy in 18% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.02,
+      "p_glass": 0.18,
       "p_dry": 1.0,
       "n": 51
      },
@@ -6357,14 +6184,14 @@
      "coves": [
       {
        "name": "Christmas Tree Cove",
-       "score": 1.6,
+       "score": 2.2,
        "mapped": true,
-       "ft": 3.6,
+       "ft": 3.4,
        "s": 15.4
       },
       {
        "name": "Terranea (Old Marineland)",
-       "score": 1.8,
+       "score": 2.5,
        "mapped": false,
        "ft": null,
        "s": null
@@ -6379,19 +6206,19 @@
       "warm": true
      },
      "swell": {
-      "ft": 3.6,
+      "ft": 3.5,
       "s": 10.3,
       "dir": 274
      },
      "swell_near": {
-      "ft": 3.5,
+      "ft": 3.3,
       "s": 14.3,
       "dir": 231
      },
      "swell_src": "cdip",
-     "wind_kn": 8.8,
+     "wind_kn": 7.8,
      "cloud": 0,
-     "cloud_nbm": 4,
+     "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
       "ft": 0.9,
@@ -6403,7 +6230,7 @@
      "start": "2026-12-27T06:27:00-08:00",
      "end": "2026-12-27T09:27:00-08:00",
      "kind": "dawn",
-     "score": 1.2,
+     "score": 1.5,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -6412,7 +6239,7 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 4.5 ft at Terranea (Old Marineland) (CDIP)",
+     "veto": "nearshore 4.4 ft at Terranea (Old Marineland) (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
@@ -6423,16 +6250,16 @@
      "coves": [
       {
        "name": "Terranea (Old Marineland)",
-       "score": 1.2,
+       "score": 1.5,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Christmas Tree Cove",
-       "score": 1.0,
+       "score": 1.4,
        "mapped": true,
-       "ft": 4.7,
+       "ft": 4.5,
        "s": 15.4
       }
      ],
@@ -6450,12 +6277,12 @@
       "dir": 275
      },
      "swell_near": {
-      "ft": 4.5,
+      "ft": 4.4,
       "s": 15.4,
       "dir": 229
      },
      "swell_src": "cdip",
-     "wind_kn": 3.4,
+     "wind_kn": 2.7,
      "cloud": 0,
      "cloud_nbm": 2,
      "dry_h": 72,
@@ -6491,7 +6318,7 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.5,
+       "ft": 5.3,
        "s": 14.3
       },
       {
@@ -6516,13 +6343,13 @@
       "dir": 274
      },
      "swell_near": {
-      "ft": 5.4,
+      "ft": 5.2,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
-     "wind_kn": 10.1,
-     "cloud": 4,
+     "wind_kn": 11.0,
+     "cloud": 1,
      "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
@@ -6544,7 +6371,7 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 5.7 ft at Terranea (Old Marineland) (CDIP)",
+     "veto": "nearshore 5.6 ft at Terranea (Old Marineland) (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
@@ -6564,7 +6391,7 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.9,
+       "ft": 5.7,
        "s": 14.3
       }
      ],
@@ -6577,19 +6404,19 @@
       "warm": true
      },
      "swell": {
-      "ft": 4.4,
+      "ft": 4.3,
       "s": 10.2,
       "dir": 273
      },
      "swell_near": {
-      "ft": 5.7,
+      "ft": 5.6,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 1.2,
      "cloud": 19,
-     "cloud_nbm": 42,
+     "cloud_nbm": 54,
      "dry_h": 72,
      "tide": {
       "ft": 2.2,
@@ -6610,10 +6437,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 24% of runs",
+     "veto": "models split: glassy in 20% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.24,
+      "p_glass": 0.2,
       "p_dry": 1.0,
       "n": 51
      },
@@ -6623,7 +6450,7 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.4,
+       "ft": 4.3,
        "s": 13.3
       },
       {
@@ -6648,14 +6475,14 @@
       "dir": 273
      },
      "swell_near": {
-      "ft": 4.4,
+      "ft": 4.3,
       "s": 13.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 8.6,
      "cloud": 77,
-     "cloud_nbm": 52,
+     "cloud_nbm": 51,
      "dry_h": 72,
      "tide": {
       "ft": 3.2,
@@ -6676,11 +6503,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 4% of runs",
+     "veto": "models split: glassy in 2% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.04,
-      "p_dry": 0.31,
+      "p_glass": 0.02,
+      "p_dry": 0.24,
       "n": 51
      },
      "chance": 0.0,
@@ -6696,7 +6523,7 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 10.0,
+       "ft": 10.2,
        "s": 16.7
       }
      ],
@@ -6709,19 +6536,19 @@
       "warm": true
      },
      "swell": {
-      "ft": 6.3,
+      "ft": 6.2,
       "s": 10.3,
       "dir": 273
      },
      "swell_near": {
-      "ft": 10.4,
+      "ft": 10.7,
       "s": 15.4,
       "dir": 231
      },
      "swell_src": "cdip",
      "wind_kn": 8.8,
      "cloud": 21,
-     "cloud_nbm": 55,
+     "cloud_nbm": 54,
      "dry_h": 72,
      "tide": {
       "ft": 2.3,
@@ -6742,11 +6569,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 31% of runs",
+     "veto": "models split: glassy in 39% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.31,
-      "p_dry": 0.27,
+      "p_glass": 0.39,
+      "p_dry": 0.14,
       "n": 51
      },
      "chance": 0.0,
@@ -6762,7 +6589,7 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 11.2,
+       "ft": 11.4,
        "s": 14.3
       }
      ],
@@ -6775,19 +6602,19 @@
       "warm": true
      },
      "swell": {
-      "ft": 6.8,
+      "ft": 6.7,
       "s": 11.0,
       "dir": 273
      },
      "swell_near": {
-      "ft": 11.7,
+      "ft": 11.9,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 7.7,
      "cloud": 100,
-     "cloud_nbm": 72,
+     "cloud_nbm": 73,
      "dry_h": 72,
      "tide": {
       "ft": 3.6,
@@ -6808,11 +6635,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 2% of runs",
+     "veto": "models split: glassy in 0% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.02,
-      "p_dry": 0.31,
+      "p_glass": 0.0,
+      "p_dry": 0.39,
       "n": 51
      },
      "chance": 0.0,
@@ -6841,7 +6668,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 5.2,
+      "ft": 5.1,
       "s": 10.0,
       "dir": 270
      },
@@ -6878,7 +6705,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.0,
-      "p_dry": 0.22,
+      "p_dry": 0.25,
       "n": 51
      },
      "chance": 0.0,
@@ -6894,7 +6721,7 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.2,
+       "ft": 7.4,
        "s": 11.8
       }
      ],
@@ -6907,14 +6734,14 @@
       "warm": true
      },
      "swell": {
-      "ft": 5.7,
+      "ft": 5.6,
       "s": 9.4,
       "dir": 268
      },
      "swell_near": {
-      "ft": 7.3,
+      "ft": 7.5,
       "s": 11.8,
-      "dir": 231
+      "dir": 233
      },
      "swell_src": "cdip",
      "wind_kn": 16.8,
@@ -6940,14 +6767,14 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 12% of runs",
+     "veto": "models split: glassy in 2% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.12,
-      "p_dry": 0.02,
+      "p_glass": 0.02,
+      "p_dry": 0.08,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [
       {
        "name": "Terranea (Old Marineland)",
@@ -6960,8 +6787,8 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 10.2,
-       "s": 12.5
+       "ft": 10.9,
+       "s": 11.8
       }
      ],
      "hazard": null,
@@ -6973,14 +6800,14 @@
       "warm": true
      },
      "swell": {
-      "ft": 6.0,
+      "ft": 5.9,
       "s": 9.2,
       "dir": 267
      },
      "swell_near": {
-      "ft": 10.4,
-      "s": 12.5,
-      "dir": 235
+      "ft": 11.5,
+      "s": 11.8,
+      "dir": 233
      },
      "swell_src": "cdip",
      "wind_kn": 11.8,
@@ -7006,11 +6833,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 37% of runs",
+     "veto": "models split: glassy in 41% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.37,
-      "p_dry": 0.0,
+      "p_glass": 0.41,
+      "p_dry": 0.08,
       "n": 51
      },
      "chance": 0.004,
@@ -7026,7 +6853,7 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 10.3,
+       "ft": 9.9,
        "s": 12.5
       }
      ],
@@ -7039,19 +6866,19 @@
       "warm": true
      },
      "swell": {
-      "ft": 5.3,
+      "ft": 5.2,
       "s": 11.0,
       "dir": 274
      },
      "swell_near": {
-      "ft": 10.5,
-      "s": 13.3,
-      "dir": 234
+      "ft": 10.1,
+      "s": 12.5,
+      "dir": 235
      },
      "swell_src": "cdip",
      "wind_kn": 8.0,
      "cloud": 100,
-     "cloud_nbm": 75,
+     "cloud_nbm": 76,
      "dry_h": 1,
      "tide": {
       "ft": 2.8,
@@ -7092,7 +6919,7 @@
        "name": "Christmas Tree Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 11.2,
+       "ft": 11.3,
        "s": 14.3
       }
      ],
@@ -7105,19 +6932,19 @@
       "warm": true
      },
      "swell": {
-      "ft": 5.5,
+      "ft": 5.4,
       "s": 9.1,
       "dir": 257
      },
      "swell_near": {
-      "ft": 11.4,
+      "ft": 11.8,
       "s": 14.3,
       "dir": 232
      },
      "swell_src": "cdip",
      "wind_kn": 11.1,
      "cloud": 96,
-     "cloud_nbm": 73,
+     "cloud_nbm": 75,
      "dry_h": 0,
      "tide": {
       "ft": 4.5,
@@ -7156,7 +6983,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 5.9,
+      "ft": 5.8,
       "s": 9.4,
       "dir": 253
      },
@@ -7164,11 +6991,58 @@
      "swell_src": "model",
      "wind_kn": 14.4,
      "cloud": 100,
-     "cloud_nbm": 76,
+     "cloud_nbm": 77,
      "dry_h": 0,
      "tide": {
       "ft": 1.8,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:28:00-08:00",
+     "end": "2027-01-02T09:28:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "Terranea (Old Marineland)",
+      "Christmas Tree Cove"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": "models split: glassy in 0% of runs",
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.0,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": false,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 7.7,
+      "s": 7.6,
+      "dir": 258
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 15.8,
+     "cloud": 87,
+     "cloud_nbm": 27,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.1,
+      "trend": "falling"
      }
     }
    ],
@@ -7345,10 +7219,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 4.3,
-    "s": 17.0,
-    "dir": 264,
-    "age_h": 0.3
+    "ft": 4.6,
+    "s": 14.0,
+    "dir": 261,
+    "age_h": 0.6
    },
    "lat": 33.738,
    "lon": -118.396,
@@ -7379,10 +7253,10 @@
     "n": 648,
     "drives": true,
     "read": true,
-    "anchor": 3.15
+    "anchor": 3.019
    },
    "clearing": null,
-   "anchor": 0.939,
+   "anchor": 0.925,
    "sst_trend": [
     {
      "d": "2026-12-22",
@@ -7419,8 +7293,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -7465,73 +7339,11 @@
     "number": "833-858-2355",
     "text": "Text LOBOS to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - POINT LOBOS, the week ahead as of Sat 5am.\nBest: Sat dawn, 2.7 of 10 - rough, held back by rain. NWS has a gale warning out for Sat - no cove named under a warning.\nSat 2.7 / Sun 1.0 / Mon 1.0 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - POINT LOBOS, the week ahead as of Sat 8am.\nBest: Sat dusk, 1.0 of 10 - rough, held back by rain. NWS has a gale warning out for Sat - no cove named under a warning.\nSat 1.0 / Sun 1.0 / Mon 1.0 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-10-17",
    "sst_f": 64,
    "windows": [
-    {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:48:00-08:00",
-     "end": "2026-12-26T09:48:00-08:00",
-     "kind": "dawn",
-     "score": 2.7,
-     "conf": "medium",
-     "limit": "rain",
-     "entries": [
-      "Whalers Cove",
-      "Bluefish Cove"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": null,
-     "aligned": false,
-     "odds": {
-      "p_glass": 0.73,
-      "p_dry": 0.1,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "Whalers Cove",
-       "score": 2.7,
-       "mapped": true,
-       "ft": 3.0,
-       "s": 14.3
-      },
-      {
-       "name": "Bluefish Cove",
-       "score": 1.0,
-       "mapped": true,
-       "ft": 5.2,
-       "s": 14.3
-      }
-     ],
-     "hazard": "Gale Warning",
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": false,
-      "sun": false,
-      "warm": true
-     },
-     "swell": {
-      "ft": 4.2,
-      "s": 11.7,
-      "dir": 287
-     },
-     "swell_near": null,
-     "swell_src": "model",
-     "wind_kn": 6.3,
-     "cloud": 78,
-     "cloud_nbm": 63,
-     "dry_h": 5,
-     "tide": {
-      "ft": 3.3,
-      "trend": "rising"
-     }
-    },
     {
      "label": "Sat dusk",
      "start": "2026-12-26T14:58:00-08:00",
@@ -7546,10 +7358,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 31% of runs",
+     "veto": "models split: glassy in 24% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.31,
+      "p_glass": 0.24,
       "p_dry": 0.0,
       "n": 51
      },
@@ -7559,14 +7371,14 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.6,
+       "ft": 3.5,
        "s": 12.5
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.8,
+       "ft": 5.6,
        "s": 14.3
       }
      ],
@@ -7585,7 +7397,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 8.5,
+     "wind_kn": 9.2,
      "cloud": 100,
      "cloud_nbm": 88,
      "dry_h": 0,
@@ -7608,7 +7420,7 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 4.7 ft at Whalers Cove (CDIP)",
+     "veto": "nearshore 4.6 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
@@ -7621,14 +7433,14 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.7,
+       "ft": 4.6,
        "s": 13.3
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.3,
+       "ft": 8.2,
        "s": 13.3
       }
      ],
@@ -7647,9 +7459,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 2.3,
-     "cloud": 25,
-     "cloud_nbm": 7,
+     "wind_kn": 2.8,
+     "cloud": 10,
+     "cloud_nbm": 4,
      "dry_h": 1,
      "tide": {
       "ft": 2.6,
@@ -7673,7 +7485,7 @@
      "veto": "nearshore 4.5 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.76,
+      "p_glass": 0.75,
       "p_dry": 0.0,
       "n": 51
      },
@@ -7709,9 +7521,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 4.6,
-     "cloud": 100,
-     "cloud_nbm": 26,
+     "wind_kn": 4.8,
+     "cloud": 87,
+     "cloud_nbm": 27,
      "dry_h": 1,
      "tide": {
       "ft": 3.5,
@@ -7735,8 +7547,8 @@
      "veto": "nearshore 3.1 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.9,
-      "p_dry": 0.31,
+      "p_glass": 0.92,
+      "p_dry": 0.43,
       "n": 51
      },
      "chance": 0.0,
@@ -7752,7 +7564,7 @@
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.5,
+       "ft": 5.4,
        "s": 14.3
       }
      ],
@@ -7771,9 +7583,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 2.4,
+     "wind_kn": 2.5,
      "cloud": 100,
-     "cloud_nbm": 76,
+     "cloud_nbm": 80,
      "dry_h": 15,
      "tide": {
       "ft": 2.5,
@@ -7786,7 +7598,7 @@
      "end": "2026-12-28T16:59:00-08:00",
      "kind": "dusk",
      "score": 1.0,
-     "conf": "low",
+     "conf": "medium",
      "limit": "rain",
      "entries": [
       "Whalers Cove",
@@ -7794,10 +7606,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 4.1 ft at Whalers Cove (CDIP)",
+     "veto": "nearshore 4.0 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.8,
+      "p_glass": 0.82,
       "p_dry": 0.0,
       "n": 51
      },
@@ -7807,14 +7619,14 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.1,
+       "ft": 4.0,
        "s": 13.3
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.4,
+       "ft": 6.2,
        "s": 14.3
       }
      ],
@@ -7833,9 +7645,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 4.2,
+     "wind_kn": 4.3,
      "cloud": 100,
-     "cloud_nbm": 78,
+     "cloud_nbm": 79,
      "dry_h": 0,
      "tide": {
       "ft": 4.1,
@@ -7856,10 +7668,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 4.9 ft at Whalers Cove (CDIP)",
+     "veto": "nearshore 4.7 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 1.0,
+      "p_glass": 0.96,
       "p_dry": 0.0,
       "n": 51
      },
@@ -7869,15 +7681,15 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.9,
-       "s": 14.3
+       "ft": 4.7,
+       "s": 13.3
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.7,
-       "s": 15.4
+       "ft": 7.5,
+       "s": 16.7
       }
      ],
      "hazard": null,
@@ -7895,9 +7707,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 1.6,
+     "wind_kn": 1.7,
      "cloud": 98,
-     "cloud_nbm": 73,
+     "cloud_nbm": 74,
      "dry_h": 1,
      "tide": {
       "ft": 3.0,
@@ -7918,10 +7730,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 4.4 ft at Whalers Cove (CDIP)",
+     "veto": "nearshore 4.2 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
+      "p_glass": 0.96,
       "p_dry": 0.0,
       "n": 51
      },
@@ -7931,14 +7743,14 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.4,
+       "ft": 4.2,
        "s": 14.3
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.8,
+       "ft": 6.4,
        "s": 14.3
       }
      ],
@@ -7957,9 +7769,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 3.2,
+     "wind_kn": 3.3,
      "cloud": 100,
-     "cloud_nbm": 88,
+     "cloud_nbm": 90,
      "dry_h": 1,
      "tide": {
       "ft": 4.1,
@@ -7993,14 +7805,14 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.2,
+       "ft": 3.9,
        "s": 12.5
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.1,
+       "ft": 6.0,
        "s": 14.3
       }
      ],
@@ -8019,7 +7831,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 9.1,
+     "wind_kn": 9.2,
      "cloud": 100,
      "cloud_nbm": 84,
      "dry_h": 0,
@@ -8042,10 +7854,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 31% of runs",
+     "veto": "models split: glassy in 33% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.31,
+      "p_glass": 0.33,
       "p_dry": 0.0,
       "n": 51
      },
@@ -8055,14 +7867,14 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.6,
-       "s": 13.3
+       "ft": 4.2,
+       "s": 12.5
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.2,
+       "ft": 7.0,
        "s": 14.3
       }
      ],
@@ -8081,9 +7893,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 11.4,
+     "wind_kn": 11.5,
      "cloud": 100,
-     "cloud_nbm": 81,
+     "cloud_nbm": 83,
      "dry_h": 0,
      "tide": {
       "ft": 3.4,
@@ -8104,27 +7916,27 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 5.0 ft at Whalers Cove (CDIP)",
+     "veto": "nearshore 5.1 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.65,
+      "p_glass": 0.61,
       "p_dry": 0.0,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [
       {
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.0,
+       "ft": 5.1,
        "s": 13.3
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.2,
+       "ft": 8.0,
        "s": 14.3
       }
      ],
@@ -8143,9 +7955,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 4.9,
+     "wind_kn": 5.0,
      "cloud": 100,
-     "cloud_nbm": 77,
+     "cloud_nbm": 79,
      "dry_h": 1,
      "tide": {
       "ft": 4.4,
@@ -8166,10 +7978,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 5.0 ft at Whalers Cove (CDIP)",
+     "veto": "nearshore 4.7 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.71,
+      "p_glass": 0.69,
       "p_dry": 0.0,
       "n": 51
      },
@@ -8179,14 +7991,14 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.0,
-       "s": 13.3
+       "ft": 4.7,
+       "s": 12.5
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.5,
+       "ft": 7.8,
        "s": 14.3
       }
      ],
@@ -8205,9 +8017,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 4.3,
+     "wind_kn": 4.4,
      "cloud": 100,
-     "cloud_nbm": 64,
+     "cloud_nbm": 67,
      "dry_h": 1,
      "tide": {
       "ft": 2.3,
@@ -8228,10 +8040,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 5.5 ft at Whalers Cove (CDIP)",
+     "veto": "nearshore 5.3 ft at Whalers Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.82,
+      "p_glass": 0.8,
       "p_dry": 0.0,
       "n": 51
      },
@@ -8241,14 +8053,14 @@
        "name": "Whalers Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.5,
+       "ft": 5.3,
        "s": 15.4
       },
       {
        "name": "Bluefish Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 10.1,
+       "ft": 9.8,
        "s": 15.4
       }
      ],
@@ -8267,9 +8079,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 2.3,
+     "wind_kn": 2.4,
      "cloud": 100,
-     "cloud_nbm": 73,
+     "cloud_nbm": 74,
      "dry_h": 0,
      "tide": {
       "ft": 5.1,
@@ -8293,7 +8105,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.75,
+      "p_glass": 0.73,
       "p_dry": 0.0,
       "n": 51
      },
@@ -8314,13 +8126,60 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 3.6,
+     "wind_kn": 3.7,
      "cloud": 97,
-     "cloud_nbm": 63,
+     "cloud_nbm": 62,
      "dry_h": 1,
      "tide": {
       "ft": 1.2,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:49:00-08:00",
+     "end": "2027-01-02T09:49:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "low",
+     "limit": "rain",
+     "entries": [
+      "Whalers Cove",
+      "Bluefish Cove"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": null,
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.53,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": true,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 6.8,
+      "s": 12.0,
+      "dir": 287
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 6.3,
+     "cloud": 94,
+     "cloud_nbm": 36,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.5,
+      "trend": "falling"
      }
     }
    ],
@@ -8513,10 +8372,10 @@
    },
    "shore": null,
    "wind_now": {
-    "kn": 7.0,
+    "kn": 9.0,
     "station": "Monterey Airport",
     "km": 10.3,
-    "age_h": 0.1
+    "age_h": 2.8
    },
    "wind_vs_model": {
     "bias_kn": 1.3,
@@ -8527,12 +8386,12 @@
    },
    "sst_src": "measured",
    "wind_corr": {
-    "days": 27,
+    "days": 28,
     "need": 21,
     "on": true,
-    "kn": -1.2,
-    "median": -1.2,
-    "agree": 0.89,
+    "kn": -1.1,
+    "median": -1.1,
+    "agree": 0.86,
     "helps": 3,
     "weeks": 4
    },
@@ -8580,8 +8439,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -8626,79 +8485,17 @@
     "number": "833-858-2355",
     "text": "Text BARBARA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - SANTA BARBARA, the week ahead as of Sat 5am.\nBest: Sat dawn, 3.2 of 10 - rough, held back by swell.\nSat 3.2 / Sun 1.3 / Mon 1.1 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - SANTA BARBARA, the week ahead as of Sat 8am.\nBest: Sat dusk, 2.9 of 10 - rough, held back by swell.\nSat 2.9 / Sun 1.5 / Mon 1.3 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-09-07",
    "sst_f": 68,
    "windows": [
-    {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:35:00-08:00",
-     "end": "2026-12-26T09:35:00-08:00",
-     "kind": "dawn",
-     "score": 3.2,
-     "conf": "medium",
-     "limit": "swell",
-     "entries": [
-      "Tajiguas Reef",
-      "Refugio State Beach"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": null,
-     "aligned": false,
-     "odds": {
-      "p_glass": 1.0,
-      "p_dry": 1.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "Tajiguas Reef",
-       "score": 3.2,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      },
-      {
-       "name": "Refugio State Beach",
-       "score": 3.2,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      }
-     ],
-     "hazard": null,
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": true,
-      "sun": true,
-      "warm": true
-     },
-     "swell": {
-      "ft": 6.5,
-      "s": 10.7,
-      "dir": 281
-     },
-     "swell_near": null,
-     "swell_src": "model",
-     "wind_kn": 3.1,
-     "cloud": 1,
-     "cloud_nbm": 6,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.6,
-      "trend": "rising"
-     }
-    },
     {
      "label": "Sat dusk",
      "start": "2026-12-26T14:56:00-08:00",
      "end": "2026-12-26T16:56:00-08:00",
      "kind": "dusk",
-     "score": 2.4,
+     "score": 2.9,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -8707,10 +8504,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": null,
+     "veto": "models split: glassy in 2% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.71,
+      "p_glass": 0.02,
       "p_dry": 1.0,
       "n": 51
      },
@@ -8718,14 +8515,14 @@
      "coves": [
       {
        "name": "Refugio State Beach",
-       "score": 2.4,
+       "score": 2.9,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Tajiguas Reef",
-       "score": 2.4,
+       "score": 2.9,
        "mapped": false,
        "ft": null,
        "s": null
@@ -8734,9 +8531,9 @@
      "hazard": null,
      "axes": {
       "flat": false,
-      "glass": true,
+      "glass": false,
       "dry": true,
-      "sun": false,
+      "sun": true,
       "warm": true
      },
      "swell": {
@@ -8746,9 +8543,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 6.6,
-     "cloud": 85,
-     "cloud_nbm": 16,
+     "wind_kn": 8.3,
+     "cloud": 4,
+     "cloud_nbm": 17,
      "dry_h": 72,
      "tide": {
       "ft": 1.2,
@@ -8760,7 +8557,7 @@
      "start": "2026-12-27T06:35:00-08:00",
      "end": "2026-12-27T09:35:00-08:00",
      "kind": "dawn",
-     "score": 1.3,
+     "score": 1.5,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -8780,14 +8577,14 @@
      "coves": [
       {
        "name": "Tajiguas Reef",
-       "score": 1.3,
+       "score": 1.5,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Refugio State Beach",
-       "score": 1.3,
+       "score": 1.5,
        "mapped": false,
        "ft": null,
        "s": null
@@ -8808,9 +8605,9 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 3.1,
+     "wind_kn": 2.5,
      "cloud": 0,
-     "cloud_nbm": 4,
+     "cloud_nbm": 5,
      "dry_h": 72,
      "tide": {
       "ft": 2.6,
@@ -8831,10 +8628,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 0% of runs",
+     "veto": "models split: glassy in 29% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.0,
+      "p_glass": 0.29,
       "p_dry": 1.0,
       "n": 51
      },
@@ -8870,7 +8667,7 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 8.7,
+     "wind_kn": 7.5,
      "cloud": 2,
      "cloud_nbm": 2,
      "dry_h": 72,
@@ -8884,7 +8681,7 @@
      "start": "2026-12-28T06:35:00-08:00",
      "end": "2026-12-28T09:35:00-08:00",
      "kind": "dawn",
-     "score": 1.1,
+     "score": 1.3,
      "conf": "medium",
      "limit": "stirred up",
      "entries": [
@@ -8893,10 +8690,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 10% of runs",
+     "veto": "models split: glassy in 25% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.1,
+      "p_glass": 0.25,
       "p_dry": 1.0,
       "n": 51
      },
@@ -8904,14 +8701,14 @@
      "coves": [
       {
        "name": "Tajiguas Reef",
-       "score": 1.1,
+       "score": 1.3,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "Refugio State Beach",
-       "score": 1.1,
+       "score": 1.3,
        "mapped": false,
        "ft": null,
        "s": null
@@ -8934,7 +8731,7 @@
      "swell_src": "model",
      "wind_kn": 8.5,
      "cloud": 95,
-     "cloud_nbm": 61,
+     "cloud_nbm": 67,
      "dry_h": 72,
      "tide": {
       "ft": 2.2,
@@ -8955,11 +8752,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 2% of runs",
+     "veto": "models split: glassy in 6% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.02,
-      "p_dry": 0.73,
+      "p_glass": 0.06,
+      "p_dry": 0.65,
       "n": 51
      },
      "chance": 0.0,
@@ -8996,7 +8793,7 @@
      "swell_src": "model",
      "wind_kn": 9.8,
      "cloud": 100,
-     "cloud_nbm": 81,
+     "cloud_nbm": 82,
      "dry_h": 72,
      "tide": {
       "ft": 3.3,
@@ -9021,7 +8818,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.1,
+      "p_dry": 0.06,
       "n": 51
      },
      "chance": 0.0,
@@ -9058,7 +8855,7 @@
      "swell_src": "model",
      "wind_kn": 2.8,
      "cloud": 83,
-     "cloud_nbm": 69,
+     "cloud_nbm": 68,
      "dry_h": 1,
      "tide": {
       "ft": 2.4,
@@ -9082,8 +8879,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.59,
-      "p_dry": 0.02,
+      "p_glass": 0.57,
+      "p_dry": 0.04,
       "n": 51
      },
      "chance": 0.0,
@@ -9120,7 +8917,7 @@
      "swell_src": "model",
      "wind_kn": 6.7,
      "cloud": 100,
-     "cloud_nbm": 84,
+     "cloud_nbm": 85,
      "dry_h": 1,
      "tide": {
       "ft": 3.6,
@@ -9265,14 +9062,14 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": null,
+     "veto": "nearshore 3.3 ft at Tajiguas Reef (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.65,
+      "p_glass": 0.82,
       "p_dry": 0.0,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [
       {
        "name": "Tajiguas Reef",
@@ -9306,7 +9103,7 @@
      "swell_src": "model",
      "wind_kn": 4.8,
      "cloud": 100,
-     "cloud_nbm": 87,
+     "cloud_nbm": 88,
      "dry_h": 1,
      "tide": {
       "ft": 3.8,
@@ -9330,7 +9127,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.82,
+      "p_glass": 0.84,
       "p_dry": 0.0,
       "n": 51
      },
@@ -9368,7 +9165,7 @@
      "swell_src": "model",
      "wind_kn": 2.8,
      "cloud": 84,
-     "cloud_nbm": 80,
+     "cloud_nbm": 82,
      "dry_h": 1,
      "tide": {
       "ft": 2.5,
@@ -9430,7 +9227,7 @@
      "swell_src": "model",
      "wind_kn": 11.6,
      "cloud": 100,
-     "cloud_nbm": 82,
+     "cloud_nbm": 84,
      "dry_h": 0,
      "tide": {
       "ft": 4.6,
@@ -9477,11 +9274,58 @@
      "swell_src": "model",
      "wind_kn": 14.2,
      "cloud": 100,
-     "cloud_nbm": 71,
+     "cloud_nbm": 72,
      "dry_h": 0,
      "tide": {
       "ft": 1.4,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:36:00-08:00",
+     "end": "2027-01-02T09:36:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "Tajiguas Reef",
+      "Refugio State Beach"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": null,
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.94,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": true,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 11.9,
+      "s": 11.0,
+      "dir": 279
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 2.8,
+     "cloud": 70,
+     "cloud_nbm": 28,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.2,
+      "trend": "falling"
      }
     }
    ],
@@ -9658,10 +9502,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 9.8,
-    "s": 17.0,
-    "dir": 302,
-    "age_h": 0.9
+    "ft": 10.2,
+    "s": 16.0,
+    "dir": 296,
+    "age_h": 0.7
    },
    "lat": 34.462,
    "lon": -120.07,
@@ -9669,16 +9513,16 @@
     "f": 67.5,
     "station": "Stearns Wharf",
     "km": 35.5,
-    "age_h": 0.1,
+    "age_h": 0.0,
     "judges": false
    },
    "shore": {
     "station": "Stearns Wharf",
     "km": 35.5,
-    "ntu": 0.61,
-    "chl": 0.65,
-    "age_h": 0.1,
-    "ntu_med_24h": 0.73
+    "ntu": 0.78,
+    "chl": 0.54,
+    "age_h": 0.0,
+    "ntu_med_24h": 0.81
    },
    "wind_now": null,
    "wind_vs_model": null,
@@ -9728,8 +9572,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -9774,8 +9618,8 @@
     "number": "833-858-2355",
     "text": "Text OAHU to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - OAHU NORTH SHORE, the week ahead as of Sat 3am.\nBest: Wed dusk, 3.9 of 10 - rough, held back by rain.\nSat 1.0 / Sun 1.0 / Mon 1.0 / Tue 1.5 / Wed 3.9 / Thu 1.0 / Fri 2.2\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - OAHU NORTH SHORE, the week ahead as of Sat 6am.\nBest: Wed dusk, 4.0 of 10 - rough, held back by rain.\nSat 1.0 / Sun 1.0 / Mon 1.0 / Tue 1.5 / Wed 4.0 / Thu 1.0 / Fri 2.3\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-10-22",
    "sst_f": 76,
    "windows": [
@@ -9840,14 +9684,14 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 12% of runs",
+     "veto": "models split: glassy in 6% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.12,
+      "p_glass": 0.06,
       "p_dry": 0.18,
       "n": 51
      },
-     "chance": 0.0,
+     "chance": null,
      "coves": [],
      "hazard": null,
      "axes": {
@@ -9858,7 +9702,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 4.9,
+      "ft": 4.8,
       "s": 11.3,
       "dir": 341
      },
@@ -9879,7 +9723,7 @@
      "end": "2026-12-27T09:38:00-10:00",
      "kind": "dawn",
      "score": 1.0,
-     "conf": "medium",
+     "conf": "high",
      "limit": "rain",
      "entries": [
       "Shark's Cove",
@@ -9887,11 +9731,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 16% of runs",
+     "veto": "models split: glassy in 10% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.16,
-      "p_dry": 0.0,
+      "p_glass": 0.1,
+      "p_dry": 0.02,
       "n": 51
      },
      "chance": 0.0,
@@ -9934,10 +9778,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 4% of runs",
+     "veto": "models split: glassy in 0% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.04,
+      "p_glass": 0.0,
       "p_dry": 0.0,
       "n": 51
      },
@@ -9981,11 +9825,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 37% of runs",
+     "veto": "models split: glassy in 43% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.37,
-      "p_dry": 0.39,
+      "p_glass": 0.43,
+      "p_dry": 0.65,
       "n": 51
      },
      "chance": 0.0,
@@ -9999,7 +9843,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 5.2,
+      "ft": 5.1,
       "s": 13.0,
       "dir": 336
      },
@@ -10032,7 +9876,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.12,
-      "p_dry": 0.88,
+      "p_dry": 0.94,
       "n": 51
      },
      "chance": 0.0,
@@ -10046,7 +9890,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 5.0,
+      "ft": 4.9,
       "s": 12.0,
       "dir": 334
      },
@@ -10078,8 +9922,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.75,
-      "p_dry": 0.06,
+      "p_glass": 0.71,
+      "p_dry": 0.08,
       "n": 51
      },
      "chance": 0.0,
@@ -10122,10 +9966,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 29% of runs",
+     "veto": "models split: glassy in 24% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.29,
+      "p_glass": 0.24,
       "p_dry": 0.02,
       "n": 51
      },
@@ -10173,7 +10017,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.47,
-      "p_dry": 0.29,
+      "p_dry": 0.24,
       "n": 51
      },
      "chance": 0.0,
@@ -10207,7 +10051,7 @@
      "start": "2026-12-30T16:00:00-10:00",
      "end": "2026-12-30T18:00:00-10:00",
      "kind": "dusk",
-     "score": 3.9,
+     "score": 4.0,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -10220,7 +10064,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.02,
-      "p_dry": 0.45,
+      "p_dry": 0.43,
       "n": 51
      },
      "chance": 0.0,
@@ -10263,11 +10107,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 18% of runs",
+     "veto": "models split: glassy in 16% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.18,
-      "p_dry": 0.31,
+      "p_glass": 0.16,
+      "p_dry": 0.2,
       "n": 51
      },
      "chance": 0.004,
@@ -10310,11 +10154,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 22% of runs",
+     "veto": "models split: glassy in 16% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.22,
-      "p_dry": 0.25,
+      "p_glass": 0.16,
+      "p_dry": 0.1,
       "n": 51
      },
      "chance": 0.004,
@@ -10328,7 +10172,7 @@
       "warm": true
      },
      "swell": {
-      "ft": 4.4,
+      "ft": 4.3,
       "s": 12.2,
       "dir": 342
      },
@@ -10348,7 +10192,7 @@
      "start": "2027-01-01T06:40:00-10:00",
      "end": "2027-01-01T09:40:00-10:00",
      "kind": "dawn",
-     "score": 1.5,
+     "score": 1.6,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -10361,7 +10205,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.65,
-      "p_dry": 0.25,
+      "p_dry": 0.27,
       "n": 51
      },
      "chance": 0.004,
@@ -10395,7 +10239,7 @@
      "start": "2027-01-01T16:01:00-10:00",
      "end": "2027-01-01T18:01:00-10:00",
      "kind": "dusk",
-     "score": 2.2,
+     "score": 2.3,
      "conf": "medium",
      "limit": "rain",
      "entries": [
@@ -10611,10 +10455,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 9.2,
+    "ft": 10.5,
     "s": 15.0,
-    "dir": 325,
-    "age_h": 0.8
+    "dir": 324,
+    "age_h": 0.6
    },
    "lat": 21.655,
    "lon": -158.063,
@@ -10622,7 +10466,7 @@
     "f": 75.9,
     "station": "Buoy 51201",
     "km": 5.9,
-    "age_h": 0.6,
+    "age_h": 0.1,
     "judges": true
    },
    "shore": null,
@@ -10632,7 +10476,7 @@
    "wind_corr": null,
    "swell_cdip": null,
    "clearing": null,
-   "anchor": 1.16,
+   "anchor": 1.152,
    "sst_trend": [
     {
      "d": "2026-12-22",
@@ -10669,8 +10513,8 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
@@ -10715,8 +10559,8 @@
     "number": "833-858-2355",
     "text": "Text KONA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - KONA, the week ahead as of Sat 3am.\nBest: Mon dawn, 7.4 of 10 - workable, held back by stirred-up water. In by 6:26am at Kahalu'u.\nSat 3.6 / Sun 6.4 / Mon 7.4 / Tue 4.6 / Wed 3.8 / Thu 3.8 / Fri 3.8\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - KONA, the week ahead as of Sat 6am.\nBest: Mon dawn, 7.4 of 10 - workable, held back by stirred-up water. In by 6:26am at Kahalu'u.\nSat 3.6 / Sun 6.4 / Mon 7.4 / Tue 4.6 / Wed 3.8 / Thu 3.8 / Fri 3.8\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-12-22",
    "sst_f": 78,
    "windows": [
@@ -10788,7 +10632,7 @@
       "p_dry": 1.0,
       "n": 51
      },
-     "chance": 0.0,
+     "chance": null,
      "coves": [],
      "hazard": null,
      "axes": {
@@ -10831,7 +10675,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 1.0,
+      "p_glass": 0.96,
       "p_dry": 1.0,
       "n": 51
      },
@@ -10972,7 +10816,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
+      "p_glass": 0.96,
       "p_dry": 1.0,
       "n": 51
      },
@@ -11019,8 +10863,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
-      "p_dry": 0.69,
+      "p_glass": 0.96,
+      "p_dry": 0.76,
       "n": 51
      },
      "chance": 0.0,
@@ -11067,7 +10911,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.57,
+      "p_dry": 0.69,
       "n": 51
      },
      "chance": 0.0,
@@ -11161,7 +11005,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.86,
+      "p_dry": 0.9,
       "n": 51
      },
      "chance": 0.0,
@@ -11554,8 +11398,8 @@
    "buoy_now": {
     "ft": 10.8,
     "s": null,
-    "dir": 335,
-    "age_h": 0.6
+    "dir": 47,
+    "age_h": 0.4
    },
    "lat": 19.421,
    "lon": -155.913,
@@ -11604,13 +11448,13 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
    "kd490": null,
-   "chla": 0.06
+   "chla": null
   },
   "L": {
    "keeper": null,
@@ -11650,8 +11494,8 @@
     "topic": "bonaire-dive-c06b33ce",
     "text": "Subscribe to bonaire-dive-c06b33ce in the ntfy app"
    },
-   "forecast_sms": "THE DIVE BELL - BONAIRE, the week ahead as of Sat 9am.\nBest: Sat dusk, 7.7 of 10 - good, held back by swell. In by 4:16pm at Bari Reef.\nSat 7.7 / Sun 7.5 / Mon 6.9 / Tue 6.6 / Wed 5.3 / Thu 5.0 / Fri 6.8\nNo ring in sight, but a morning worth having.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - BONAIRE, the week ahead as of Sat 12pm.\nBest: Sat dusk, 7.7 of 10 - good, held back by swell. In by 4:16pm at Bari Reef.\nSat 7.7 / Sun 7.5 / Mon 6.9 / Tue 6.6 / Wed 5.3 / Thu 5.0 / Fri 6.8\nNo ring in sight, but a morning worth having.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-09-04",
    "sst_f": 81,
    "windows": [
@@ -11672,8 +11516,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
-      "p_dry": 0.51,
+      "p_glass": 1.0,
+      "p_dry": 0.71,
       "n": 51
      },
      "chance": null,
@@ -11716,8 +11560,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.94,
-      "p_dry": 0.73,
+      "p_glass": 0.98,
+      "p_dry": 0.75,
       "n": 51
      },
      "chance": 0.0,
@@ -11760,8 +11604,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.96,
-      "p_dry": 0.71,
+      "p_glass": 0.98,
+      "p_dry": 0.73,
       "n": 51
      },
      "chance": 0.023,
@@ -11804,8 +11648,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.9,
-      "p_dry": 0.73,
+      "p_glass": 0.92,
+      "p_dry": 0.76,
       "n": 51
      },
      "chance": 0.003,
@@ -11848,8 +11692,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.94,
-      "p_dry": 0.88,
+      "p_glass": 0.98,
+      "p_dry": 0.9,
       "n": 51
      },
      "chance": 0.002,
@@ -11892,8 +11736,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.96,
-      "p_dry": 0.9,
+      "p_glass": 0.9,
+      "p_dry": 0.92,
       "n": 51
      },
      "chance": 0.002,
@@ -11936,8 +11780,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.94,
-      "p_dry": 0.88,
+      "p_glass": 0.92,
+      "p_dry": 0.94,
       "n": 51
      },
      "chance": 0.0,
@@ -11980,8 +11824,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.96,
-      "p_dry": 0.78,
+      "p_glass": 0.88,
+      "p_dry": 0.73,
       "n": 51
      },
      "chance": 0.0,
@@ -12024,8 +11868,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
-      "p_dry": 0.57,
+      "p_glass": 0.9,
+      "p_dry": 0.63,
       "n": 51
      },
      "chance": 0.0,
@@ -12068,8 +11912,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.96,
-      "p_dry": 0.55,
+      "p_glass": 0.98,
+      "p_dry": 0.65,
       "n": 51
      },
      "chance": 0.0,
@@ -12112,8 +11956,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.92,
-      "p_dry": 0.73,
+      "p_glass": 0.94,
+      "p_dry": 0.86,
       "n": 51
      },
      "chance": 0.001,
@@ -12157,7 +12001,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.88,
-      "p_dry": 0.71,
+      "p_dry": 0.86,
       "n": 51
      },
      "chance": 0.001,
@@ -12201,7 +12045,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.98,
-      "p_dry": 0.75,
+      "p_dry": 0.76,
       "n": 51
      },
      "chance": 0.017,
@@ -12321,13 +12165,13 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
    "kd490": null,
-   "chla": 0.17
+   "chla": null
   },
   "M": {
    "keeper": null,
@@ -12367,83 +12211,17 @@
     "number": "833-858-2355",
     "text": "Text MALIBU to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - MALIBU, the week ahead as of Sat 5am.\nBest: Sat dusk, 2.5 of 10 - rough, held back by swell.\nSat 2.5 / Sun 1.4 / Mon 1.0 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - MALIBU, the week ahead as of Sat 8am.\nBest: Sat dusk, 1.5 of 10 - rough, held back by swell.\nSat 1.5 / Sun 1.5 / Mon 1.4 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-12-15",
    "sst_f": 69,
    "windows": [
-    {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:28:00-08:00",
-     "end": "2026-12-26T09:28:00-08:00",
-     "kind": "dawn",
-     "score": 2.2,
-     "conf": "medium",
-     "limit": "swell",
-     "entries": [
-      "Point Dume Cove",
-      "Leo Carrillo (Sequit Point)"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": null,
-     "aligned": false,
-     "odds": {
-      "p_glass": 1.0,
-      "p_dry": 1.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "Point Dume Cove",
-       "score": 3.9,
-       "mapped": true,
-       "ft": 2.6,
-       "s": 12.5
-      },
-      {
-       "name": "Leo Carrillo (Sequit Point)",
-       "score": 3.4,
-       "mapped": true,
-       "ft": 2.9,
-       "s": 13.3
-      }
-     ],
-     "hazard": null,
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": true,
-      "sun": true,
-      "warm": true
-     },
-     "swell": {
-      "ft": 3.8,
-      "s": 9.3,
-      "dir": 264
-     },
-     "swell_near": {
-      "ft": 3.5,
-      "s": 16.7,
-      "dir": 216
-     },
-     "swell_src": "cdip",
-     "wind_kn": 1.3,
-     "cloud": 0,
-     "cloud_nbm": 2,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.7,
-      "trend": "rising"
-     }
-    },
     {
      "label": "Sat dusk",
      "start": "2026-12-26T14:53:00-08:00",
      "end": "2026-12-26T16:53:00-08:00",
      "kind": "dusk",
-     "score": 2.5,
+     "score": 1.5,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -12452,10 +12230,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 18% of runs",
+     "veto": "models split: glassy in 0% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.18,
+      "p_glass": 0.0,
       "p_dry": 1.0,
       "n": 51
      },
@@ -12463,16 +12241,16 @@
      "coves": [
       {
        "name": "Point Dume Cove",
-       "score": 4.2,
+       "score": 3.2,
        "mapped": true,
-       "ft": 2.3,
+       "ft": 2.2,
        "s": 12.5
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 3.8,
+       "score": 2.7,
        "mapped": true,
-       "ft": 2.5,
+       "ft": 2.4,
        "s": 13.3
       }
      ],
@@ -12490,13 +12268,13 @@
       "dir": 264
      },
      "swell_near": {
-      "ft": 3.2,
+      "ft": 3.1,
       "s": 16.7,
       "dir": 214
      },
      "swell_src": "cdip",
-     "wind_kn": 8.5,
-     "cloud": 1,
+     "wind_kn": 12.2,
+     "cloud": 4,
      "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
@@ -12509,7 +12287,7 @@
      "start": "2026-12-27T06:29:00-08:00",
      "end": "2026-12-27T09:29:00-08:00",
      "kind": "dawn",
-     "score": 1.4,
+     "score": 1.5,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -12518,7 +12296,7 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 3.2 ft at Point Dume Cove (CDIP)",
+     "veto": "nearshore 3.1 ft at Point Dume Cove (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
@@ -12529,16 +12307,16 @@
      "coves": [
       {
        "name": "Point Dume Cove",
-       "score": 2.5,
+       "score": 2.8,
        "mapped": true,
-       "ft": 3.2,
+       "ft": 3.1,
        "s": 11.8
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 2.1,
+       "score": 2.3,
        "mapped": true,
-       "ft": 3.4,
+       "ft": 3.3,
        "s": 11.1
       }
      ],
@@ -12556,12 +12334,12 @@
       "dir": 263
      },
      "swell_near": {
-      "ft": 4.0,
+      "ft": 3.9,
       "s": 15.4,
       "dir": 216
      },
      "swell_src": "cdip",
-     "wind_kn": 2.7,
+     "wind_kn": 2.8,
      "cloud": 0,
      "cloud_nbm": 3,
      "dry_h": 72,
@@ -12597,15 +12375,15 @@
        "name": "Leo Carrillo (Sequit Point)",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.5,
+       "ft": 3.4,
        "s": 15.4
       },
       {
        "name": "Point Dume Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 3.4,
-       "s": 12.5
+       "ft": 3.3,
+       "s": 11.8
       }
      ],
      "hazard": null,
@@ -12622,12 +12400,12 @@
       "dir": 268
      },
      "swell_near": {
-      "ft": 4.2,
+      "ft": 4.1,
       "s": 15.4,
       "dir": 218
      },
      "swell_src": "cdip",
-     "wind_kn": 18.6,
+     "wind_kn": 19.7,
      "cloud": 0,
      "cloud_nbm": 3,
      "dry_h": 72,
@@ -12641,7 +12419,7 @@
      "start": "2026-12-28T06:29:00-08:00",
      "end": "2026-12-28T09:29:00-08:00",
      "kind": "dawn",
-     "score": 1.0,
+     "score": 1.4,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -12661,14 +12439,14 @@
      "coves": [
       {
        "name": "Point Dume Cove",
-       "score": 1.1,
+       "score": 1.7,
        "mapped": true,
        "ft": 3.1,
        "s": 11.8
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 1.1,
+       "score": 1.7,
        "mapped": true,
        "ft": 3.1,
        "s": 14.3
@@ -12695,7 +12473,7 @@
      "swell_src": "cdip",
      "wind_kn": 1.8,
      "cloud": 52,
-     "cloud_nbm": 48,
+     "cloud_nbm": 61,
      "dry_h": 72,
      "tide": {
       "ft": 2.2,
@@ -12727,14 +12505,14 @@
      "coves": [
       {
        "name": "Point Dume Cove",
-       "score": 1.4,
+       "score": 1.5,
        "mapped": true,
        "ft": 2.5,
        "s": 13.3
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
-       "score": 1.2,
+       "score": 1.3,
        "mapped": true,
        "ft": 2.6,
        "s": 13.3
@@ -12754,14 +12532,14 @@
       "dir": 263
      },
      "swell_near": {
-      "ft": 3.2,
+      "ft": 3.1,
       "s": 13.3,
       "dir": 221
      },
      "swell_src": "cdip",
      "wind_kn": 5.4,
      "cloud": 100,
-     "cloud_nbm": 52,
+     "cloud_nbm": 50,
      "dry_h": 72,
      "tide": {
       "ft": 3.1,
@@ -12786,7 +12564,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.27,
+      "p_dry": 0.2,
       "n": 51
      },
      "chance": 0.0,
@@ -12820,14 +12598,14 @@
       "dir": 265
      },
      "swell_near": {
-      "ft": 6.8,
+      "ft": 6.9,
       "s": 16.7,
       "dir": 218
      },
      "swell_src": "cdip",
      "wind_kn": 1.8,
      "cloud": 29,
-     "cloud_nbm": 55,
+     "cloud_nbm": 54,
      "dry_h": 1,
      "tide": {
       "ft": 2.3,
@@ -12848,11 +12626,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 5.9 ft at Point Dume Cove (CDIP)",
+     "veto": "nearshore 6.0 ft at Point Dume Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.8,
-      "p_dry": 0.27,
+      "p_glass": 0.71,
+      "p_dry": 0.16,
       "n": 51
      },
      "chance": 0.0,
@@ -12861,7 +12639,7 @@
        "name": "Point Dume Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.9,
+       "ft": 6.0,
        "s": 12.5
       },
       {
@@ -12888,12 +12666,12 @@
      "swell_near": {
       "ft": 6.6,
       "s": 16.7,
-      "dir": 219
+      "dir": 218
      },
      "swell_src": "cdip",
      "wind_kn": 5.8,
      "cloud": 100,
-     "cloud_nbm": 75,
+     "cloud_nbm": 76,
      "dry_h": 1,
      "tide": {
       "ft": 3.5,
@@ -12914,11 +12692,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 29% of runs",
+     "veto": "models split: glassy in 25% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.29,
-      "p_dry": 0.06,
+      "p_glass": 0.25,
+      "p_dry": 0.14,
       "n": 51
      },
      "chance": 0.0,
@@ -12927,15 +12705,15 @@
        "name": "Point Dume Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.1,
-       "s": 11.8
+       "ft": 4.4,
+       "s": 12.5
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
        "score": 1.0,
        "mapped": true,
-       "ft": 4.4,
-       "s": 11.8
+       "ft": 4.8,
+       "s": 11.1
       }
      ],
      "hazard": null,
@@ -12952,9 +12730,9 @@
       "dir": 261
      },
      "swell_near": {
-      "ft": 4.7,
+      "ft": 5.0,
       "s": 11.8,
-      "dir": 220
+      "dir": 224
      },
      "swell_src": "cdip",
      "wind_kn": 8.9,
@@ -12984,7 +12762,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.0,
-      "p_dry": 0.02,
+      "p_dry": 0.08,
       "n": 51
      },
      "chance": 0.0,
@@ -12993,7 +12771,7 @@
        "name": "Point Dume Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.2,
+       "ft": 6.1,
        "s": 11.8
       },
       {
@@ -13018,7 +12796,7 @@
       "dir": 262
      },
      "swell_near": {
-      "ft": 7.2,
+      "ft": 6.9,
       "s": 11.8,
       "dir": 217
      },
@@ -13046,27 +12824,27 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 37% of runs",
+     "veto": "models split: glassy in 41% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.37,
+      "p_glass": 0.41,
       "p_dry": 0.0,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [
       {
        "name": "Point Dume Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.4,
+       "ft": 8.9,
        "s": 11.8
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.1,
+       "ft": 8.7,
        "s": 11.1
       }
      ],
@@ -13084,9 +12862,9 @@
       "dir": 263
      },
      "swell_near": {
-      "ft": 8.1,
+      "ft": 9.7,
       "s": 11.8,
-      "dir": 228
+      "dir": 222
      },
      "swell_src": "cdip",
      "wind_kn": 7.8,
@@ -13112,10 +12890,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 6.5 ft at Point Dume Cove (CDIP)",
+     "veto": "nearshore 7.1 ft at Point Dume Cove (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.61,
+      "p_glass": 0.71,
       "p_dry": 0.0,
       "n": 51
      },
@@ -13125,15 +12903,15 @@
        "name": "Point Dume Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.5,
+       "ft": 7.1,
        "s": 11.8
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.1,
-       "s": 16.7
+       "ft": 6.7,
+       "s": 11.1
       }
      ],
      "hazard": null,
@@ -13150,14 +12928,14 @@
       "dir": 270
      },
      "swell_near": {
-      "ft": 7.4,
+      "ft": 7.9,
       "s": 16.7,
-      "dir": 217
+      "dir": 215
      },
      "swell_src": "cdip",
      "wind_kn": 4.0,
      "cloud": 82,
-     "cloud_nbm": 79,
+     "cloud_nbm": 81,
      "dry_h": 1,
      "tide": {
       "ft": 2.7,
@@ -13178,7 +12956,7 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 6.4 ft at Point Dume Cove (CDIP)",
+     "veto": "nearshore 6.8 ft at Point Dume Cove (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 0.53,
@@ -13191,14 +12969,14 @@
        "name": "Point Dume Cove",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.4,
-       "s": 16.7
+       "ft": 6.8,
+       "s": 12.5
       },
       {
        "name": "Leo Carrillo (Sequit Point)",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.9,
+       "ft": 6.1,
        "s": 16.7
       }
      ],
@@ -13216,14 +12994,14 @@
       "dir": 262
      },
      "swell_near": {
-      "ft": 7.8,
+      "ft": 8.2,
       "s": 18.2,
       "dir": 213
      },
      "swell_src": "cdip",
      "wind_kn": 6.9,
      "cloud": 93,
-     "cloud_nbm": 76,
+     "cloud_nbm": 78,
      "dry_h": 0,
      "tide": {
       "ft": 4.4,
@@ -13270,11 +13048,58 @@
      "swell_src": "model",
      "wind_kn": 10.5,
      "cloud": 100,
-     "cloud_nbm": 71,
+     "cloud_nbm": 73,
      "dry_h": 0,
      "tide": {
       "ft": 1.7,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:30:00-08:00",
+     "end": "2027-01-02T09:30:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "Point Dume Cove",
+      "Leo Carrillo (Sequit Point)"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": null,
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.67,
+      "p_dry": 0.0,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": true,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 10.5,
+      "s": 7.7,
+      "dir": 250
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 5.9,
+     "cloud": 100,
+     "cloud_nbm": 23,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.1,
+      "trend": "falling"
      }
     }
    ],
@@ -13451,10 +13276,10 @@
     }
    ],
    "buoy_now": {
-    "ft": 4.3,
-    "s": 17.0,
-    "dir": 264,
-    "age_h": 0.4
+    "ft": 4.6,
+    "s": 14.0,
+    "dir": 261,
+    "age_h": 0.7
    },
    "lat": 33.99,
    "lon": -118.805,
@@ -13485,7 +13310,7 @@
     "n": 655,
     "drives": true,
     "read": true,
-    "anchor": 2.489
+    "anchor": 2.392
    },
    "clearing": null,
    "anchor": 1.068,
@@ -13525,13 +13350,13 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
    "kd490": null,
-   "chla": 0.46
+   "chla": null
   },
   "N": {
    "keeper": null,
@@ -13571,83 +13396,17 @@
     "number": "833-858-2355",
     "text": "Text VENTURA to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - VENTURA COUNTY, the week ahead as of Sat 5am.\nBest: Sat dusk, 3.2 of 10 - rough, held back by swell.\nSat 3.2 / Sun 1.6 / Mon 1.9 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - VENTURA COUNTY, the week ahead as of Sat 8am.\nBest: Sat dusk, 3.1 of 10 - rough, held back by swell.\nSat 3.1 / Sun 1.7 / Mon 2.0 / Tue 1.0 / Wed 1.0 / Thu 1.0 / Fri 1.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-12-15",
    "sst_f": 69,
    "windows": [
-    {
-     "label": "Sat dawn",
-     "start": "2026-12-26T06:29:00-08:00",
-     "end": "2026-12-26T09:29:00-08:00",
-     "kind": "dawn",
-     "score": 2.3,
-     "conf": "medium",
-     "limit": "swell",
-     "entries": [
-      "County Line Reef (Yerba Buena)",
-      "La Jenelle (Port Hueneme)"
-     ],
-     "gate": false,
-     "lining_up": false,
-     "veto": "nearshore 3.6 ft at County Line Reef (Yerba Buena) (CDIP)",
-     "aligned": false,
-     "odds": {
-      "p_glass": 1.0,
-      "p_dry": 1.0,
-      "n": 51
-     },
-     "chance": null,
-     "coves": [
-      {
-       "name": "County Line Reef (Yerba Buena)",
-       "score": 2.5,
-       "mapped": true,
-       "ft": 3.6,
-       "s": 16.7
-      },
-      {
-       "name": "La Jenelle (Port Hueneme)",
-       "score": 2.3,
-       "mapped": false,
-       "ft": null,
-       "s": null
-      }
-     ],
-     "hazard": null,
-     "axes": {
-      "flat": false,
-      "glass": true,
-      "dry": true,
-      "sun": true,
-      "warm": true
-     },
-     "swell": {
-      "ft": 2.5,
-      "s": 8.4,
-      "dir": 259
-     },
-     "swell_near": {
-      "ft": 3.7,
-      "s": 11.1,
-      "dir": 237
-     },
-     "swell_src": "cdip",
-     "wind_kn": 0.0,
-     "cloud": 0,
-     "cloud_nbm": 2,
-     "dry_h": 72,
-     "tide": {
-      "ft": 3.5,
-      "trend": "rising"
-     }
-    },
     {
      "label": "Sat dusk",
      "start": "2026-12-26T14:53:00-08:00",
      "end": "2026-12-26T16:53:00-08:00",
      "kind": "dusk",
-     "score": 3.2,
+     "score": 3.1,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -13656,10 +13415,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 3.3 ft at La Jenelle (Port Hueneme) (CDIP)",
+     "veto": "nearshore 3.2 ft at La Jenelle (Port Hueneme) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 1.0,
+      "p_glass": 0.78,
       "p_dry": 1.0,
       "n": 51
      },
@@ -13667,14 +13426,14 @@
      "coves": [
       {
        "name": "La Jenelle (Port Hueneme)",
-       "score": 3.2,
+       "score": 3.1,
        "mapped": false,
        "ft": null,
        "s": null
       },
       {
        "name": "County Line Reef (Yerba Buena)",
-       "score": 3.4,
+       "score": 3.3,
        "mapped": true,
        "ft": 3.1,
        "s": 16.7
@@ -13694,14 +13453,14 @@
       "dir": 258
      },
      "swell_near": {
-      "ft": 3.3,
+      "ft": 3.2,
       "s": 9.9,
       "dir": 240
      },
      "swell_src": "cdip",
-     "wind_kn": 3.2,
-     "cloud": 4,
-     "cloud_nbm": 4,
+     "wind_kn": 6.4,
+     "cloud": 2,
+     "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
       "ft": 1.1,
@@ -13713,7 +13472,7 @@
      "start": "2026-12-27T06:30:00-08:00",
      "end": "2026-12-27T09:30:00-08:00",
      "kind": "dawn",
-     "score": 1.6,
+     "score": 1.7,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -13733,14 +13492,14 @@
      "coves": [
       {
        "name": "County Line Reef (Yerba Buena)",
-       "score": 2.0,
+       "score": 2.1,
        "mapped": true,
        "ft": 4.2,
        "s": 15.4
       },
       {
        "name": "La Jenelle (Port Hueneme)",
-       "score": 1.6,
+       "score": 1.7,
        "mapped": false,
        "ft": null,
        "s": null
@@ -13760,14 +13519,14 @@
       "dir": 260
      },
      "swell_near": {
-      "ft": 4.5,
+      "ft": 4.4,
       "s": 11.1,
       "dir": 237
      },
      "swell_src": "cdip",
-     "wind_kn": 1.2,
+     "wind_kn": 1.8,
      "cloud": 0,
-     "cloud_nbm": 3,
+     "cloud_nbm": 2,
      "dry_h": 72,
      "tide": {
       "ft": 2.6,
@@ -13788,10 +13547,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 35% of runs",
+     "veto": "models split: glassy in 37% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.35,
+      "p_glass": 0.37,
       "p_dry": 1.0,
       "n": 51
      },
@@ -13808,7 +13567,7 @@
        "name": "County Line Reef (Yerba Buena)",
        "score": 1.5,
        "mapped": true,
-       "ft": 4.4,
+       "ft": 4.3,
        "s": 15.4
       }
      ],
@@ -13826,13 +13585,13 @@
       "dir": 257
      },
      "swell_near": {
-      "ft": 4.5,
+      "ft": 4.4,
       "s": 11.1,
       "dir": 237
      },
      "swell_src": "cdip",
-     "wind_kn": 8.7,
-     "cloud": 1,
+     "wind_kn": 8.5,
+     "cloud": 0,
      "cloud_nbm": 3,
      "dry_h": 72,
      "tide": {
@@ -13845,7 +13604,7 @@
      "start": "2026-12-28T06:30:00-08:00",
      "end": "2026-12-28T09:30:00-08:00",
      "kind": "dawn",
-     "score": 1.9,
+     "score": 2.0,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -13857,7 +13616,7 @@
      "veto": "nearshore 3.9 ft at County Line Reef (Yerba Buena) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 1.0,
+      "p_glass": 0.98,
       "p_dry": 1.0,
       "n": 51
      },
@@ -13865,14 +13624,14 @@
      "coves": [
       {
        "name": "County Line Reef (Yerba Buena)",
-       "score": 2.0,
+       "score": 2.2,
        "mapped": true,
        "ft": 3.9,
        "s": 14.3
       },
       {
        "name": "La Jenelle (Port Hueneme)",
-       "score": 1.9,
+       "score": 2.0,
        "mapped": false,
        "ft": null,
        "s": null
@@ -13897,9 +13656,9 @@
       "dir": 236
      },
      "swell_src": "cdip",
-     "wind_kn": 0.5,
+     "wind_kn": 1.3,
      "cloud": 53,
-     "cloud_nbm": 48,
+     "cloud_nbm": 60,
      "dry_h": 72,
      "tide": {
       "ft": 2.2,
@@ -13911,7 +13670,7 @@
      "start": "2026-12-28T14:54:00-08:00",
      "end": "2026-12-28T16:54:00-08:00",
      "kind": "dusk",
-     "score": 1.8,
+     "score": 2.0,
      "conf": "medium",
      "limit": "swell",
      "entries": [
@@ -13923,7 +13682,7 @@
      "veto": "nearshore 3.2 ft at County Line Reef (Yerba Buena) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 1.0,
+      "p_glass": 0.96,
       "p_dry": 0.98,
       "n": 51
      },
@@ -13931,14 +13690,14 @@
      "coves": [
       {
        "name": "County Line Reef (Yerba Buena)",
-       "score": 2.0,
+       "score": 2.1,
        "mapped": true,
        "ft": 3.2,
        "s": 13.3
       },
       {
        "name": "La Jenelle (Port Hueneme)",
-       "score": 1.8,
+       "score": 2.0,
        "mapped": false,
        "ft": null,
        "s": null
@@ -13963,9 +13722,9 @@
       "dir": 236
      },
      "swell_src": "cdip",
-     "wind_kn": 3.9,
+     "wind_kn": 4.7,
      "cloud": 100,
-     "cloud_nbm": 55,
+     "cloud_nbm": 53,
      "dry_h": 72,
      "tide": {
       "ft": 3.3,
@@ -13986,11 +13745,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 6.8 ft at County Line Reef (Yerba Buena) (CDIP)",
+     "veto": "nearshore 6.9 ft at County Line Reef (Yerba Buena) (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.35,
+      "p_dry": 0.16,
       "n": 51
      },
      "chance": 0.0,
@@ -13999,7 +13758,7 @@
        "name": "County Line Reef (Yerba Buena)",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.8,
+       "ft": 6.9,
        "s": 16.7
       },
       {
@@ -14024,14 +13783,14 @@
       "dir": 264
      },
      "swell_near": {
-      "ft": 6.5,
+      "ft": 6.6,
       "s": 16.7,
       "dir": 227
      },
      "swell_src": "cdip",
      "wind_kn": 0.0,
      "cloud": 33,
-     "cloud_nbm": 55,
+     "cloud_nbm": 54,
      "dry_h": 1,
      "tide": {
       "ft": 2.4,
@@ -14052,11 +13811,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 6.7 ft at County Line Reef (Yerba Buena) (CDIP)",
+     "veto": "nearshore 6.8 ft at County Line Reef (Yerba Buena) (CDIP)",
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.33,
+      "p_dry": 0.14,
       "n": 51
      },
      "chance": 0.0,
@@ -14065,7 +13824,7 @@
        "name": "County Line Reef (Yerba Buena)",
        "score": 1.0,
        "mapped": true,
-       "ft": 6.7,
+       "ft": 6.8,
        "s": 16.7
       },
       {
@@ -14095,9 +13854,9 @@
       "dir": 226
      },
      "swell_src": "cdip",
-     "wind_kn": 2.7,
+     "wind_kn": 3.5,
      "cloud": 100,
-     "cloud_nbm": 76,
+     "cloud_nbm": 77,
      "dry_h": 1,
      "tide": {
       "ft": 3.6,
@@ -14118,11 +13877,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 49% of runs",
+     "veto": "models split: glassy in 14% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.49,
-      "p_dry": 0.14,
+      "p_glass": 0.14,
+      "p_dry": 0.27,
       "n": 51
      },
      "chance": 0.0,
@@ -14131,8 +13890,8 @@
        "name": "County Line Reef (Yerba Buena)",
        "score": 1.0,
        "mapped": true,
-       "ft": 5.1,
-       "s": 11.8
+       "ft": 5.6,
+       "s": 12.5
       },
       {
        "name": "La Jenelle (Port Hueneme)",
@@ -14156,12 +13915,12 @@
       "dir": 258
      },
      "swell_near": {
-      "ft": 5.1,
-      "s": 11.8,
-      "dir": 227
+      "ft": 5.7,
+      "s": 11.1,
+      "dir": 237
      },
      "swell_src": "cdip",
-     "wind_kn": 7.6,
+     "wind_kn": 8.4,
      "cloud": 100,
      "cloud_nbm": 92,
      "dry_h": 10,
@@ -14184,11 +13943,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 6% of runs",
+     "veto": "models split: glassy in 0% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.06,
-      "p_dry": 0.06,
+      "p_glass": 0.0,
+      "p_dry": 0.08,
       "n": 51
      },
      "chance": 0.0,
@@ -14222,12 +13981,12 @@
       "dir": 248
      },
      "swell_near": {
-      "ft": 7.4,
+      "ft": 7.3,
       "s": 11.8,
-      "dir": 226
+      "dir": 224
      },
      "swell_src": "cdip",
-     "wind_kn": 12.8,
+     "wind_kn": 13.6,
      "cloud": 100,
      "cloud_nbm": 93,
      "dry_h": 18,
@@ -14250,21 +14009,21 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 8.1 ft at County Line Reef (Yerba Buena) (CDIP)",
+     "veto": "nearshore 9.7 ft at County Line Reef (Yerba Buena) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.76,
+      "p_glass": 0.69,
       "p_dry": 0.0,
       "n": 51
      },
-     "chance": 0.004,
+     "chance": 0.0,
      "coves": [
       {
        "name": "County Line Reef (Yerba Buena)",
        "score": 1.0,
        "mapped": true,
-       "ft": 8.1,
-       "s": 16.7
+       "ft": 9.7,
+       "s": 11.8
       },
       {
        "name": "La Jenelle (Port Hueneme)",
@@ -14288,14 +14047,14 @@
       "dir": 249
      },
      "swell_near": {
-      "ft": 8.0,
+      "ft": 9.8,
       "s": 11.1,
       "dir": 236
      },
      "swell_src": "cdip",
-     "wind_kn": 4.8,
+     "wind_kn": 5.6,
      "cloud": 100,
-     "cloud_nbm": 86,
+     "cloud_nbm": 88,
      "dry_h": 1,
      "tide": {
       "ft": 3.8,
@@ -14316,10 +14075,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 7.3 ft at County Line Reef (Yerba Buena) (CDIP)",
+     "veto": "nearshore 7.9 ft at County Line Reef (Yerba Buena) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.94,
+      "p_glass": 0.96,
       "p_dry": 0.0,
       "n": 51
      },
@@ -14329,8 +14088,8 @@
        "name": "County Line Reef (Yerba Buena)",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.3,
-       "s": 16.7
+       "ft": 7.9,
+       "s": 11.8
       },
       {
        "name": "La Jenelle (Port Hueneme)",
@@ -14354,14 +14113,14 @@
       "dir": 250
      },
      "swell_near": {
-      "ft": 7.1,
-      "s": 16.7,
-      "dir": 225
+      "ft": 7.8,
+      "s": 11.1,
+      "dir": 236
      },
      "swell_src": "cdip",
-     "wind_kn": 1.1,
+     "wind_kn": 1.9,
      "cloud": 100,
-     "cloud_nbm": 79,
+     "cloud_nbm": 80,
      "dry_h": 1,
      "tide": {
       "ft": 2.7,
@@ -14382,10 +14141,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "nearshore 7.5 ft at County Line Reef (Yerba Buena) (CDIP)",
+     "veto": "nearshore 7.9 ft at County Line Reef (Yerba Buena) (CDIP)",
      "aligned": false,
      "odds": {
-      "p_glass": 0.94,
+      "p_glass": 0.9,
       "p_dry": 0.0,
       "n": 51
      },
@@ -14395,7 +14154,7 @@
        "name": "County Line Reef (Yerba Buena)",
        "score": 1.0,
        "mapped": true,
-       "ft": 7.5,
+       "ft": 7.9,
        "s": 16.7
       },
       {
@@ -14420,14 +14179,14 @@
       "dir": 247
      },
      "swell_near": {
-      "ft": 7.3,
+      "ft": 7.6,
       "s": 16.7,
       "dir": 226
      },
      "swell_src": "cdip",
-     "wind_kn": 1.5,
+     "wind_kn": 2.3,
      "cloud": 97,
-     "cloud_nbm": 75,
+     "cloud_nbm": 78,
      "dry_h": 0,
      "tide": {
       "ft": 4.5,
@@ -14448,10 +14207,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 25% of runs",
+     "veto": "models split: glassy in 22% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.25,
+      "p_glass": 0.22,
       "p_dry": 0.0,
       "n": 51
      },
@@ -14472,13 +14231,60 @@
      },
      "swell_near": null,
      "swell_src": "model",
-     "wind_kn": 9.2,
+     "wind_kn": 10.0,
      "cloud": 100,
-     "cloud_nbm": 72,
+     "cloud_nbm": 73,
      "dry_h": 0,
      "tide": {
       "ft": 1.6,
       "trend": "rising"
+     }
+    },
+    {
+     "label": "Sat dawn",
+     "start": "2027-01-02T06:31:00-08:00",
+     "end": "2027-01-02T09:31:00-08:00",
+     "kind": "dawn",
+     "score": 1.0,
+     "conf": "medium",
+     "limit": "rain",
+     "entries": [
+      "County Line Reef (Yerba Buena)",
+      "La Jenelle (Port Hueneme)"
+     ],
+     "gate": false,
+     "lining_up": false,
+     "veto": null,
+     "aligned": false,
+     "odds": {
+      "p_glass": 0.92,
+      "p_dry": 0.02,
+      "n": 51
+     },
+     "chance": 0.004,
+     "coves": [],
+     "hazard": null,
+     "axes": {
+      "flat": false,
+      "glass": true,
+      "dry": false,
+      "sun": false,
+      "warm": true
+     },
+     "swell": {
+      "ft": 8.5,
+      "s": 8.2,
+      "dir": 242
+     },
+     "swell_near": null,
+     "swell_src": "model",
+     "wind_kn": 2.5,
+     "cloud": 100,
+     "cloud_nbm": 20,
+     "dry_h": 1,
+     "tide": {
+      "ft": 5.1,
+      "trend": "falling"
      }
     }
    ],
@@ -14658,7 +14464,7 @@
     "ft": 7.5,
     "s": 8.0,
     "dir": 249,
-    "age_h": 109.5
+    "age_h": 112.8
    },
    "lat": 34.051,
    "lon": -118.964,
@@ -14668,22 +14474,22 @@
     "kn": 7.0,
     "station": "Leo Carrillo (RAWS)",
     "km": 2.2,
-    "age_h": 1.1
+    "age_h": 0.1
    },
    "wind_vs_model": {
-    "bias_kn": -0.1,
-    "dawn_bias_kn": -1.3,
-    "n": 66,
+    "bias_kn": 0.3,
+    "dawn_bias_kn": 0.7,
+    "n": 67,
     "station": "Leo Carrillo (RAWS)",
     "km": 2.2
    },
    "sst_src": "satellite",
    "wind_corr": {
-    "days": 27,
+    "days": 28,
     "need": 21,
     "on": true,
-    "kn": -3.0,
-    "median": -3.0,
+    "kn": -2.2,
+    "median": -2.2,
     "agree": 0.93,
     "helps": 3,
     "weeks": 4
@@ -14743,13 +14549,13 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
    "kd490": null,
-   "chla": 0.47
+   "chla": null
   },
   "O": {
    "keeper": null,
@@ -14789,8 +14595,8 @@
     "topic": "sydney-dive-75fdf41a",
     "text": "Subscribe to sydney-dive-75fdf41a in the ntfy app"
    },
-   "forecast_sms": "THE DIVE BELL - SYDNEY, the week ahead as of Sun 12am.\nBest: Wed dawn, 5.0 of 10 - marginal, held back by swell.\nSun 4.0 / Mon 4.0 / Tue 4.0 / Wed 5.0 / Thu 4.0 / Fri 4.0 / Sat 4.0\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - SYDNEY, the week ahead as of Sun 3am.\nBest: Wed dawn, 5.0 of 10 - marginal, held back by swell.\nSun 4.0 / Mon 4.0 / Tue 4.0 / Wed 5.0 / Thu 4.0 / Fri 4.0 / Sat 4.0\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-12-11",
    "sst_f": 73,
    "windows": [
@@ -14812,7 +14618,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 1.0,
-      "p_dry": 0.33,
+      "p_dry": 0.65,
       "n": 51
      },
      "chance": null,
@@ -14855,8 +14661,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.8,
-      "p_dry": 0.33,
+      "p_glass": 0.75,
+      "p_dry": 0.69,
       "n": 51
      },
      "chance": 0.0,
@@ -14943,7 +14749,7 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.88,
+      "p_glass": 0.92,
       "p_dry": 1.0,
       "n": 51
      },
@@ -15072,10 +14878,10 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 20% of runs",
+     "veto": "models split: glassy in 18% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.2,
+      "p_glass": 0.18,
       "p_dry": 1.0,
       "n": 51
      },
@@ -15116,11 +14922,11 @@
      ],
      "gate": false,
      "lining_up": false,
-     "veto": "models split: glassy in 27% of runs",
+     "veto": "models split: glassy in 31% of runs",
      "aligned": false,
      "odds": {
-      "p_glass": 0.27,
-      "p_dry": 0.67,
+      "p_glass": 0.31,
+      "p_dry": 0.61,
       "n": 51
      },
      "chance": 0.0,
@@ -15164,7 +14970,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.92,
-      "p_dry": 0.55,
+      "p_dry": 0.51,
       "n": 51
      },
      "chance": 0.0,
@@ -15207,8 +15013,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.88,
-      "p_dry": 0.22,
+      "p_glass": 0.78,
+      "p_dry": 0.18,
       "n": 51
      },
      "chance": 0.0,
@@ -15251,8 +15057,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.8,
-      "p_dry": 0.08,
+      "p_glass": 0.92,
+      "p_dry": 0.1,
       "n": 51
      },
      "chance": 0.004,
@@ -15295,8 +15101,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.82,
-      "p_dry": 0.18,
+      "p_glass": 0.8,
+      "p_dry": 0.31,
       "n": 51
      },
      "chance": 0.004,
@@ -15340,7 +15146,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.9,
-      "p_dry": 0.47,
+      "p_dry": 0.51,
       "n": 51
      },
      "chance": 0.004,
@@ -15413,10 +15219,10 @@
    ],
    "tides": [],
    "buoy_now": {
-    "ft": 8.2,
-    "s": 10.3,
+    "ft": 8.1,
+    "s": 9.8,
     "dir": 120,
-    "age_h": 2.3
+    "age_h": 2.6
    },
    "lat": -33.8,
    "lon": 151.297,
@@ -15465,13 +15271,13 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
    "kd490": null,
-   "chla": 1.2
+   "chla": null
   },
   "P": {
    "keeper": null,
@@ -15511,8 +15317,8 @@
     "number": "833-858-2355",
     "text": "Text MAUI to 833-858-2355"
    },
-   "forecast_sms": "THE DIVE BELL - MAUI, the week ahead as of Sat 3am.\nBest: Sat dawn, 6.6 of 10 - workable, held back by swell.\nSat 6.6 / Sun 4.1 / Mon 5.8 / Tue 5.3 / Wed 6.4 / Thu 5.0 / Fri 5.8\nA quiet week.",
-   "read_at": "2026-12-26T05:00:00-08:00",
+   "forecast_sms": "THE DIVE BELL - MAUI, the week ahead as of Sat 6am.\nBest: Sat dawn, 6.6 of 10 - workable, held back by swell.\nSat 6.6 / Sun 4.1 / Mon 5.8 / Tue 5.3 / Wed 6.4 / Thu 5.0 / Fri 5.8\nA quiet week.",
+   "read_at": "2026-12-26T08:00:00-08:00",
    "last_ring": "2026-11-24",
    "sst_f": 77,
    "windows": [
@@ -15584,7 +15390,7 @@
       "p_dry": 1.0,
       "n": 51
      },
-     "chance": 0.0,
+     "chance": null,
      "coves": [],
      "hazard": null,
      "axes": {
@@ -15628,7 +15434,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.88,
-      "p_dry": 0.88,
+      "p_dry": 0.43,
       "n": 51
      },
      "chance": 0.0,
@@ -15674,8 +15480,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.84,
-      "p_dry": 0.35,
+      "p_glass": 0.82,
+      "p_dry": 0.06,
       "n": 51
      },
      "chance": 0.0,
@@ -15722,7 +15528,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.94,
-      "p_dry": 0.37,
+      "p_dry": 0.45,
       "n": 51
      },
      "chance": 0.0,
@@ -15815,8 +15621,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 1.0,
-      "p_dry": 0.92,
+      "p_glass": 0.98,
+      "p_dry": 0.98,
       "n": 51
      },
      "chance": 0.0,
@@ -15862,8 +15668,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.92,
-      "p_dry": 0.84,
+      "p_glass": 0.98,
+      "p_dry": 0.94,
       "n": 51
      },
      "chance": 0.0,
@@ -15909,8 +15715,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.98,
-      "p_dry": 0.94,
+      "p_glass": 0.94,
+      "p_dry": 0.96,
       "n": 51
      },
      "chance": 0.0,
@@ -15956,8 +15762,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.73,
-      "p_dry": 0.96,
+      "p_glass": 0.65,
+      "p_dry": 0.98,
       "n": 51
      },
      "chance": 0.0,
@@ -16003,8 +15809,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.8,
-      "p_dry": 0.8,
+      "p_glass": 0.82,
+      "p_dry": 0.73,
       "n": 51
      },
      "chance": 0.004,
@@ -16050,8 +15856,8 @@
      "veto": null,
      "aligned": false,
      "odds": {
-      "p_glass": 0.75,
-      "p_dry": 0.82,
+      "p_glass": 0.78,
+      "p_dry": 0.71,
       "n": 51
      },
      "chance": 0.001,
@@ -16098,7 +15904,7 @@
      "aligned": false,
      "odds": {
       "p_glass": 0.86,
-      "p_dry": 1.0,
+      "p_dry": 0.98,
       "n": 51
      },
      "chance": 0.001,
@@ -16375,13 +16181,13 @@
    ],
    "moon": {
     "name": "waning gibbous",
-    "pct": 94,
-    "age_d": 17.1,
+    "pct": 93,
+    "age_d": 17.2,
     "full_in_d": 27,
     "new_in_d": 12
    },
    "kd490": null,
-   "chla": 0.14
+   "chla": null
   }
  }
 }
